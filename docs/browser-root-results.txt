@@ -1,0 +1,17 @@
+U02 PASS — Over-ceiling budget request rejected
+U01 PASS — Created and approved ₹3 lakh campaign budget; scenario recalculated the forecast
+U04 PASS — Capacity conflict rejected
+U03 PASS — Assigned two tasks, enforced predecessor completion, confirmed calendar and capacity
+U06 PASS — Blocked unapproved asset and hid publish action until content approval
+U05 PASS — Searched by tag, filtered folder, rejected and revised a creative, approved v2 and verified rendition
+U15 PASS — Campaign register, DAM history and published snapshot showed the same version lineage
+U07 PASS — Published approved content, pinned v2 and preserved the previous snapshot while editing a draft
+U09 PASS — Rejected actual spend above budget and inconsistent funnel
+U08 PASS — Recorded actuals and verified 400 / 857 conversions, 3.60× ROAS and portfolio spend
+U11 PASS — Transfer beyond unspent budget blocked
+U13 PASS — Full funding removal rejected for a month with an existing scheduled task
+U14 PASS — Original approval, revised allocation and actuals stayed distinct after transfer and reload
+U10 PASS — Transferred ₹2 lakh, preserved approved total and spend, gained ₹2,20,550 forecast revenue, and verified campaign/reload consistency
+U12 PASS — Verified mobile layout and navigation, reset local changes and observed no browser errors
+U16 PASS — Verified same-origin modules, MIME and resources inside /
+Chromium 158.0.8127.0

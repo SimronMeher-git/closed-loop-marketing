@@ -1,0 +1,22 @@
+✔ seed reconciles to ₹67 lakh allocated and ₹19.4 lakh actual (2.027392ms)
+✔ approve, reject, and re-request a new campaign allocation (1.894486ms)
+✔ approval revalidates available portfolio headroom (0.857926ms)
+✔ scenarios affect remaining forecast and preserve actuals and targets (0.42701ms)
+✔ resource capacity and dependencies are enforced (2.64937ms)
+✔ creative rejection, new draft version, and publication snapshot controls (0.981719ms)
+✔ actuals reject overspending, impossible funnel, and invalid numbers (0.793691ms)
+✔ transfer preserves approved total and updates both rows and forecast (1.737705ms)
+✔ transfer cannot cross periods or underfund actuals and is rechecked on approval (1.02304ms)
+✔ full transfer cannot leave existing tasks without funding, including completed tasks (0.789895ms)
+✔ transfer approval rechecks intervening task assignment in the source month (0.796896ms)
+✔ first approval sets the baseline and repeated transfers preserve it separately from actual spend (1.048827ms)
+✔ v1 migration reverses approved transfers only and preserves assets, snapshot and task recovery (0.932266ms)
+✔ campaign lineage is pinned to the saved asset version and the published snapshot (0.822543ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 157.243792
