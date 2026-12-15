@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183b33"><title>AI Strategy Advisor V3 | Jal &amp; Grove</title><link rel="stylesheet" href="./style.css"></head>
+<body><header><nav aria-label="Portfolio"><a href="../#performance">← Back to Closed-Loop Marketing</a></nav><strong>Jal &amp; Grove · Connected Planning</strong></header>
+<main><p class="eyebrow">Portfolio extension · V3 evidence</p><h1>AI Strategy Advisor</h1>
+<p>See how the advisor evaluated a March budget transfer, revised a candidate that missed its target, and escalated the validated alternative for review.</p>
+<p class="notice"><strong>Recorded agent execution — not live autonomous inference.</strong> This static GitHub Pages viewer does not call a model or change budgets. The local backend requires a compatible LLM runtime or operator.</p>
+<div class="grid"><div class="metric"><b>₹50,000</b><small>Eligible simulated transfer</small></div><div class="metric"><b>+₹64,320</b><small>Base modeled revenue uplift</small></div><div class="metric"><b>+₹35,376</b><small>Base modeled contribution uplift</small></div></div>
+<section class="panel" aria-labelledby="objective"><h2 id="objective">Confirmed commercial objective</h2><p>Reallocate within March from <strong>Creator First Look</strong> to <strong>High-Intent Search</strong>, with a ₹50,000 cap, a ₹64,000 minimum Base modeled revenue uplift and positive Base modeled contribution. Total approved allocation and recorded actuals remain unchanged.</p><p class="muted">Source: original synthetic seed, not the portfolio’s mutable browser state or a live ledger.</p></section>
+<section class="panel" aria-labelledby="trace"><h2 id="trace">Seven recorded tool actions</h2><p class="muted">Expand a step to inspect the original tool inputs and results. Objective confirmation happened before tool execution.</p><ol class="timeline"><li><details><summary>1. Interpret confirmed objective <span>objective</span></summary><div><p>Confirmed March route, maximum amount and minimum modeled revenue target.</p><p class="muted"><strong>Recorded operator rationale (not verified evidence):</strong> Interpret confirmed structured objective and its hard constraints</p><h3>Tool input</h3><pre>{
+  &quot;goal&quot;: &quot;Within the explicitly confirmed March C2 to H2 route, seek positive Base contribution and meet minimum modeled revenue uplift using at most INR 50000.&quot;
+}</pre><h3>Tool result</h3><pre>{
+  &quot;objective&quot;: &quot;Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.&quot;,
+  &quot;interpretation&quot;: &quot;Within the explicitly confirmed March C2 to H2 route, seek positive Base contribution and meet minimum modeled revenue uplift using at most INR 50000.&quot;,
+  &quot;interpretationSource&quot;: &quot;Unverified LLM interpretation; confirmed objective contract governs&quot;,
+  &quot;confirmedObjective&quot;: &quot;Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.&quot;,
+  &quot;constraints&quot;: {
+    &quot;objective&quot;: &quot;Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.&quot;,
+    &quot;month&quot;: &quot;2027-03&quot;,
+    &quot;maxTransfer&quot;: 50000,
+    &quot;minRevenueUplift&quot;: 64000,
+    &quot;requiredFrom&quot;: &quot;C2&quot;,
+    &quot;requiredTo&quot;: &quot;H2&quot;
+  }
+}</pre></div></details></li><li><details><summary>2. Audit required inputs <span>audit</span></summary><div><p>Required actual snapshot complete.</p><p class="muted"><strong>Recorded operator rationale (not verified evidence):</strong> Check required actual data completeness before calculating</p><h3>Tool input</h3><pre>{}</pre><h3>Tool result</h3><pre>{
+  &quot;complete&quot;: true,
+  &quot;missing&quot;: [],
+  &quot;actualPeriod&quot;: &quot;2027-01&quot;,
+  &quot;futurePeriods&quot;: [
+    &quot;2027-02&quot;,
+    &quot;2027-03&quot;
+  ],
+  &quot;margin&quot;: 0.55,
+  &quot;assumptions&quot;: {
+    &quot;Base&quot;: {
+      &quot;cpa&quot;: 1,
+      &quot;aov&quot;: 1
+    },
+    &quot;Optimistic&quot;: {
+      &quot;cpa&quot;: 0.85,
+      &quot;aov&quot;: 1.08
+    },
+    &quot;Pessimistic&quot;: {
+      &quot;cpa&quot;: 1.2,
+      &quot;aov&quot;: 0.92
+    }
+  }
+}</pre></div></details></li><li><details><summary>3. Review KPI context <span>performance</span></summary><div><p>Retrieved observed campaign and contribution context.</p><p class="muted"><strong>Recorded operator rationale (not verified evidence):</strong> Retrieve actual KPI and contribution context before evaluating alternatives</p><h3>Tool input</h3><pre>{}</pre><h3>Tool result</h3><pre>{
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;portfolio&quot;: {
+    &quot;spend&quot;: 1940000,
+    &quot;clicks&quot;: 51800,
+    &quot;impressions&quot;: 3390000,
+    &quot;conversions&quot;: 4270,
+    &quot;revenue&quot;: 3849000,
+    &quot;baseline&quot;: 6700000,
+    &quot;planned&quot;: 6700000,
+    &quot;revision&quot;: 0,
+    &quot;baselineVariance&quot;: 4760000,
+    &quot;variance&quot;: 4760000,
+    &quot;utilization&quot;: 0.28955223880597014,
+    &quot;ctr&quot;: 0.01528023598820059,
+    &quot;cvr&quot;: 0.08243243243243244,
+    &quot;cpa&quot;: 454.3325526932084,
+    &quot;roas&quot;: 1.984020618556701,
+    &quot;roi&quot;: 0.09121134020618557
+  },
+  &quot;campaigns&quot;: [
+    {
+      &quot;campaign&quot;: &quot;Discovery Reels&quot;,
+      &quot;id&quot;: &quot;social&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;targetCPA&quot;: 480,
+      &quot;spend&quot;: 780000,
+      &quot;clicks&quot;: 14500,
+      &quot;impressions&quot;: 1600000,
+      &quot;conversions&quot;: 900,
+      &quot;revenue&quot;: 765000,
+      &quot;baseline&quot;: 900000,
+      &quot;planned&quot;: 900000,
+      &quot;revision&quot;: 0,
+      &quot;baselineVariance&quot;: 120000,
+      &quot;variance&quot;: 120000,
+      &quot;utilization&quot;: 0.8666666666666667,
+      &quot;ctr&quot;: 0.0090625,
+      &quot;cvr&quot;: 0.06206896551724138,
+      &quot;cpa&quot;: 866.67,
+      &quot;roas&quot;: 0.98,
+      &quot;roi&quot;: -0.460576923076923,
+      &quot;cpaGapPct&quot;: 80.56,
+      &quot;contribution&quot;: -359250
+    },
+    {
+      &quot;campaign&quot;: &quot;High-Intent Search&quot;,
+      &quot;id&quot;: &quot;search&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;targetCPA&quot;: 320,
+      &quot;spend&quot;: 710000,
+      &quot;clicks&quot;: 24500,
+      &quot;impressions&quot;: 910000,
+      &quot;conversions&quot;: 2550,
+      &quot;revenue&quot;: 2346000,
+      &quot;baseline&quot;: 800000,
+      &quot;planned&quot;: 800000,
+      &quot;revision&quot;: 0,
+      &quot;baselineVariance&quot;: 90000,
+      &quot;variance&quot;: 90000,
+      &quot;utilization&quot;: 0.8875,
+      &quot;ctr&quot;: 0.026923076923076925,
+      &quot;cvr&quot;: 0.10408163265306122,
+      &quot;cpa&quot;: 278.43,
+      &quot;roas&quot;: 3.3,
+      &quot;roi&quot;: 0.8173239436619718,
+      &quot;cpaGapPct&quot;: -12.99,
+      &quot;contribution&quot;: 580300
+    },
+    {
+      &quot;campaign&quot;: &quot;Creator First Look&quot;,
+      &quot;id&quot;: &quot;creator&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;targetCPA&quot;: 565,
+      &quot;spend&quot;: 450000,
+      &quot;clicks&quot;: 12800,
+      &quot;impressions&quot;: 880000,
+      &quot;conversions&quot;: 820,
+      &quot;revenue&quot;: 738000,
+      &quot;baseline&quot;: 500000,
+      &quot;planned&quot;: 500000,
+      &quot;revision&quot;: 0,
+      &quot;baselineVariance&quot;: 50000,
+      &quot;variance&quot;: 50000,
+      &quot;utilization&quot;: 0.9,
+      &quot;ctr&quot;: 0.014545454545454545,
+      &quot;cvr&quot;: 0.0640625,
+      &quot;cpa&quot;: 548.78,
+      &quot;roas&quot;: 1.64,
+      &quot;roi&quot;: -0.09799999999999986,
+      &quot;cpaGapPct&quot;: -2.87,
+      &quot;contribution&quot;: -44100
+    }
+  ]
+}</pre></div></details></li><li><details><summary>4. Check funding limits <span>limits</span></summary><div><p>Read the original approved balances and candidate routes.</p><p class="muted"><strong>Recorded operator rationale (not verified evidence):</strong> Check source budget, route identity and approved allocation limits</p><h3>Tool input</h3><pre>{}</pre><h3>Tool result</h3><pre>{
+  &quot;ceiling&quot;: 7500000,
+  &quot;allocated&quot;: 6700000,
+  &quot;unallocated&quot;: 800000,
+  &quot;caseConstraints&quot;: {
+    &quot;month&quot;: &quot;2027-03&quot;,
+    &quot;maxTransfer&quot;: 50000,
+    &quot;minRevenueUplift&quot;: 64000,
+    &quot;requiredFrom&quot;: &quot;C2&quot;,
+    &quot;requiredTo&quot;: &quot;H2&quot;
+  },
+  &quot;lines&quot;: [
+    {
+      &quot;id&quot;: &quot;S0&quot;,
+      &quot;campaign&quot;: &quot;Discovery Reels&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;allocation&quot;: 900000,
+      &quot;spend&quot;: 780000,
+      &quot;taskFundingRequired&quot;: true,
+      &quot;minRemaining&quot;: 780000,
+      &quot;maxAvailable&quot;: 120000
+    },
+    {
+      &quot;id&quot;: &quot;S1&quot;,
+      &quot;campaign&quot;: &quot;Discovery Reels&quot;,
+      &quot;month&quot;: &quot;2027-02&quot;,
+      &quot;allocation&quot;: 900000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 900000
+    },
+    {
+      &quot;id&quot;: &quot;S2&quot;,
+      &quot;campaign&quot;: &quot;Discovery Reels&quot;,
+      &quot;month&quot;: &quot;2027-03&quot;,
+      &quot;allocation&quot;: 900000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 900000
+    },
+    {
+      &quot;id&quot;: &quot;H0&quot;,
+      &quot;campaign&quot;: &quot;High-Intent Search&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;allocation&quot;: 800000,
+      &quot;spend&quot;: 710000,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 710000,
+      &quot;maxAvailable&quot;: 90000
+    },
+    {
+      &quot;id&quot;: &quot;H1&quot;,
+      &quot;campaign&quot;: &quot;High-Intent Search&quot;,
+      &quot;month&quot;: &quot;2027-02&quot;,
+      &quot;allocation&quot;: 900000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 900000
+    },
+    {
+      &quot;id&quot;: &quot;H2&quot;,
+      &quot;campaign&quot;: &quot;High-Intent Search&quot;,
+      &quot;month&quot;: &quot;2027-03&quot;,
+      &quot;allocation&quot;: 1000000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: true,
+      &quot;minRemaining&quot;: 1,
+      &quot;maxAvailable&quot;: 999999
+    },
+    {
+      &quot;id&quot;: &quot;C0&quot;,
+      &quot;campaign&quot;: &quot;Creator First Look&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;allocation&quot;: 500000,
+      &quot;spend&quot;: 450000,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 450000,
+      &quot;maxAvailable&quot;: 50000
+    },
+    {
+      &quot;id&quot;: &quot;C1&quot;,
+      &quot;campaign&quot;: &quot;Creator First Look&quot;,
+      &quot;month&quot;: &quot;2027-02&quot;,
+      &quot;allocation&quot;: 400000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 400000
+    },
+    {
+      &quot;id&quot;: &quot;C2&quot;,
+      &quot;campaign&quot;: &quot;Creator First Look&quot;,
+      &quot;month&quot;: &quot;2027-03&quot;,
+      &quot;allocation&quot;: 400000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 400000
+    }
+  ]
+}</pre></div></details></li><li><details><summary>5. Evaluate ₹40,000 transfer <span>evaluate</span></summary><div><p>Base modeled revenue uplift of ₹52,000 missed the ₹64,000 floor.</p><p class="muted"><strong>Recorded operator rationale (not verified evidence):</strong> Try smaller pilot first to protect creator investment; check confirmed revenue target</p><h3>Tool input</h3><pre>{
+  &quot;from&quot;: &quot;C2&quot;,
+  &quot;to&quot;: &quot;H2&quot;,
+  &quot;amount&quot;: 40000
+}</pre><h3>Tool result</h3><pre>{
+  &quot;status&quot;: &quot;constraint_failed&quot;,
+  &quot;proposal&quot;: {
+    &quot;from&quot;: &quot;C2&quot;,
+    &quot;to&quot;: &quot;H2&quot;,
+    &quot;amount&quot;: 40000
+  },
+  &quot;checks&quot;: {
+    &quot;totalUnchanged&quot;: true,
+    &quot;withinCeiling&quot;: true,
+    &quot;actualsUnchanged&quot;: true,
+    &quot;baselineUnchanged&quot;: true,
+    &quot;requestedMonth&quot;: true,
+    &quot;requiredRoute&quot;: true,
+    &quot;amountCap&quot;: true,
+    &quot;exactAmount&quot;: true,
+    &quot;minimumFunding&quot;: true,
+    &quot;revenueTarget&quot;: false
+  },
+  &quot;from&quot;: {
+    &quot;id&quot;: &quot;C2&quot;,
+    &quot;before&quot;: 400000,
+    &quot;after&quot;: 360000
+  },
+  &quot;to&quot;: {
+    &quot;id&quot;: &quot;H2&quot;,
+    &quot;before&quot;: 1000000,
+    &quot;after&quot;: 1040000
+  },
+  &quot;outcomes&quot;: [
+    {
+      &quot;scenario&quot;: &quot;Base&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 14321360,
+        &quot;orders&quot;: 15990,
+        &quot;contribution&quot;: 1176748,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 14373360,
+        &quot;orders&quot;: 16045,
+        &quot;contribution&quot;: 1205348,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 52000,
+      &quot;deltaOrders&quot;: 55,
+      &quot;deltaContribution&quot;: 28600
+    },
+    {
+      &quot;scenario&quot;: &quot;Optimistic&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 17152959,
+        &quot;orders&quot;: 18056,
+        &quot;contribution&quot;: 2734127.45,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 17218342,
+        &quot;orders&quot;: 18120,
+        &quot;contribution&quot;: 2770088.1,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 65383,
+      &quot;deltaOrders&quot;: 64,
+      &quot;deltaContribution&quot;: 35960.65
+    },
+    {
+      &quot;scenario&quot;: &quot;Pessimistic&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 11875651,
+        &quot;orders&quot;: 14034,
+        &quot;contribution&quot;: -168391.95,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 11914824,
+        &quot;orders&quot;: 14079,
+        &quot;contribution&quot;: -146846.8,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 39173,
+      &quot;deltaOrders&quot;: 45,
+      &quot;deltaContribution&quot;: 21545.15
+    }
+  ]
+}</pre></div></details></li><li><details><summary>6. Evaluate revised ₹50,000 transfer <span>evaluate</span></summary><div><p>Base modeled revenue uplift of ₹64,320 cleared the floor and other checks.</p><p class="muted"><strong>Recorded operator rationale (not verified evidence):</strong> Smaller pilot missed the confirmed revenue floor; test the permitted maximum and validate remaining flags</p><h3>Tool input</h3><pre>{
+  &quot;from&quot;: &quot;C2&quot;,
+  &quot;to&quot;: &quot;H2&quot;,
+  &quot;amount&quot;: 50000
+}</pre><h3>Tool result</h3><pre>{
+  &quot;status&quot;: &quot;feasible&quot;,
+  &quot;proposal&quot;: {
+    &quot;from&quot;: &quot;C2&quot;,
+    &quot;to&quot;: &quot;H2&quot;,
+    &quot;amount&quot;: 50000
+  },
+  &quot;checks&quot;: {
+    &quot;totalUnchanged&quot;: true,
+    &quot;withinCeiling&quot;: true,
+    &quot;actualsUnchanged&quot;: true,
+    &quot;baselineUnchanged&quot;: true,
+    &quot;requestedMonth&quot;: true,
+    &quot;requiredRoute&quot;: true,
+    &quot;amountCap&quot;: true,
+    &quot;exactAmount&quot;: true,
+    &quot;minimumFunding&quot;: true,
+    &quot;revenueTarget&quot;: true
+  },
+  &quot;from&quot;: {
+    &quot;id&quot;: &quot;C2&quot;,
+    &quot;before&quot;: 400000,
+    &quot;after&quot;: 350000
+  },
+  &quot;to&quot;: {
+    &quot;id&quot;: &quot;H2&quot;,
+    &quot;before&quot;: 1000000,
+    &quot;after&quot;: 1050000
+  },
+  &quot;outcomes&quot;: [
+    {
+      &quot;scenario&quot;: &quot;Base&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 14321360,
+        &quot;orders&quot;: 15990,
+        &quot;contribution&quot;: 1176748,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 14385680,
+        &quot;orders&quot;: 16058,
+        &quot;contribution&quot;: 1212124,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 64320,
+      &quot;deltaOrders&quot;: 68,
+      &quot;deltaContribution&quot;: 35376
+    },
+    {
+      &quot;scenario&quot;: &quot;Optimistic&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 17152959,
+        &quot;orders&quot;: 18056,
+        &quot;contribution&quot;: 2734127.45,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 17234693,
+        &quot;orders&quot;: 18136,
+        &quot;contribution&quot;: 2779081.15,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 81734,
+      &quot;deltaOrders&quot;: 80,
+      &quot;deltaContribution&quot;: 44953.7
+    },
+    {
+      &quot;scenario&quot;: &quot;Pessimistic&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 11875651,
+        &quot;orders&quot;: 14034,
+        &quot;contribution&quot;: -168391.95,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 11925239,
+        &quot;orders&quot;: 14091,
+        &quot;contribution&quot;: -141118.55,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 49588,
+      &quot;deltaOrders&quot;: 57,
+      &quot;deltaContribution&quot;: 27273.4
+    }
+  ],
+  &quot;objectiveEligible&quot;: true
+}</pre></div></details></li><li><details><summary>7. Escalate eligible evaluation <span>escalate</span></summary><div><p>Verified evidence re-computed from step 6; pending simulated human review.</p><p class="muted"><strong>Recorded operator rationale (not verified evidence):</strong> Use only the eligible referenced evaluation; flag marginal efficiency and awareness effects for simulated pilot review</p><h3>Tool input</h3><pre>{
+  &quot;decision&quot;: &quot;recommend&quot;,
+  &quot;evidenceStep&quot;: 6,
+  &quot;commentaryCodes&quot;: [
+    &quot;awareness&quot;,
+    &quot;marginal_efficiency&quot;,
+    &quot;attribution&quot;,
+    &quot;scenario_uncertainty&quot;
+  ]
+}</pre><h3>Tool result</h3><pre>{
+  &quot;status&quot;: &quot;PENDING_HUMAN_APPROVAL&quot;,
+  &quot;decisionText&quot;: &quot;A validated simulated transfer is eligible for human pilot review.&quot;,
+  &quot;evidenceStep&quot;: 6,
+  &quot;verifiedFinancialEvidence&quot;: {
+    &quot;source&quot;: &quot;Deterministic calculator re-evaluation&quot;,
+    &quot;classification&quot;: &quot;MODELED_ATTRIBUTED_FORECAST_NOT_REALIZED_OR_GUARANTEED&quot;,
+    &quot;evidenceStep&quot;: 6,
+    &quot;proposal&quot;: {
+      &quot;from&quot;: &quot;C2&quot;,
+      &quot;to&quot;: &quot;H2&quot;,
+      &quot;amount&quot;: 50000
+    },
+    &quot;from&quot;: {
+      &quot;id&quot;: &quot;C2&quot;,
+      &quot;before&quot;: 400000,
+      &quot;after&quot;: 350000
+    },
+    &quot;to&quot;: {
+      &quot;id&quot;: &quot;H2&quot;,
+      &quot;before&quot;: 1000000,
+      &quot;after&quot;: 1050000
+    },
+    &quot;checks&quot;: {
+      &quot;totalUnchanged&quot;: true,
+      &quot;withinCeiling&quot;: true,
+      &quot;actualsUnchanged&quot;: true,
+      &quot;baselineUnchanged&quot;: true,
+      &quot;requestedMonth&quot;: true,
+      &quot;requiredRoute&quot;: true,
+      &quot;amountCap&quot;: true,
+      &quot;exactAmount&quot;: true,
+      &quot;minimumFunding&quot;: true,
+      &quot;revenueTarget&quot;: true
+    },
+    &quot;outcomes&quot;: [
+      {
+        &quot;scenario&quot;: &quot;Base&quot;,
+        &quot;deltaRevenue&quot;: 64320,
+        &quot;deltaContribution&quot;: 35376,
+        &quot;deltaOrders&quot;: 68,
+        &quot;before&quot;: {
+          &quot;revenue&quot;: 14321360,
+          &quot;orders&quot;: 15990,
+          &quot;contribution&quot;: 1176748,
+          &quot;allocated&quot;: 6700000,
+          &quot;actualSpend&quot;: 1940000
+        },
+        &quot;after&quot;: {
+          &quot;revenue&quot;: 14385680,
+          &quot;orders&quot;: 16058,
+          &quot;contribution&quot;: 1212124,
+          &quot;allocated&quot;: 6700000,
+          &quot;actualSpend&quot;: 1940000
+        }
+      },
+      {
+        &quot;scenario&quot;: &quot;Optimistic&quot;,
+        &quot;deltaRevenue&quot;: 81734,
+        &quot;deltaContribution&quot;: 44953.7,
+        &quot;deltaOrders&quot;: 80,
+        &quot;before&quot;: {
+          &quot;revenue&quot;: 17152959,
+          &quot;orders&quot;: 18056,
+          &quot;contribution&quot;: 2734127.45,
+          &quot;allocated&quot;: 6700000,
+          &quot;actualSpend&quot;: 1940000
+        },
+        &quot;after&quot;: {
+          &quot;revenue&quot;: 17234693,
+          &quot;orders&quot;: 18136,
+          &quot;contribution&quot;: 2779081.15,
+          &quot;allocated&quot;: 6700000,
+          &quot;actualSpend&quot;: 1940000
+        }
+      },
+      {
+        &quot;scenario&quot;: &quot;Pessimistic&quot;,
+        &quot;deltaRevenue&quot;: 49588,
+        &quot;deltaContribution&quot;: 27273.4,
+        &quot;deltaOrders&quot;: 57,
+        &quot;before&quot;: {
+          &quot;revenue&quot;: 11875651,
+          &quot;orders&quot;: 14034,
+          &quot;contribution&quot;: -168391.95,
+          &quot;allocated&quot;: 6700000,
+          &quot;actualSpend&quot;: 1940000
+        },
+        &quot;after&quot;: {
+          &quot;revenue&quot;: 11925239,
+          &quot;orders&quot;: 14091,
+          &quot;contribution&quot;: -141118.55,
+          &quot;allocated&quot;: 6700000,
+          &quot;actualSpend&quot;: 1940000
+        }
+      }
+    ]
+  },
+  &quot;qualitativeCommentary&quot;: {
+    &quot;source&quot;: &quot;LLM-selected qualitative risk codes; fixed explanatory text, not verified financial results&quot;,
+    &quot;items&quot;: [
+      {
+        &quot;code&quot;: &quot;awareness&quot;,
+        &quot;text&quot;: &quot;Assess potential awareness and trial-building effects before reducing campaign funding.&quot;
+      },
+      {
+        &quot;code&quot;: &quot;marginal_efficiency&quot;,
+        &quot;text&quot;: &quot;Validate marginal acquisition efficiency before scaling.&quot;
+      },
+      {
+        &quot;code&quot;: &quot;attribution&quot;,
+        &quot;text&quot;: &quot;Attributed performance is not proof of incremental impact.&quot;
+      },
+      {
+        &quot;code&quot;: &quot;scenario_uncertainty&quot;,
+        &quot;text&quot;: &quot;Forecast scenarios reflect assumptions; outcomes may differ.&quot;
+      }
+    ]
+  },
+  &quot;requestedApprover&quot;: &quot;Finance + Brand/Growth&quot;,
+  &quot;approvalGranted&quot;: false,
+  &quot;liveWrite&quot;: false
+}</pre></div></details></li></ol></section>
+<section class="panel" aria-labelledby="evidence"><h2 id="evidence">Deterministic financial evidence</h2><div class="table-wrap"><table><thead><tr><th scope="col">Transfer</th><th scope="col">Base modeled revenue uplift</th><th scope="col">Base modeled contribution uplift</th><th scope="col">Validation</th></tr></thead><tbody><tr><td>₹40,000</td><td>₹52,000</td><td>₹28,600</td><td>Revenue floor missed</td></tr><tr><td>₹50,000</td><td>₹64,320</td><td>₹35,376</td><td>Eligible for review</td></tr></tbody></table></div><p><span class="badge">Pending simulated human review</span> No approval was granted and no live financial write occurred.</p><p class="muted">Modeled attributed forecasts are not realized, guaranteed or causal returns.</p></section>
+<section class="panel"><h2>Agent-selected qualitative considerations</h2><ul><li>Assess potential awareness and trial-building effects before reducing campaign funding.</li><li>Validate marginal acquisition efficiency before scaling.</li><li>Attributed performance is not proof of incremental impact.</li><li>Forecast scenarios reflect assumptions; outcomes may differ.</li></ul><p class="muted">These controlled risk notes are separate from the verified financial evidence.</p></section>
+<section class="panel"><h2>Governance and source</h2><p>V3 requires explicit confirmation of a supported objective. The backend recomputes the referenced evaluation and rejects unverified financial recommendation fields.</p><nav class="case-nav" aria-label="Source and evidence"><a href="./backend/evidence/v3-work-trace.json">V3 trace JSON</a><a href="https://github.com/SimronMeher-git/closed-loop-marketing/tree/main/advisor">Source, architecture and tests</a><a href="https://github.com/SimronMeher-git/closed-loop-marketing/blob/main/advisor/CASE_STUDY.md">Commercial case study</a></nav><h3 style="margin-top:1rem">Historical evidence · pre-remediation</h3><p class="muted">V1/V2 recordings are historical, not current V3 recommendations or approvals.</p><nav class="case-nav" aria-label="Historical evidence"><a href="./backend/public/recorded.html">V1 historical scenarios</a><a href="./backend/public/live-evidence.html">V2 historical Work session</a></nav></section>
+<footer>Self-directed, AI-assisted portfolio by Simron Meher · Synthetic data only</footer></main></body></html>

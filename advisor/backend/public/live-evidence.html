@@ -1,0 +1,453 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Strategy Advisor — recorded live run</title><style>:root{--green:#183b33;--accent:#176f5e;--bg:#f4f7f4;--paper:#fff;--ink:#182f2a;--muted:#5a6b65;--line:#d5dfd8;--gold:#a16c1e}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}header{height:70px;background:var(--green);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 24px}.brand{display:flex;gap:12px;align-items:center}.brand small{display:block;color:#d4e4db;font-size:12px}.logo{font-weight:750;border:1px solid #7ba497;padding:8px;border-radius:9px}.tag{font-size:12px;border:1px solid #648378;padding:6px 10px;border-radius:20px}.layout{display:grid;grid-template-columns:215px 1fr;min-height:calc(100vh - 70px)}aside{background:white;border-right:1px solid var(--line);padding:25px 14px}aside a{display:block;color:var(--green);text-decoration:none;padding:11px 10px;border-radius:8px;margin:5px 0}aside a.active{background:#e6f2ea;font-weight:700}aside p{font-size:12px;color:var(--muted);margin:36px 10px}.eyebrow{font-size:11px;letter-spacing:.12em;font-weight:750;color:var(--accent)}main{padding:30px clamp(16px,3vw,40px);max-width:1400px}h1{font-size:clamp(30px,3vw,42px);margin:7px 0;letter-spacing:-.7px}h2{font-size:19px;margin:0 0 14px}p{margin:8px 0 14px}.lead{color:var(--muted)}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.metrics div{background:white;border:1px solid var(--line);border-radius:10px;padding:13px}.metrics small{display:block;font-size:12px;color:var(--muted)}.metrics strong{font-size:25px;color:var(--green)}.workspace{display:grid;grid-template-columns:minmax(260px,.9fr) minmax(320px,1.1fr);gap:16px;align-items:start}.panel{padding:20px;background:white;border:1px solid var(--line);border-radius:12px;min-width:0}label{display:block;font-size:13px;font-weight:650;margin:11px 0}input,select,textarea{display:block;width:100%;font:inherit;color:var(--ink);border:1px solid #bacdc3;border-radius:7px;padding:9px;background:white;margin-top:5px;min-width:0}textarea{resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.check{display:flex;align-items:center;gap:8px;font-weight:500}.check input{width:auto;margin:0}.note{font-size:13px;color:var(--muted)}button{background:var(--green);color:white;padding:10px 14px;border:1px solid var(--green);font:inherit;font-weight:650;border-radius:8px;cursor:pointer}button:hover{filter:brightness(1.15)}button:disabled{opacity:.5;cursor:not-allowed}.secondary{color:var(--green);background:white;border:1px solid var(--line);font-size:13px}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:8px}.sectionhead h2{margin:0}.pill{border-radius:20px;padding:4px 9px;background:#e7f0e9;font-size:11px;font-weight:700;color:var(--green)}#operator{padding:12px;border:1px dashed #9bb6a8;border-radius:8px;background:#f5faf6;margin:12px 0}#operator code{display:block;overflow-wrap:anywhere;margin:8px 0;font-size:11px}.empty{padding:38px 10px;text-align:center;background:var(--bg);border-radius:8px;color:var(--muted)}details{border:1px solid var(--line);padding:10px;border-radius:8px;margin:10px 0}summary{cursor:pointer;font-size:14px;font-weight:650}.step summary{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.step .pill{margin-left:auto}.step p{font-size:13px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:10px;border-radius:8px;font-size:11px;max-height:280px;overflow:auto}.stepNum{background:#e4ece6;border-radius:5px;padding:1px 6px}#decision{border-top:1px solid var(--line);margin:20px 0;padding-top:18px}.resultsTable{width:100%;border-collapse:collapse;font-size:12px}td,th{padding:7px;border-bottom:1px solid var(--line);text-align:right}td:first-child,th:first-child{text-align:left}.actions{display:flex;flex-wrap:wrap;gap:8px}.error{color:#9c2929;font-size:13px}footer{margin:24px 0;color:var(--muted);font-size:12px}[hidden]{display:none!important}@media(max-width:950px){.layout{grid-template-columns:1fr}aside{display:flex;align-items:center;gap:8px;overflow:auto;padding:8px 12px;border-right:0;border-bottom:1px solid var(--line)}aside .eyebrow,aside p{display:none}aside a{white-space:nowrap;font-size:13px}.workspace{grid-template-columns:1fr}}@media(max-width:550px){header{padding:0 12px}.tag{display:none}.metrics{grid-template-columns:1fr 1fr}.formgrid{grid-template-columns:1fr}.panel{padding:14px}}
+</style></head><body><div style="padding:12px;background:#fff1cf;color:#4a3510;font:600 14px system-ui">Historical evidence from a pre-remediation release. Raw commentary was not subject to V3 grounding and objective-confirmation controls. This is not an active recommendation or current approval.</div><header><div class="brand"><div class="logo">JG</div><div><strong>Jal &amp; Grove</strong><small>Commercial strategy · Simron Meher</small></div></div><span class="tag">Recorded evidence</span></header><main style="max-width:1000px;margin:auto"><div class="eyebrow">ACTUAL WORK LLM / HTTP SESSION</div><h1>AI Strategy Advisor</h1><p class="lead">Offline preview of a genuine fresh Work-agent execution through the new session API. This file is an evidence viewer, not a live LLM runtime.</p><div class="metrics"><div><small>Requested transfer</small><strong>₹1.5L</strong></div><div><small>Feasible revision</small><strong>₹1.2L</strong></div><div><small>Base revenue uplift</small><strong>₹1,32,500</strong></div><div><small>Base contribution uplift</small><strong>₹72,875</strong></div></div><section class="panel"><h2>Commercial objective</h2><p>Recommend a January Discovery-to-Search shift. Stakeholder requests ₹150,000 but permits a smaller transfer if funding is insufficient; prioritize positive modeled contribution and preserve actual spend.</p><h2>Execution timeline · 8 actual steps</h2><details class="step"><summary><span class="stepNum">1</span> objective <span class="pill">recorded</span></summary><p>Interpret stakeholder request and budget constraint</p><pre>{
+  &quot;objective&quot;: &quot;Recommend a January Discovery-to-Search shift. Stakeholder requests ₹150,000 but permits a smaller transfer if funding is insufficient; prioritize positive modeled contribution and preserve actual spend.&quot;,
+  &quot;interpretation&quot;: &quot;Preserve observed spend, test the requested January transfer up to ₹1.5 lakh, revise to an affordable amount if rejected, seek positive modeled contribution.&quot;,
+  &quot;constraints&quot;: {
+    &quot;objective&quot;: &quot;Recommend a January Discovery-to-Search shift. Stakeholder requests ₹150,000 but permits a smaller transfer if funding is insufficient; prioritize positive modeled contribution and preserve actual spend.&quot;,
+    &quot;month&quot;: &quot;2027-01&quot;,
+    &quot;maxTransfer&quot;: 150000,
+    &quot;requiredFrom&quot;: &quot;S0&quot;,
+    &quot;requiredTo&quot;: &quot;H0&quot;
+  }
+}</pre></details><details class="step"><summary><span class="stepNum">2</span> audit <span class="pill">recorded</span></summary><p>Check historic completeness before making calculations</p><pre>{
+  &quot;complete&quot;: true,
+  &quot;missing&quot;: [],
+  &quot;actualPeriod&quot;: &quot;2027-01&quot;,
+  &quot;futurePeriods&quot;: [
+    &quot;2027-02&quot;,
+    &quot;2027-03&quot;
+  ],
+  &quot;margin&quot;: 0.55,
+  &quot;assumptions&quot;: {
+    &quot;Base&quot;: {
+      &quot;cpa&quot;: 1,
+      &quot;aov&quot;: 1
+    },
+    &quot;Optimistic&quot;: {
+      &quot;cpa&quot;: 0.85,
+      &quot;aov&quot;: 1.08
+    },
+    &quot;Pessimistic&quot;: {
+      &quot;cpa&quot;: 1.2,
+      &quot;aov&quot;: 0.92
+    }
+  }
+}</pre></details><details class="step"><summary><span class="stepNum">3</span> evaluate <span class="pill">invalid</span></summary><p>Validate stakeholder requested transfer against actual spend and task funding</p><pre>{
+  &quot;status&quot;: &quot;invalid&quot;,
+  &quot;proposal&quot;: {
+    &quot;from&quot;: &quot;S0&quot;,
+    &quot;to&quot;: &quot;H0&quot;,
+    &quot;amount&quot;: 150000
+  },
+  &quot;reason&quot;: &quot;Transfer exceeds the source budget remaining after actual spend.&quot;
+}</pre></details><details class="step"><summary><span class="stepNum">4</span> limits <span class="pill">recorded</span></summary><p>Identify maximum affordable January source transfer after validation failed</p><pre>{
+  &quot;ceiling&quot;: 7500000,
+  &quot;allocated&quot;: 6700000,
+  &quot;unallocated&quot;: 800000,
+  &quot;caseConstraints&quot;: {
+    &quot;month&quot;: &quot;2027-01&quot;,
+    &quot;maxTransfer&quot;: 150000,
+    &quot;requiredFrom&quot;: &quot;S0&quot;,
+    &quot;requiredTo&quot;: &quot;H0&quot;
+  },
+  &quot;lines&quot;: [
+    {
+      &quot;id&quot;: &quot;S0&quot;,
+      &quot;campaign&quot;: &quot;Discovery Reels&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;allocation&quot;: 900000,
+      &quot;spend&quot;: 780000,
+      &quot;taskFundingRequired&quot;: true,
+      &quot;minRemaining&quot;: 780000,
+      &quot;maxAvailable&quot;: 120000
+    },
+    {
+      &quot;id&quot;: &quot;S1&quot;,
+      &quot;campaign&quot;: &quot;Discovery Reels&quot;,
+      &quot;month&quot;: &quot;2027-02&quot;,
+      &quot;allocation&quot;: 900000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 900000
+    },
+    {
+      &quot;id&quot;: &quot;S2&quot;,
+      &quot;campaign&quot;: &quot;Discovery Reels&quot;,
+      &quot;month&quot;: &quot;2027-03&quot;,
+      &quot;allocation&quot;: 900000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 900000
+    },
+    {
+      &quot;id&quot;: &quot;H0&quot;,
+      &quot;campaign&quot;: &quot;High-Intent Search&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;allocation&quot;: 800000,
+      &quot;spend&quot;: 710000,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 710000,
+      &quot;maxAvailable&quot;: 90000
+    },
+    {
+      &quot;id&quot;: &quot;H1&quot;,
+      &quot;campaign&quot;: &quot;High-Intent Search&quot;,
+      &quot;month&quot;: &quot;2027-02&quot;,
+      &quot;allocation&quot;: 900000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 900000
+    },
+    {
+      &quot;id&quot;: &quot;H2&quot;,
+      &quot;campaign&quot;: &quot;High-Intent Search&quot;,
+      &quot;month&quot;: &quot;2027-03&quot;,
+      &quot;allocation&quot;: 1000000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: true,
+      &quot;minRemaining&quot;: 1,
+      &quot;maxAvailable&quot;: 999999
+    },
+    {
+      &quot;id&quot;: &quot;C0&quot;,
+      &quot;campaign&quot;: &quot;Creator First Look&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;allocation&quot;: 500000,
+      &quot;spend&quot;: 450000,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 450000,
+      &quot;maxAvailable&quot;: 50000
+    },
+    {
+      &quot;id&quot;: &quot;C1&quot;,
+      &quot;campaign&quot;: &quot;Creator First Look&quot;,
+      &quot;month&quot;: &quot;2027-02&quot;,
+      &quot;allocation&quot;: 400000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 400000
+    },
+    {
+      &quot;id&quot;: &quot;C2&quot;,
+      &quot;campaign&quot;: &quot;Creator First Look&quot;,
+      &quot;month&quot;: &quot;2027-03&quot;,
+      &quot;allocation&quot;: 400000,
+      &quot;spend&quot;: 0,
+      &quot;taskFundingRequired&quot;: false,
+      &quot;minRemaining&quot;: 0,
+      &quot;maxAvailable&quot;: 400000
+    }
+  ]
+}</pre></details><details class="step"><summary><span class="stepNum">5</span> performance <span class="pill">ok</span></summary><p>Check actual observed acquisition and contribution to substantiate revised direction</p><pre>{
+  &quot;status&quot;: &quot;ok&quot;,
+  &quot;portfolio&quot;: {
+    &quot;spend&quot;: 1940000,
+    &quot;clicks&quot;: 51800,
+    &quot;impressions&quot;: 3390000,
+    &quot;conversions&quot;: 4270,
+    &quot;revenue&quot;: 3849000,
+    &quot;baseline&quot;: 6700000,
+    &quot;planned&quot;: 6700000,
+    &quot;revision&quot;: 0,
+    &quot;baselineVariance&quot;: 4760000,
+    &quot;variance&quot;: 4760000,
+    &quot;utilization&quot;: 0.28955223880597014,
+    &quot;ctr&quot;: 0.01528023598820059,
+    &quot;cvr&quot;: 0.08243243243243244,
+    &quot;cpa&quot;: 454.3325526932084,
+    &quot;roas&quot;: 1.984020618556701,
+    &quot;roi&quot;: 0.09121134020618557
+  },
+  &quot;campaigns&quot;: [
+    {
+      &quot;campaign&quot;: &quot;Discovery Reels&quot;,
+      &quot;id&quot;: &quot;social&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;targetCPA&quot;: 480,
+      &quot;spend&quot;: 780000,
+      &quot;clicks&quot;: 14500,
+      &quot;impressions&quot;: 1600000,
+      &quot;conversions&quot;: 900,
+      &quot;revenue&quot;: 765000,
+      &quot;baseline&quot;: 900000,
+      &quot;planned&quot;: 900000,
+      &quot;revision&quot;: 0,
+      &quot;baselineVariance&quot;: 120000,
+      &quot;variance&quot;: 120000,
+      &quot;utilization&quot;: 0.8666666666666667,
+      &quot;ctr&quot;: 0.0090625,
+      &quot;cvr&quot;: 0.06206896551724138,
+      &quot;cpa&quot;: 866.67,
+      &quot;roas&quot;: 0.98,
+      &quot;roi&quot;: -0.460576923076923,
+      &quot;cpaGapPct&quot;: 80.56,
+      &quot;contribution&quot;: -359250
+    },
+    {
+      &quot;campaign&quot;: &quot;High-Intent Search&quot;,
+      &quot;id&quot;: &quot;search&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;targetCPA&quot;: 320,
+      &quot;spend&quot;: 710000,
+      &quot;clicks&quot;: 24500,
+      &quot;impressions&quot;: 910000,
+      &quot;conversions&quot;: 2550,
+      &quot;revenue&quot;: 2346000,
+      &quot;baseline&quot;: 800000,
+      &quot;planned&quot;: 800000,
+      &quot;revision&quot;: 0,
+      &quot;baselineVariance&quot;: 90000,
+      &quot;variance&quot;: 90000,
+      &quot;utilization&quot;: 0.8875,
+      &quot;ctr&quot;: 0.026923076923076925,
+      &quot;cvr&quot;: 0.10408163265306122,
+      &quot;cpa&quot;: 278.43,
+      &quot;roas&quot;: 3.3,
+      &quot;roi&quot;: 0.8173239436619718,
+      &quot;cpaGapPct&quot;: -12.99,
+      &quot;contribution&quot;: 580300
+    },
+    {
+      &quot;campaign&quot;: &quot;Creator First Look&quot;,
+      &quot;id&quot;: &quot;creator&quot;,
+      &quot;month&quot;: &quot;2027-01&quot;,
+      &quot;targetCPA&quot;: 565,
+      &quot;spend&quot;: 450000,
+      &quot;clicks&quot;: 12800,
+      &quot;impressions&quot;: 880000,
+      &quot;conversions&quot;: 820,
+      &quot;revenue&quot;: 738000,
+      &quot;baseline&quot;: 500000,
+      &quot;planned&quot;: 500000,
+      &quot;revision&quot;: 0,
+      &quot;baselineVariance&quot;: 50000,
+      &quot;variance&quot;: 50000,
+      &quot;utilization&quot;: 0.9,
+      &quot;ctr&quot;: 0.014545454545454545,
+      &quot;cvr&quot;: 0.0640625,
+      &quot;cpa&quot;: 548.78,
+      &quot;roas&quot;: 1.64,
+      &quot;roi&quot;: -0.09799999999999986,
+      &quot;cpaGapPct&quot;: -2.87,
+      &quot;contribution&quot;: -44100
+    }
+  ]
+}</pre></details><details class="step"><summary><span class="stepNum">6</span> evaluate <span class="pill">feasible</span></summary><p>Compare a smaller pilot to avoid fully exhausting unspent Discovery funds</p><pre>{
+  &quot;status&quot;: &quot;feasible&quot;,
+  &quot;proposal&quot;: {
+    &quot;from&quot;: &quot;S0&quot;,
+    &quot;to&quot;: &quot;H0&quot;,
+    &quot;amount&quot;: 60000
+  },
+  &quot;checks&quot;: {
+    &quot;totalUnchanged&quot;: true,
+    &quot;withinCeiling&quot;: true,
+    &quot;actualsUnchanged&quot;: true,
+    &quot;baselineUnchanged&quot;: true,
+    &quot;requestedMonth&quot;: true,
+    &quot;requiredRoute&quot;: true,
+    &quot;amountCap&quot;: true,
+    &quot;exactAmount&quot;: true,
+    &quot;minimumFunding&quot;: true,
+    &quot;revenueTarget&quot;: true
+  },
+  &quot;from&quot;: {
+    &quot;id&quot;: &quot;S0&quot;,
+    &quot;before&quot;: 900000,
+    &quot;after&quot;: 840000
+  },
+  &quot;to&quot;: {
+    &quot;id&quot;: &quot;H0&quot;,
+    &quot;before&quot;: 800000,
+    &quot;after&quot;: 860000
+  },
+  &quot;outcomes&quot;: [
+    {
+      &quot;scenario&quot;: &quot;Base&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 14321360,
+        &quot;orders&quot;: 15990,
+        &quot;contribution&quot;: 1176748,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 14387150,
+        &quot;orders&quot;: 16052,
+        &quot;contribution&quot;: 1212932.5,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 65790,
+      &quot;deltaOrders&quot;: 62,
+      &quot;deltaContribution&quot;: 36184.5
+    },
+    {
+      &quot;scenario&quot;: &quot;Optimistic&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 17152959,
+        &quot;orders&quot;: 18056,
+        &quot;contribution&quot;: 2734127.45,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 17237599,
+        &quot;orders&quot;: 18130,
+        &quot;contribution&quot;: 2780679.45,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 84640,
+      &quot;deltaOrders&quot;: 74,
+      &quot;deltaContribution&quot;: 46552
+    },
+    {
+      &quot;scenario&quot;: &quot;Pessimistic&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 11875651,
+        &quot;orders&quot;: 14034,
+        &quot;contribution&quot;: -168391.95,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 11926361,
+        &quot;orders&quot;: 14086,
+        &quot;contribution&quot;: -140501.45,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 50710,
+      &quot;deltaOrders&quot;: 52,
+      &quot;deltaContribution&quot;: 27890.5
+    }
+  ]
+}</pre></details><details class="step"><summary><span class="stepNum">7</span> evaluate <span class="pill">feasible</span></summary><p>Evaluate the largest affordable transfer under the confirmed cap and compare its forecast</p><pre>{
+  &quot;status&quot;: &quot;feasible&quot;,
+  &quot;proposal&quot;: {
+    &quot;from&quot;: &quot;S0&quot;,
+    &quot;to&quot;: &quot;H0&quot;,
+    &quot;amount&quot;: 120000
+  },
+  &quot;checks&quot;: {
+    &quot;totalUnchanged&quot;: true,
+    &quot;withinCeiling&quot;: true,
+    &quot;actualsUnchanged&quot;: true,
+    &quot;baselineUnchanged&quot;: true,
+    &quot;requestedMonth&quot;: true,
+    &quot;requiredRoute&quot;: true,
+    &quot;amountCap&quot;: true,
+    &quot;exactAmount&quot;: true,
+    &quot;minimumFunding&quot;: true,
+    &quot;revenueTarget&quot;: true
+  },
+  &quot;from&quot;: {
+    &quot;id&quot;: &quot;S0&quot;,
+    &quot;before&quot;: 900000,
+    &quot;after&quot;: 780000
+  },
+  &quot;to&quot;: {
+    &quot;id&quot;: &quot;H0&quot;,
+    &quot;before&quot;: 800000,
+    &quot;after&quot;: 920000
+  },
+  &quot;outcomes&quot;: [
+    {
+      &quot;scenario&quot;: &quot;Base&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 14321360,
+        &quot;orders&quot;: 15990,
+        &quot;contribution&quot;: 1176748,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 14453860,
+        &quot;orders&quot;: 16115,
+        &quot;contribution&quot;: 1249623,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 132500,
+      &quot;deltaOrders&quot;: 125,
+      &quot;deltaContribution&quot;: 72875
+    },
+    {
+      &quot;scenario&quot;: &quot;Optimistic&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 17152959,
+        &quot;orders&quot;: 18056,
+        &quot;contribution&quot;: 2734127.45,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 17322238,
+        &quot;orders&quot;: 18204,
+        &quot;contribution&quot;: 2827230.9,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 169279,
+      &quot;deltaOrders&quot;: 148,
+      &quot;deltaContribution&quot;: 93103.45
+    },
+    {
+      &quot;scenario&quot;: &quot;Pessimistic&quot;,
+      &quot;before&quot;: {
+        &quot;revenue&quot;: 11875651,
+        &quot;orders&quot;: 14034,
+        &quot;contribution&quot;: -168391.95,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;after&quot;: {
+        &quot;revenue&quot;: 11977071,
+        &quot;orders&quot;: 14138,
+        &quot;contribution&quot;: -112610.95,
+        &quot;allocated&quot;: 6700000,
+        &quot;actualSpend&quot;: 1940000
+      },
+      &quot;deltaRevenue&quot;: 101420,
+      &quot;deltaOrders&quot;: 104,
+      &quot;deltaContribution&quot;: 55781
+    }
+  ]
+}</pre></details><details class="step"><summary><span class="stepNum">8</span> escalate <span class="pill">PENDING_HUMAN_APPROVAL</span></summary><p>Reference strongest tested available outcome, retain smaller alternative and escalate strategic trade-off</p><pre>{
+  &quot;status&quot;: &quot;PENDING_HUMAN_APPROVAL&quot;,
+  &quot;recommendation&quot;: &quot;Reject the ₹1.5 lakh request; January Discovery has ₹1.2 lakh unspent. Recommend a conditional ₹1.2 lakh Discovery → Search transfer for Finance and Brand review: Base modeled revenue +₹1,32,500 and contribution +₹72,875; Pessimistic contribution +₹55,781. Discovery CPA ₹866.67 versus Search ₹278.43 supports investigation. The ₹60,000 pilot preserves some Discovery headroom and yields ₹36,184.50 Base contribution. Prefer that smaller pilot if Brand needs further January reach. Validate marginal CPA, task commitments, remaining awareness and attribution before approval; no spend change.&quot;,
+  &quot;evidenceStep&quot;: 7,
+  &quot;proposal&quot;: {
+    &quot;from&quot;: &quot;S0&quot;,
+    &quot;to&quot;: &quot;H0&quot;,
+    &quot;amount&quot;: 120000
+  },
+  &quot;validatedOutcomes&quot;: [
+    {
+      &quot;scenario&quot;: &quot;Base&quot;,
+      &quot;deltaRevenue&quot;: 132500,
+      &quot;deltaContribution&quot;: 72875,
+      &quot;deltaOrders&quot;: 125
+    },
+    {
+      &quot;scenario&quot;: &quot;Optimistic&quot;,
+      &quot;deltaRevenue&quot;: 169279,
+      &quot;deltaContribution&quot;: 93103.45,
+      &quot;deltaOrders&quot;: 148
+    },
+    {
+      &quot;scenario&quot;: &quot;Pessimistic&quot;,
+      &quot;deltaRevenue&quot;: 101420,
+      &quot;deltaContribution&quot;: 55781,
+      &quot;deltaOrders&quot;: 104
+    }
+  ],
+  &quot;requestedApprover&quot;: &quot;Finance + Brand/Growth&quot;,
+  &quot;approvalGranted&quot;: false,
+  &quot;liveWrite&quot;: false
+}</pre></details></section><section class="panel" style="margin-top:16px"><div class="sectionhead"><h2>Final decision</h2><span class="pill">Pending human approval</span></div><p>Reject the ₹1.5 lakh request; January Discovery has ₹1.2 lakh unspent. Recommend a conditional ₹1.2 lakh Discovery → Search transfer for Finance and Brand review: Base modeled revenue +₹1,32,500 and contribution +₹72,875; Pessimistic contribution +₹55,781. Discovery CPA ₹866.67 versus Search ₹278.43 supports investigation. The ₹60,000 pilot preserves some Discovery headroom and yields ₹36,184.50 Base contribution. Prefer that smaller pilot if Brand needs further January reach. Validate marginal CPA, task commitments, remaining awareness and attribution before approval; no spend change.</p><p class="note">No live write. No human approval granted. Modeled attributable forecasts, not realized or causal revenue.</p></section><footer>Synthetic data only · 15 December 2026</footer></main></body></html>

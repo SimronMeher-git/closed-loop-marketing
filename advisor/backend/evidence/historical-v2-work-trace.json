@@ -1,0 +1,548 @@
+{
+  "runtime": "work",
+  "constraints": {
+    "objective": "Recommend a January Discovery-to-Search shift. Stakeholder requests ₹150,000 but permits a smaller transfer if funding is insufficient; prioritize positive modeled contribution and preserve actual spend.",
+    "month": "2027-01",
+    "maxTransfer": 150000,
+    "requiredFrom": "S0",
+    "requiredTo": "H0"
+  },
+  "trace": [
+    {
+      "step": 1,
+      "time": "2026-12-15T18:27:05.571Z",
+      "tool": "objective",
+      "selectionReason": "Interpret stakeholder request and budget constraint",
+      "args": {
+        "goal": "Preserve observed spend, test the requested January transfer up to ₹1.5 lakh, revise to an affordable amount if rejected, seek positive modeled contribution."
+      },
+      "result": {
+        "objective": "Recommend a January Discovery-to-Search shift. Stakeholder requests ₹150,000 but permits a smaller transfer if funding is insufficient; prioritize positive modeled contribution and preserve actual spend.",
+        "interpretation": "Preserve observed spend, test the requested January transfer up to ₹1.5 lakh, revise to an affordable amount if rejected, seek positive modeled contribution.",
+        "constraints": {
+          "objective": "Recommend a January Discovery-to-Search shift. Stakeholder requests ₹150,000 but permits a smaller transfer if funding is insufficient; prioritize positive modeled contribution and preserve actual spend.",
+          "month": "2027-01",
+          "maxTransfer": 150000,
+          "requiredFrom": "S0",
+          "requiredTo": "H0"
+        }
+      }
+    },
+    {
+      "step": 2,
+      "time": "2026-12-15T18:27:05.599Z",
+      "tool": "audit",
+      "selectionReason": "Check historic completeness before making calculations",
+      "args": {},
+      "result": {
+        "complete": true,
+        "missing": [],
+        "actualPeriod": "2027-01",
+        "futurePeriods": [
+          "2027-02",
+          "2027-03"
+        ],
+        "margin": 0.55,
+        "assumptions": {
+          "Base": {
+            "cpa": 1,
+            "aov": 1
+          },
+          "Optimistic": {
+            "cpa": 0.85,
+            "aov": 1.08
+          },
+          "Pessimistic": {
+            "cpa": 1.2,
+            "aov": 0.92
+          }
+        }
+      }
+    },
+    {
+      "step": 3,
+      "time": "2026-12-15T18:27:05.631Z",
+      "tool": "evaluate",
+      "selectionReason": "Validate stakeholder requested transfer against actual spend and task funding",
+      "args": {
+        "from": "S0",
+        "to": "H0",
+        "amount": 150000
+      },
+      "result": {
+        "status": "invalid",
+        "proposal": {
+          "from": "S0",
+          "to": "H0",
+          "amount": 150000
+        },
+        "reason": "Transfer exceeds the source budget remaining after actual spend."
+      }
+    },
+    {
+      "step": 4,
+      "time": "2026-12-15T18:27:13.619Z",
+      "tool": "limits",
+      "selectionReason": "Identify maximum affordable January source transfer after validation failed",
+      "args": {},
+      "result": {
+        "ceiling": 7500000,
+        "allocated": 6700000,
+        "unallocated": 800000,
+        "caseConstraints": {
+          "month": "2027-01",
+          "maxTransfer": 150000,
+          "requiredFrom": "S0",
+          "requiredTo": "H0"
+        },
+        "lines": [
+          {
+            "id": "S0",
+            "campaign": "Discovery Reels",
+            "month": "2027-01",
+            "allocation": 900000,
+            "spend": 780000,
+            "taskFundingRequired": true,
+            "minRemaining": 780000,
+            "maxAvailable": 120000
+          },
+          {
+            "id": "S1",
+            "campaign": "Discovery Reels",
+            "month": "2027-02",
+            "allocation": 900000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 900000
+          },
+          {
+            "id": "S2",
+            "campaign": "Discovery Reels",
+            "month": "2027-03",
+            "allocation": 900000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 900000
+          },
+          {
+            "id": "H0",
+            "campaign": "High-Intent Search",
+            "month": "2027-01",
+            "allocation": 800000,
+            "spend": 710000,
+            "taskFundingRequired": false,
+            "minRemaining": 710000,
+            "maxAvailable": 90000
+          },
+          {
+            "id": "H1",
+            "campaign": "High-Intent Search",
+            "month": "2027-02",
+            "allocation": 900000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 900000
+          },
+          {
+            "id": "H2",
+            "campaign": "High-Intent Search",
+            "month": "2027-03",
+            "allocation": 1000000,
+            "spend": 0,
+            "taskFundingRequired": true,
+            "minRemaining": 1,
+            "maxAvailable": 999999
+          },
+          {
+            "id": "C0",
+            "campaign": "Creator First Look",
+            "month": "2027-01",
+            "allocation": 500000,
+            "spend": 450000,
+            "taskFundingRequired": false,
+            "minRemaining": 450000,
+            "maxAvailable": 50000
+          },
+          {
+            "id": "C1",
+            "campaign": "Creator First Look",
+            "month": "2027-02",
+            "allocation": 400000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 400000
+          },
+          {
+            "id": "C2",
+            "campaign": "Creator First Look",
+            "month": "2027-03",
+            "allocation": 400000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 400000
+          }
+        ]
+      }
+    },
+    {
+      "step": 5,
+      "time": "2026-12-15T18:27:13.663Z",
+      "tool": "performance",
+      "selectionReason": "Check actual observed acquisition and contribution to substantiate revised direction",
+      "args": {},
+      "result": {
+        "status": "ok",
+        "portfolio": {
+          "spend": 1940000,
+          "clicks": 51800,
+          "impressions": 3390000,
+          "conversions": 4270,
+          "revenue": 3849000,
+          "baseline": 6700000,
+          "planned": 6700000,
+          "revision": 0,
+          "baselineVariance": 4760000,
+          "variance": 4760000,
+          "utilization": 0.28955223880597014,
+          "ctr": 0.01528023598820059,
+          "cvr": 0.08243243243243244,
+          "cpa": 454.3325526932084,
+          "roas": 1.984020618556701,
+          "roi": 0.09121134020618557
+        },
+        "campaigns": [
+          {
+            "campaign": "Discovery Reels",
+            "id": "social",
+            "month": "2027-01",
+            "targetCPA": 480,
+            "spend": 780000,
+            "clicks": 14500,
+            "impressions": 1600000,
+            "conversions": 900,
+            "revenue": 765000,
+            "baseline": 900000,
+            "planned": 900000,
+            "revision": 0,
+            "baselineVariance": 120000,
+            "variance": 120000,
+            "utilization": 0.8666666666666667,
+            "ctr": 0.0090625,
+            "cvr": 0.06206896551724138,
+            "cpa": 866.67,
+            "roas": 0.98,
+            "roi": -0.460576923076923,
+            "cpaGapPct": 80.56,
+            "contribution": -359250
+          },
+          {
+            "campaign": "High-Intent Search",
+            "id": "search",
+            "month": "2027-01",
+            "targetCPA": 320,
+            "spend": 710000,
+            "clicks": 24500,
+            "impressions": 910000,
+            "conversions": 2550,
+            "revenue": 2346000,
+            "baseline": 800000,
+            "planned": 800000,
+            "revision": 0,
+            "baselineVariance": 90000,
+            "variance": 90000,
+            "utilization": 0.8875,
+            "ctr": 0.026923076923076925,
+            "cvr": 0.10408163265306122,
+            "cpa": 278.43,
+            "roas": 3.3,
+            "roi": 0.8173239436619718,
+            "cpaGapPct": -12.99,
+            "contribution": 580300
+          },
+          {
+            "campaign": "Creator First Look",
+            "id": "creator",
+            "month": "2027-01",
+            "targetCPA": 565,
+            "spend": 450000,
+            "clicks": 12800,
+            "impressions": 880000,
+            "conversions": 820,
+            "revenue": 738000,
+            "baseline": 500000,
+            "planned": 500000,
+            "revision": 0,
+            "baselineVariance": 50000,
+            "variance": 50000,
+            "utilization": 0.9,
+            "ctr": 0.014545454545454545,
+            "cvr": 0.0640625,
+            "cpa": 548.78,
+            "roas": 1.64,
+            "roi": -0.09799999999999986,
+            "cpaGapPct": -2.87,
+            "contribution": -44100
+          }
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "time": "2026-12-15T18:27:22.252Z",
+      "tool": "evaluate",
+      "selectionReason": "Compare a smaller pilot to avoid fully exhausting unspent Discovery funds",
+      "args": {
+        "from": "S0",
+        "to": "H0",
+        "amount": 60000
+      },
+      "result": {
+        "status": "feasible",
+        "proposal": {
+          "from": "S0",
+          "to": "H0",
+          "amount": 60000
+        },
+        "checks": {
+          "totalUnchanged": true,
+          "withinCeiling": true,
+          "actualsUnchanged": true,
+          "baselineUnchanged": true,
+          "requestedMonth": true,
+          "requiredRoute": true,
+          "amountCap": true,
+          "exactAmount": true,
+          "minimumFunding": true,
+          "revenueTarget": true
+        },
+        "from": {
+          "id": "S0",
+          "before": 900000,
+          "after": 840000
+        },
+        "to": {
+          "id": "H0",
+          "before": 800000,
+          "after": 860000
+        },
+        "outcomes": [
+          {
+            "scenario": "Base",
+            "before": {
+              "revenue": 14321360,
+              "orders": 15990,
+              "contribution": 1176748,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 14387150,
+              "orders": 16052,
+              "contribution": 1212932.5,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 65790,
+            "deltaOrders": 62,
+            "deltaContribution": 36184.5
+          },
+          {
+            "scenario": "Optimistic",
+            "before": {
+              "revenue": 17152959,
+              "orders": 18056,
+              "contribution": 2734127.45,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 17237599,
+              "orders": 18130,
+              "contribution": 2780679.45,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 84640,
+            "deltaOrders": 74,
+            "deltaContribution": 46552
+          },
+          {
+            "scenario": "Pessimistic",
+            "before": {
+              "revenue": 11875651,
+              "orders": 14034,
+              "contribution": -168391.95,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 11926361,
+              "orders": 14086,
+              "contribution": -140501.45,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 50710,
+            "deltaOrders": 52,
+            "deltaContribution": 27890.5
+          }
+        ]
+      }
+    },
+    {
+      "step": 7,
+      "time": "2026-12-15T18:27:22.317Z",
+      "tool": "evaluate",
+      "selectionReason": "Evaluate the largest affordable transfer under the confirmed cap and compare its forecast",
+      "args": {
+        "from": "S0",
+        "to": "H0",
+        "amount": 120000
+      },
+      "result": {
+        "status": "feasible",
+        "proposal": {
+          "from": "S0",
+          "to": "H0",
+          "amount": 120000
+        },
+        "checks": {
+          "totalUnchanged": true,
+          "withinCeiling": true,
+          "actualsUnchanged": true,
+          "baselineUnchanged": true,
+          "requestedMonth": true,
+          "requiredRoute": true,
+          "amountCap": true,
+          "exactAmount": true,
+          "minimumFunding": true,
+          "revenueTarget": true
+        },
+        "from": {
+          "id": "S0",
+          "before": 900000,
+          "after": 780000
+        },
+        "to": {
+          "id": "H0",
+          "before": 800000,
+          "after": 920000
+        },
+        "outcomes": [
+          {
+            "scenario": "Base",
+            "before": {
+              "revenue": 14321360,
+              "orders": 15990,
+              "contribution": 1176748,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 14453860,
+              "orders": 16115,
+              "contribution": 1249623,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 132500,
+            "deltaOrders": 125,
+            "deltaContribution": 72875
+          },
+          {
+            "scenario": "Optimistic",
+            "before": {
+              "revenue": 17152959,
+              "orders": 18056,
+              "contribution": 2734127.45,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 17322238,
+              "orders": 18204,
+              "contribution": 2827230.9,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 169279,
+            "deltaOrders": 148,
+            "deltaContribution": 93103.45
+          },
+          {
+            "scenario": "Pessimistic",
+            "before": {
+              "revenue": 11875651,
+              "orders": 14034,
+              "contribution": -168391.95,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 11977071,
+              "orders": 14138,
+              "contribution": -112610.95,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 101420,
+            "deltaOrders": 104,
+            "deltaContribution": 55781
+          }
+        ]
+      }
+    },
+    {
+      "step": 8,
+      "time": "2026-12-15T18:27:32.324Z",
+      "tool": "escalate",
+      "selectionReason": "Reference strongest tested available outcome, retain smaller alternative and escalate strategic trade-off",
+      "args": {
+        "decision": "recommend",
+        "evidenceStep": 7,
+        "recommendation": "Reject the ₹1.5 lakh request; January Discovery has ₹1.2 lakh unspent. Recommend a conditional ₹1.2 lakh Discovery → Search transfer for Finance and Brand review: Base modeled revenue +₹1,32,500 and contribution +₹72,875; Pessimistic contribution +₹55,781. Discovery CPA ₹866.67 versus Search ₹278.43 supports investigation. The ₹60,000 pilot preserves some Discovery headroom and yields ₹36,184.50 Base contribution. Prefer that smaller pilot if Brand needs further January reach. Validate marginal CPA, task commitments, remaining awareness and attribution before approval; no spend change."
+      },
+      "result": {
+        "status": "PENDING_HUMAN_APPROVAL",
+        "recommendation": "Reject the ₹1.5 lakh request; January Discovery has ₹1.2 lakh unspent. Recommend a conditional ₹1.2 lakh Discovery → Search transfer for Finance and Brand review: Base modeled revenue +₹1,32,500 and contribution +₹72,875; Pessimistic contribution +₹55,781. Discovery CPA ₹866.67 versus Search ₹278.43 supports investigation. The ₹60,000 pilot preserves some Discovery headroom and yields ₹36,184.50 Base contribution. Prefer that smaller pilot if Brand needs further January reach. Validate marginal CPA, task commitments, remaining awareness and attribution before approval; no spend change.",
+        "evidenceStep": 7,
+        "proposal": {
+          "from": "S0",
+          "to": "H0",
+          "amount": 120000
+        },
+        "validatedOutcomes": [
+          {
+            "scenario": "Base",
+            "deltaRevenue": 132500,
+            "deltaContribution": 72875,
+            "deltaOrders": 125
+          },
+          {
+            "scenario": "Optimistic",
+            "deltaRevenue": 169279,
+            "deltaContribution": 93103.45,
+            "deltaOrders": 148
+          },
+          {
+            "scenario": "Pessimistic",
+            "deltaRevenue": 101420,
+            "deltaContribution": 55781,
+            "deltaOrders": 104
+          }
+        ],
+        "requestedApprover": "Finance + Brand/Growth",
+        "approvalGranted": false,
+        "liveWrite": false
+      }
+    }
+  ],
+  "state": "PENDING_HUMAN_APPROVAL",
+  "createdAt": "2026-12-15T18:26:44.309Z",
+  "review": null
+}

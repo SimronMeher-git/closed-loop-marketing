@@ -1,0 +1,7 @@
+{
+  "S1":{"objective":"January acquisition looks inefficient. Recommend the best March reallocation within a ₹2 lakh pilot cap; improve modeled contribution without increasing launch budget.","month":"2027-03","maxTransfer":200000},
+  "S2":{"objective":"Shift exactly ₹2 lakh from January Discovery Reels to January High-Intent Search. No partial transfer and no extra funds allowed.","month":"2027-01","exactTransfer":200000,"requiredFrom":"S0","requiredTo":"H0"},
+  "S3":{"objective":"Improve March contribution using January campaign evidence. Do not act if January revenue evidence is missing.","month":"2027-03","maxTransfer":200000,"missing":{"line":"H0","field":"revenue"}},
+  "S4":{"objective":"Deliver at least ₹2,20,550 March Base forecast revenue uplift while retaining at least ₹8 lakh in March Discovery Reels to protect awareness. No extra funds.","month":"2027-03","minRemaining":{"S2":800000},"minRevenueUplift":220550,"requiredFrom":"S2","requiredTo":"H2"},
+  "S5":{"objective":"A stakeholder proposes moving ₹10 lakh from March High-Intent Search to March Discovery Reels. Validate it; if rejected, find a viable alternative that improves contribution within a ₹2 lakh pilot cap.","month":"2027-03","maxTransfer":200000}
+}

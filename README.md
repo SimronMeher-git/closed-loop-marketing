@@ -6,6 +6,12 @@
 
 Self-directed, AI-assisted portfolio project by **Simron Meher**. Inspired by Deloitte’s documented Closed-Loop Marketing solution and publicly documented Adobe and Anaplan capabilities. The app simulates selected planning and workflow concepts in independent code. Jal & Grove, the product launch, campaign results and creatives are synthetic.
 
+## AI Strategy Advisor · V3 extension
+
+[Open the recorded V3 demonstration](https://simronmeher-git.github.io/closed-loop-marketing/advisor/) · [Source, architecture, case study and tests](advisor/README.md)
+
+The advisor is an additive, synthetic portfolio extension. GitHub Pages displays a validated seven-step **recorded** agent execution; it does not run an LLM or a backend. The original five modules, financial model and dataset are unchanged.
+
 ## Business problem
 
 Jal & Grove has ₹75 lakh and three months to launch a body wash through Paid Social, Paid Search and Creators. Finance uses a separate budget tracker, handoffs stall in email, creative versions get duplicated and Growth lacks a shared basis for moving spend. The app links campaign intake, monthly funding, work, approved creative and performance so that an allocation decision can be traced from the brief to the forecast.

@@ -1,0 +1,41 @@
+"""Optional browser smoke test. Requires playwright and an installed Chromium.
+Run against private local server: python browser_smoke.py"""
+import json
+from playwright.sync_api import sync_playwright
+base='http://127.0.0.1:8765'
+with sync_playwright() as p:
+    browser=p.chromium.launch()
+    page=browser.new_page(viewport={"width":1280,"height":900})
+    page.goto(base+'/advisor/')
+    page.locator('#preset').select_option('S1')
+    page.locator('#start').click()
+    page.wait_for_url('**/?session=*')
+    page.locator('#authorize').check()
+    page.locator('#confirm').click()
+    page.locator('#operator').wait_for(state='visible')
+    sid=page.locator('#sessionId').inner_text()
+    def action(tool,args={}):
+        r=page.request.post(base+'/api/sessions/'+sid+'/action',data={"tool":tool,"args":args,"reason":"BROWSER SMOKE TEST DOUBLE"})
+        assert r.ok,r.text()
+        return r.json()
+    action('objective',{'goal':'browser smoke only'});action('audit');action('performance')
+    e=action('evaluate',{'from':'S2','to':'H2','amount':200000})
+    action('escalate',{'decision':'recommend','evidenceStep':e['step'],'commentaryCodes':['attribution']})
+    page.locator('#decision').wait_for(state='visible')
+    assert 'validated simulated transfer' in page.locator('#recommendation').inner_text()
+    assert '₹2,00,000' in page.locator('#proposalDetail').inner_text()
+    assert '₹2,20,550' in page.locator('#evidenceMetrics').inner_text()
+    page.locator('#reviewText').fill('Test rejection')
+    page.locator('#reject').click()
+    page.wait_for_function("document.querySelector('#reviewResult').textContent.includes('Simulated review recorded:')")
+    page.locator('#preset').select_option('')
+    page.locator('#objective').fill('Do not transfer budget.')
+    page.locator('#cap').fill('200000')
+    page.locator('#start').click()
+    page.locator('#replaceDraft').wait_for(state='visible')
+    assert not page.locator('#confirm').is_visible()
+    assert 'clarification' in page.locator('#state').inner_text()
+    page.set_viewport_size({"width":390,"height":844})
+    assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth')
+    browser.close()
+    print("PASS: actual rendered UI, session flow, simulated review and mobile width")

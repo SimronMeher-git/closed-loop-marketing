@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 3,
+  "runtime": "work",
+  "modelTag": null,
+  "constraints": {
+    "objective": "Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.",
+    "month": "2027-03",
+    "maxTransfer": 50000,
+    "minRevenueUplift": 64000,
+    "requiredFrom": "C2",
+    "requiredTo": "H2"
+  },
+  "contract": {
+    "status": "AWAITING_OBJECTIVE_CONFIRMATION",
+    "canonical": "Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.",
+    "errors": [],
+    "preset": null,
+    "purpose": "SINGLE_SAME_MONTH_TRANSFER_POSITIVE_BASE_CONTRIBUTION",
+    "dataSource": "ORIGINAL_SYNTHETIC_SEED_NOT_MUTABLE_BROWSER_STATE"
+  },
+  "confirmation": {
+    "transferAuthorized": true,
+    "confirmedAt": "2026-12-15T18:58:14.874Z",
+    "objective": "Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.",
+    "canonical": "Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.",
+    "source": "human-confirmation endpoint (simulated local role)"
+  },
+  "dataSource": "Original synthetic seed snapshot; NOT the main application’s mutable browser state. No local storage or live ledger reads/writes.",
+  "trace": [
+    {
+      "step": 1,
+      "time": "2026-12-15T18:58:14.887Z",
+      "tool": "objective",
+      "selectionReason": "Interpret confirmed structured objective and its hard constraints",
+      "rationaleSource": "UNVERIFIED_LLM_OR_OPERATOR_DIAGNOSTIC",
+      "args": {
+        "goal": "Within the explicitly confirmed March C2 to H2 route, seek positive Base contribution and meet minimum modeled revenue uplift using at most INR 50000."
+      },
+      "result": {
+        "objective": "Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.",
+        "interpretation": "Within the explicitly confirmed March C2 to H2 route, seek positive Base contribution and meet minimum modeled revenue uplift using at most INR 50000.",
+        "interpretationSource": "Unverified LLM interpretation; confirmed objective contract governs",
+        "confirmedObjective": "Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.",
+        "constraints": {
+          "objective": "Evaluate a single same-month transfer for positive Base modeled contribution, with unchanged total approved spend and actuals; month 2027-03; maximum transfer INR 50000; exact transfer INR not specified; required source C2; required destination H2; minimum Base modeled revenue uplift INR 64000; funding floors none; missing-data test disabled.",
+          "month": "2027-03",
+          "maxTransfer": 50000,
+          "minRevenueUplift": 64000,
+          "requiredFrom": "C2",
+          "requiredTo": "H2"
+        }
+      }
+    },
+    {
+      "step": 2,
+      "time": "2026-12-15T18:58:14.900Z",
+      "tool": "audit",
+      "selectionReason": "Check required actual data completeness before calculating",
+      "rationaleSource": "UNVERIFIED_LLM_OR_OPERATOR_DIAGNOSTIC",
+      "args": {},
+      "result": {
+        "complete": true,
+        "missing": [],
+        "actualPeriod": "2027-01",
+        "futurePeriods": [
+          "2027-02",
+          "2027-03"
+        ],
+        "margin": 0.55,
+        "assumptions": {
+          "Base": {
+            "cpa": 1,
+            "aov": 1
+          },
+          "Optimistic": {
+            "cpa": 0.85,
+            "aov": 1.08
+          },
+          "Pessimistic": {
+            "cpa": 1.2,
+            "aov": 0.92
+          }
+        }
+      }
+    },
+    {
+      "step": 3,
+      "time": "2026-12-15T18:58:14.917Z",
+      "tool": "performance",
+      "selectionReason": "Retrieve actual KPI and contribution context before evaluating alternatives",
+      "rationaleSource": "UNVERIFIED_LLM_OR_OPERATOR_DIAGNOSTIC",
+      "args": {},
+      "result": {
+        "status": "ok",
+        "portfolio": {
+          "spend": 1940000,
+          "clicks": 51800,
+          "impressions": 3390000,
+          "conversions": 4270,
+          "revenue": 3849000,
+          "baseline": 6700000,
+          "planned": 6700000,
+          "revision": 0,
+          "baselineVariance": 4760000,
+          "variance": 4760000,
+          "utilization": 0.28955223880597014,
+          "ctr": 0.01528023598820059,
+          "cvr": 0.08243243243243244,
+          "cpa": 454.3325526932084,
+          "roas": 1.984020618556701,
+          "roi": 0.09121134020618557
+        },
+        "campaigns": [
+          {
+            "campaign": "Discovery Reels",
+            "id": "social",
+            "month": "2027-01",
+            "targetCPA": 480,
+            "spend": 780000,
+            "clicks": 14500,
+            "impressions": 1600000,
+            "conversions": 900,
+            "revenue": 765000,
+            "baseline": 900000,
+            "planned": 900000,
+            "revision": 0,
+            "baselineVariance": 120000,
+            "variance": 120000,
+            "utilization": 0.8666666666666667,
+            "ctr": 0.0090625,
+            "cvr": 0.06206896551724138,
+            "cpa": 866.67,
+            "roas": 0.98,
+            "roi": -0.460576923076923,
+            "cpaGapPct": 80.56,
+            "contribution": -359250
+          },
+          {
+            "campaign": "High-Intent Search",
+            "id": "search",
+            "month": "2027-01",
+            "targetCPA": 320,
+            "spend": 710000,
+            "clicks": 24500,
+            "impressions": 910000,
+            "conversions": 2550,
+            "revenue": 2346000,
+            "baseline": 800000,
+            "planned": 800000,
+            "revision": 0,
+            "baselineVariance": 90000,
+            "variance": 90000,
+            "utilization": 0.8875,
+            "ctr": 0.026923076923076925,
+            "cvr": 0.10408163265306122,
+            "cpa": 278.43,
+            "roas": 3.3,
+            "roi": 0.8173239436619718,
+            "cpaGapPct": -12.99,
+            "contribution": 580300
+          },
+          {
+            "campaign": "Creator First Look",
+            "id": "creator",
+            "month": "2027-01",
+            "targetCPA": 565,
+            "spend": 450000,
+            "clicks": 12800,
+            "impressions": 880000,
+            "conversions": 820,
+            "revenue": 738000,
+            "baseline": 500000,
+            "planned": 500000,
+            "revision": 0,
+            "baselineVariance": 50000,
+            "variance": 50000,
+            "utilization": 0.9,
+            "ctr": 0.014545454545454545,
+            "cvr": 0.0640625,
+            "cpa": 548.78,
+            "roas": 1.64,
+            "roi": -0.09799999999999986,
+            "cpaGapPct": -2.87,
+            "contribution": -44100
+          }
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "time": "2026-12-15T18:58:14.929Z",
+      "tool": "limits",
+      "selectionReason": "Check source budget, route identity and approved allocation limits",
+      "rationaleSource": "UNVERIFIED_LLM_OR_OPERATOR_DIAGNOSTIC",
+      "args": {},
+      "result": {
+        "ceiling": 7500000,
+        "allocated": 6700000,
+        "unallocated": 800000,
+        "caseConstraints": {
+          "month": "2027-03",
+          "maxTransfer": 50000,
+          "minRevenueUplift": 64000,
+          "requiredFrom": "C2",
+          "requiredTo": "H2"
+        },
+        "lines": [
+          {
+            "id": "S0",
+            "campaign": "Discovery Reels",
+            "month": "2027-01",
+            "allocation": 900000,
+            "spend": 780000,
+            "taskFundingRequired": true,
+            "minRemaining": 780000,
+            "maxAvailable": 120000
+          },
+          {
+            "id": "S1",
+            "campaign": "Discovery Reels",
+            "month": "2027-02",
+            "allocation": 900000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 900000
+          },
+          {
+            "id": "S2",
+            "campaign": "Discovery Reels",
+            "month": "2027-03",
+            "allocation": 900000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 900000
+          },
+          {
+            "id": "H0",
+            "campaign": "High-Intent Search",
+            "month": "2027-01",
+            "allocation": 800000,
+            "spend": 710000,
+            "taskFundingRequired": false,
+            "minRemaining": 710000,
+            "maxAvailable": 90000
+          },
+          {
+            "id": "H1",
+            "campaign": "High-Intent Search",
+            "month": "2027-02",
+            "allocation": 900000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 900000
+          },
+          {
+            "id": "H2",
+            "campaign": "High-Intent Search",
+            "month": "2027-03",
+            "allocation": 1000000,
+            "spend": 0,
+            "taskFundingRequired": true,
+            "minRemaining": 1,
+            "maxAvailable": 999999
+          },
+          {
+            "id": "C0",
+            "campaign": "Creator First Look",
+            "month": "2027-01",
+            "allocation": 500000,
+            "spend": 450000,
+            "taskFundingRequired": false,
+            "minRemaining": 450000,
+            "maxAvailable": 50000
+          },
+          {
+            "id": "C1",
+            "campaign": "Creator First Look",
+            "month": "2027-02",
+            "allocation": 400000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 400000
+          },
+          {
+            "id": "C2",
+            "campaign": "Creator First Look",
+            "month": "2027-03",
+            "allocation": 400000,
+            "spend": 0,
+            "taskFundingRequired": false,
+            "minRemaining": 0,
+            "maxAvailable": 400000
+          }
+        ]
+      }
+    },
+    {
+      "step": 5,
+      "time": "2026-12-15T18:58:22.017Z",
+      "tool": "evaluate",
+      "selectionReason": "Try smaller pilot first to protect creator investment; check confirmed revenue target",
+      "rationaleSource": "UNVERIFIED_LLM_OR_OPERATOR_DIAGNOSTIC",
+      "args": {
+        "from": "C2",
+        "to": "H2",
+        "amount": 40000
+      },
+      "result": {
+        "status": "constraint_failed",
+        "proposal": {
+          "from": "C2",
+          "to": "H2",
+          "amount": 40000
+        },
+        "checks": {
+          "totalUnchanged": true,
+          "withinCeiling": true,
+          "actualsUnchanged": true,
+          "baselineUnchanged": true,
+          "requestedMonth": true,
+          "requiredRoute": true,
+          "amountCap": true,
+          "exactAmount": true,
+          "minimumFunding": true,
+          "revenueTarget": false
+        },
+        "from": {
+          "id": "C2",
+          "before": 400000,
+          "after": 360000
+        },
+        "to": {
+          "id": "H2",
+          "before": 1000000,
+          "after": 1040000
+        },
+        "outcomes": [
+          {
+            "scenario": "Base",
+            "before": {
+              "revenue": 14321360,
+              "orders": 15990,
+              "contribution": 1176748,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 14373360,
+              "orders": 16045,
+              "contribution": 1205348,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 52000,
+            "deltaOrders": 55,
+            "deltaContribution": 28600
+          },
+          {
+            "scenario": "Optimistic",
+            "before": {
+              "revenue": 17152959,
+              "orders": 18056,
+              "contribution": 2734127.45,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 17218342,
+              "orders": 18120,
+              "contribution": 2770088.1,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 65383,
+            "deltaOrders": 64,
+            "deltaContribution": 35960.65
+          },
+          {
+            "scenario": "Pessimistic",
+            "before": {
+              "revenue": 11875651,
+              "orders": 14034,
+              "contribution": -168391.95,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 11914824,
+              "orders": 14079,
+              "contribution": -146846.8,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 39173,
+            "deltaOrders": 45,
+            "deltaContribution": 21545.15
+          }
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "time": "2026-12-15T18:58:29.197Z",
+      "tool": "evaluate",
+      "selectionReason": "Smaller pilot missed the confirmed revenue floor; test the permitted maximum and validate remaining flags",
+      "rationaleSource": "UNVERIFIED_LLM_OR_OPERATOR_DIAGNOSTIC",
+      "args": {
+        "from": "C2",
+        "to": "H2",
+        "amount": 50000
+      },
+      "result": {
+        "status": "feasible",
+        "proposal": {
+          "from": "C2",
+          "to": "H2",
+          "amount": 50000
+        },
+        "checks": {
+          "totalUnchanged": true,
+          "withinCeiling": true,
+          "actualsUnchanged": true,
+          "baselineUnchanged": true,
+          "requestedMonth": true,
+          "requiredRoute": true,
+          "amountCap": true,
+          "exactAmount": true,
+          "minimumFunding": true,
+          "revenueTarget": true
+        },
+        "from": {
+          "id": "C2",
+          "before": 400000,
+          "after": 350000
+        },
+        "to": {
+          "id": "H2",
+          "before": 1000000,
+          "after": 1050000
+        },
+        "outcomes": [
+          {
+            "scenario": "Base",
+            "before": {
+              "revenue": 14321360,
+              "orders": 15990,
+              "contribution": 1176748,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 14385680,
+              "orders": 16058,
+              "contribution": 1212124,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 64320,
+            "deltaOrders": 68,
+            "deltaContribution": 35376
+          },
+          {
+            "scenario": "Optimistic",
+            "before": {
+              "revenue": 17152959,
+              "orders": 18056,
+              "contribution": 2734127.45,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 17234693,
+              "orders": 18136,
+              "contribution": 2779081.15,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 81734,
+            "deltaOrders": 80,
+            "deltaContribution": 44953.7
+          },
+          {
+            "scenario": "Pessimistic",
+            "before": {
+              "revenue": 11875651,
+              "orders": 14034,
+              "contribution": -168391.95,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "after": {
+              "revenue": 11925239,
+              "orders": 14091,
+              "contribution": -141118.55,
+              "allocated": 6700000,
+              "actualSpend": 1940000
+            },
+            "deltaRevenue": 49588,
+            "deltaOrders": 57,
+            "deltaContribution": 27273.4
+          }
+        ],
+        "objectiveEligible": true
+      }
+    },
+    {
+      "step": 7,
+      "time": "2026-12-15T18:58:37.233Z",
+      "tool": "escalate",
+      "selectionReason": "Use only the eligible referenced evaluation; flag marginal efficiency and awareness effects for simulated pilot review",
+      "rationaleSource": "UNVERIFIED_LLM_OR_OPERATOR_DIAGNOSTIC",
+      "args": {
+        "decision": "recommend",
+        "evidenceStep": 6,
+        "commentaryCodes": [
+          "awareness",
+          "marginal_efficiency",
+          "attribution",
+          "scenario_uncertainty"
+        ]
+      },
+      "result": {
+        "status": "PENDING_HUMAN_APPROVAL",
+        "decisionText": "A validated simulated transfer is eligible for human pilot review.",
+        "evidenceStep": 6,
+        "verifiedFinancialEvidence": {
+          "source": "Deterministic calculator re-evaluation",
+          "classification": "MODELED_ATTRIBUTED_FORECAST_NOT_REALIZED_OR_GUARANTEED",
+          "evidenceStep": 6,
+          "proposal": {
+            "from": "C2",
+            "to": "H2",
+            "amount": 50000
+          },
+          "from": {
+            "id": "C2",
+            "before": 400000,
+            "after": 350000
+          },
+          "to": {
+            "id": "H2",
+            "before": 1000000,
+            "after": 1050000
+          },
+          "checks": {
+            "totalUnchanged": true,
+            "withinCeiling": true,
+            "actualsUnchanged": true,
+            "baselineUnchanged": true,
+            "requestedMonth": true,
+            "requiredRoute": true,
+            "amountCap": true,
+            "exactAmount": true,
+            "minimumFunding": true,
+            "revenueTarget": true
+          },
+          "outcomes": [
+            {
+              "scenario": "Base",
+              "deltaRevenue": 64320,
+              "deltaContribution": 35376,
+              "deltaOrders": 68,
+              "before": {
+                "revenue": 14321360,
+                "orders": 15990,
+                "contribution": 1176748,
+                "allocated": 6700000,
+                "actualSpend": 1940000
+              },
+              "after": {
+                "revenue": 14385680,
+                "orders": 16058,
+                "contribution": 1212124,
+                "allocated": 6700000,
+                "actualSpend": 1940000
+              }
+            },
+            {
+              "scenario": "Optimistic",
+              "deltaRevenue": 81734,
+              "deltaContribution": 44953.7,
+              "deltaOrders": 80,
+              "before": {
+                "revenue": 17152959,
+                "orders": 18056,
+                "contribution": 2734127.45,
+                "allocated": 6700000,
+                "actualSpend": 1940000
+              },
+              "after": {
+                "revenue": 17234693,
+                "orders": 18136,
+                "contribution": 2779081.15,
+                "allocated": 6700000,
+                "actualSpend": 1940000
+              }
+            },
+            {
+              "scenario": "Pessimistic",
+              "deltaRevenue": 49588,
+              "deltaContribution": 27273.4,
+              "deltaOrders": 57,
+              "before": {
+                "revenue": 11875651,
+                "orders": 14034,
+                "contribution": -168391.95,
+                "allocated": 6700000,
+                "actualSpend": 1940000
+              },
+              "after": {
+                "revenue": 11925239,
+                "orders": 14091,
+                "contribution": -141118.55,
+                "allocated": 6700000,
+                "actualSpend": 1940000
+              }
+            }
+          ]
+        },
+        "qualitativeCommentary": {
+          "source": "LLM-selected qualitative risk codes; fixed explanatory text, not verified financial results",
+          "items": [
+            {
+              "code": "awareness",
+              "text": "Assess potential awareness and trial-building effects before reducing campaign funding."
+            },
+            {
+              "code": "marginal_efficiency",
+              "text": "Validate marginal acquisition efficiency before scaling."
+            },
+            {
+              "code": "attribution",
+              "text": "Attributed performance is not proof of incremental impact."
+            },
+            {
+              "code": "scenario_uncertainty",
+              "text": "Forecast scenarios reflect assumptions; outcomes may differ."
+            }
+          ]
+        },
+        "requestedApprover": "Finance + Brand/Growth",
+        "approvalGranted": false,
+        "liveWrite": false
+      }
+    }
+  ],
+  "state": "PENDING_HUMAN_APPROVAL",
+  "createdAt": "2026-12-15T18:58:14.856Z",
+  "review": null
+}
