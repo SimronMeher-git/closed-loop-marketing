@@ -1,0 +1,7 @@
+PASS validation Logistic metrics, matrix and calibration totals
+PASS validation Boosting metrics, matrix and calibration totals
+PASS test Logistic metrics, matrix and calibration totals
+PASS test Boosting metrics, matrix and calibration totals
+PASS Logistic four validation minima
+PASS Boosting four validation minima
+PASS scenario costs and tier totals

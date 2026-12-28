@@ -6,6 +6,12 @@
 
 Self-directed, AI-assisted portfolio project by **Simron Meher**. Inspired by Deloitte’s documented Closed-Loop Marketing solution and publicly documented Adobe and Anaplan capabilities. The app simulates selected planning and workflow concepts in independent code. Jal & Grove, the product launch, campaign results and creatives are synthetic.
 
+## Credit Risk Analytics Lab
+
+[Explore default risk and review costs](https://simronmeher-git.github.io/closed-loop-marketing/credit-risk-lab/) · [Methods, source and validation](credit-risk-lab/README.md)
+
+This separate AI-assisted study compares logistic regression and gradient boosting on 30,000 historical UCI credit card records. Review costs and intervention effects are illustrative.
+
 ## AI Strategy Advisor · V3 extension
 
 [Open the recorded V3 demonstration](https://simronmeher-git.github.io/closed-loop-marketing/advisor/) · [Source, architecture, case study and tests](advisor/README.md)

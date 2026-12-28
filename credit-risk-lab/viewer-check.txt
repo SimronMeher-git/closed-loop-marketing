@@ -1,0 +1,4 @@
+PASS JS scenario 0 Illustrative avoidable cost NT$543,500 vs NT$663,500 with no flags.
+PASS JS scenario 1 Illustrative avoidable cost NT$1,424,500 vs NT$2,654,000 with no flags.
+PASS JS scenario 2 Illustrative avoidable cost NT$2,089,500 vs NT$5,971,500 with no flags.
+PASS JS scenario 3 Illustrative avoidable cost NT$1,826,000 vs NT$2,654,000 with no flags.
