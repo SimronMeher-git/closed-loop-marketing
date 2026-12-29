@@ -1,0 +1,990 @@
+[
+  {
+    "account_id": "A01",
+    "historical_synthetic_cac": 1058.36,
+    "scenarios": {
+      "downside": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1276.0,
+            "cumulative_contribution": 1276.0,
+            "net_after_acquisition": 217.6400000000001
+          },
+          {
+            "month": 2,
+            "expected_contribution": 238.85243332732907,
+            "cumulative_contribution": 1514.852433327329,
+            "net_after_acquisition": 456.4924333273291
+          },
+          {
+            "month": 3,
+            "expected_contribution": 195.85899532840983,
+            "cumulative_contribution": 1710.711428655739,
+            "net_after_acquisition": 652.351428655739
+          },
+          {
+            "month": 4,
+            "expected_contribution": 160.60437616929605,
+            "cumulative_contribution": 1871.315804825035,
+            "net_after_acquisition": 812.9558048250351
+          },
+          {
+            "month": 5,
+            "expected_contribution": 131.69558845882275,
+            "cumulative_contribution": 2003.0113932838578,
+            "net_after_acquisition": 944.6513932838579
+          },
+          {
+            "month": 6,
+            "expected_contribution": 107.99038253623466,
+            "cumulative_contribution": 2111.0017758200925,
+            "net_after_acquisition": 1052.6417758200926
+          },
+          {
+            "month": 7,
+            "expected_contribution": 88.55211367971239,
+            "cumulative_contribution": 2199.553889499805,
+            "net_after_acquisition": 1141.193889499805
+          },
+          {
+            "month": 8,
+            "expected_contribution": 72.61273321736418,
+            "cumulative_contribution": 2272.166622717169,
+            "net_after_acquisition": 1213.8066227171691
+          },
+          {
+            "month": 9,
+            "expected_contribution": 59.542441238238624,
+            "cumulative_contribution": 2331.7090639554076,
+            "net_after_acquisition": 1273.3490639554077
+          },
+          {
+            "month": 10,
+            "expected_contribution": 48.824801815355656,
+            "cumulative_contribution": 2380.5338657707634,
+            "net_after_acquisition": 1322.1738657707635
+          },
+          {
+            "month": 11,
+            "expected_contribution": 40.03633748859164,
+            "cumulative_contribution": 2420.570203259355,
+            "net_after_acquisition": 1362.210203259355
+          },
+          {
+            "month": 12,
+            "expected_contribution": 32.82979674064514,
+            "cumulative_contribution": 2453.4,
+            "net_after_acquisition": 1395.0400000000002
+          }
+        ],
+        "contribution_ltv": 2453.4,
+        "ltv_cac": 2.318114819154163,
+        "payback_month": 1,
+        "net_12m_contribution": 1395.0400000000002
+      },
+      "base": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1276.0,
+            "cumulative_contribution": 1276.0,
+            "net_after_acquisition": 217.6400000000001
+          },
+          {
+            "month": 2,
+            "expected_contribution": 341.2177618961844,
+            "cumulative_contribution": 1617.2177618961844,
+            "net_after_acquisition": 558.8577618961845
+          },
+          {
+            "month": 3,
+            "expected_contribution": 279.7985647548712,
+            "cumulative_contribution": 1897.0163266510556,
+            "net_after_acquisition": 838.6563266510557
+          },
+          {
+            "month": 4,
+            "expected_contribution": 229.43482309899437,
+            "cumulative_contribution": 2126.45114975005,
+            "net_after_acquisition": 1068.09114975005
+          },
+          {
+            "month": 5,
+            "expected_contribution": 188.13655494117538,
+            "cumulative_contribution": 2314.587704691225,
+            "net_after_acquisition": 1256.2277046912252
+          },
+          {
+            "month": 6,
+            "expected_contribution": 154.2719750517638,
+            "cumulative_contribution": 2468.859679742989,
+            "net_after_acquisition": 1410.4996797429892
+          },
+          {
+            "month": 7,
+            "expected_contribution": 126.50301954244628,
+            "cumulative_contribution": 2595.362699285435,
+            "net_after_acquisition": 1537.0026992854353
+          },
+          {
+            "month": 8,
+            "expected_contribution": 103.73247602480598,
+            "cumulative_contribution": 2699.0951753102413,
+            "net_after_acquisition": 1640.7351753102414
+          },
+          {
+            "month": 9,
+            "expected_contribution": 85.0606303403409,
+            "cumulative_contribution": 2784.1558056505824,
+            "net_after_acquisition": 1725.7958056505825
+          },
+          {
+            "month": 10,
+            "expected_contribution": 69.74971687907951,
+            "cumulative_contribution": 2853.905522529662,
+            "net_after_acquisition": 1795.545522529662
+          },
+          {
+            "month": 11,
+            "expected_contribution": 57.1947678408452,
+            "cumulative_contribution": 2911.100290370507,
+            "net_after_acquisition": 1852.7402903705072
+          },
+          {
+            "month": 12,
+            "expected_contribution": 46.89970962949307,
+            "cumulative_contribution": 2958.0,
+            "net_after_acquisition": 1899.64
+          }
+        ],
+        "contribution_ltv": 2958.0,
+        "ltv_cac": 2.7948902074908353,
+        "payback_month": 1,
+        "net_12m_contribution": 1899.64
+      },
+      "upside": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1276.0,
+            "cumulative_contribution": 1276.0,
+            "net_after_acquisition": 217.6400000000001
+          },
+          {
+            "month": 2,
+            "expected_contribution": 409.4613142754213,
+            "cumulative_contribution": 1685.4613142754213,
+            "net_after_acquisition": 627.1013142754214
+          },
+          {
+            "month": 3,
+            "expected_contribution": 335.75827770584544,
+            "cumulative_contribution": 2021.2195919812666,
+            "net_after_acquisition": 962.8595919812667
+          },
+          {
+            "month": 4,
+            "expected_contribution": 275.32178771879325,
+            "cumulative_contribution": 2296.5413797000597,
+            "net_after_acquisition": 1238.1813797000598
+          },
+          {
+            "month": 5,
+            "expected_contribution": 225.76386592941046,
+            "cumulative_contribution": 2522.30524562947,
+            "net_after_acquisition": 1463.94524562947
+          },
+          {
+            "month": 6,
+            "expected_contribution": 185.12637006211656,
+            "cumulative_contribution": 2707.4316156915866,
+            "net_after_acquisition": 1649.0716156915867
+          },
+          {
+            "month": 7,
+            "expected_contribution": 151.80362345093553,
+            "cumulative_contribution": 2859.235239142522,
+            "net_after_acquisition": 1800.875239142522
+          },
+          {
+            "month": 8,
+            "expected_contribution": 124.47897122976717,
+            "cumulative_contribution": 2983.714210372289,
+            "net_after_acquisition": 1925.3542103722891
+          },
+          {
+            "month": 9,
+            "expected_contribution": 102.07275640840906,
+            "cumulative_contribution": 3085.786966780698,
+            "net_after_acquisition": 2027.4269667806982
+          },
+          {
+            "month": 10,
+            "expected_contribution": 83.69966025489542,
+            "cumulative_contribution": 3169.4866270355933,
+            "net_after_acquisition": 2111.1266270355936
+          },
+          {
+            "month": 11,
+            "expected_contribution": 68.63372140901424,
+            "cumulative_contribution": 3238.1203484446078,
+            "net_after_acquisition": 2179.760348444608
+          },
+          {
+            "month": 12,
+            "expected_contribution": 56.27965155539168,
+            "cumulative_contribution": 3294.3999999999996,
+            "net_after_acquisition": 2236.04
+          }
+        ],
+        "contribution_ltv": 3294.4,
+        "ltv_cac": 3.11274046638195,
+        "payback_month": 1,
+        "net_12m_contribution": 2236.04
+      }
+    },
+    "observed_retention": false
+  },
+  {
+    "account_id": "A02",
+    "historical_synthetic_cac": 617.13,
+    "scenarios": {
+      "downside": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 612.0,
+            "cumulative_contribution": 612.0,
+            "net_after_acquisition": -5.1299999999999955
+          },
+          {
+            "month": 2,
+            "expected_contribution": 180.25771581258726,
+            "cumulative_contribution": 792.2577158125873,
+            "net_after_acquisition": 175.12771581258733
+          },
+          {
+            "month": 3,
+            "expected_contribution": 158.62678991507676,
+            "cumulative_contribution": 950.8845057276641,
+            "net_after_acquisition": 333.7545057276641
+          },
+          {
+            "month": 4,
+            "expected_contribution": 139.59157512526758,
+            "cumulative_contribution": 1090.4760808529318,
+            "net_after_acquisition": 473.3460808529318
+          },
+          {
+            "month": 5,
+            "expected_contribution": 122.84058611023546,
+            "cumulative_contribution": 1213.3166669631673,
+            "net_after_acquisition": 596.1866669631673
+          },
+          {
+            "month": 6,
+            "expected_contribution": 108.0997157770072,
+            "cumulative_contribution": 1321.4163827401746,
+            "net_after_acquisition": 704.2863827401746
+          },
+          {
+            "month": 7,
+            "expected_contribution": 95.12774988376634,
+            "cumulative_contribution": 1416.544132623941,
+            "net_after_acquisition": 799.4141326239411
+          },
+          {
+            "month": 8,
+            "expected_contribution": 83.71241989771438,
+            "cumulative_contribution": 1500.2565525216555,
+            "net_after_acquisition": 883.1265525216555
+          },
+          {
+            "month": 9,
+            "expected_contribution": 73.66692950998865,
+            "cumulative_contribution": 1573.9234820316442,
+            "net_after_acquisition": 956.7934820316442
+          },
+          {
+            "month": 10,
+            "expected_contribution": 64.82689796879002,
+            "cumulative_contribution": 1638.7503800004342,
+            "net_after_acquisition": 1021.6203800004342
+          },
+          {
+            "month": 11,
+            "expected_contribution": 57.04767021253522,
+            "cumulative_contribution": 1695.7980502129694,
+            "net_after_acquisition": 1078.6680502129693
+          },
+          {
+            "month": 12,
+            "expected_contribution": 50.201949787031,
+            "cumulative_contribution": 1746.0000000000005,
+            "net_after_acquisition": 1128.8700000000003
+          }
+        ],
+        "contribution_ltv": 1746.0,
+        "ltv_cac": 2.8292256088668513,
+        "payback_month": 2,
+        "net_12m_contribution": 1128.87
+      },
+      "base": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 612.0,
+            "cumulative_contribution": 612.0,
+            "net_after_acquisition": -5.1299999999999955
+          },
+          {
+            "month": 2,
+            "expected_contribution": 257.5110225894104,
+            "cumulative_contribution": 869.5110225894105,
+            "net_after_acquisition": 252.38102258941046
+          },
+          {
+            "month": 3,
+            "expected_contribution": 226.6096998786811,
+            "cumulative_contribution": 1096.1207224680916,
+            "net_after_acquisition": 478.9907224680916
+          },
+          {
+            "month": 4,
+            "expected_contribution": 199.4165358932394,
+            "cumulative_contribution": 1295.537258361331,
+            "net_after_acquisition": 678.407258361331
+          },
+          {
+            "month": 5,
+            "expected_contribution": 175.48655158605067,
+            "cumulative_contribution": 1471.0238099473816,
+            "net_after_acquisition": 853.8938099473816
+          },
+          {
+            "month": 6,
+            "expected_contribution": 154.4281653957246,
+            "cumulative_contribution": 1625.4519753431061,
+            "net_after_acquisition": 1008.3219753431061
+          },
+          {
+            "month": 7,
+            "expected_contribution": 135.89678554823763,
+            "cumulative_contribution": 1761.3487608913438,
+            "net_after_acquisition": 1144.2187608913437
+          },
+          {
+            "month": 8,
+            "expected_contribution": 119.58917128244913,
+            "cumulative_contribution": 1880.937932173793,
+            "net_after_acquisition": 1263.8079321737928
+          },
+          {
+            "month": 9,
+            "expected_contribution": 105.23847072855523,
+            "cumulative_contribution": 1986.1764029023482,
+            "net_after_acquisition": 1369.0464029023483
+          },
+          {
+            "month": 10,
+            "expected_contribution": 92.6098542411286,
+            "cumulative_contribution": 2078.7862571434766,
+            "net_after_acquisition": 1461.6562571434765
+          },
+          {
+            "month": 11,
+            "expected_contribution": 81.49667173219318,
+            "cumulative_contribution": 2160.2829288756698,
+            "net_after_acquisition": 1543.1529288756697
+          },
+          {
+            "month": 12,
+            "expected_contribution": 71.71707112433,
+            "cumulative_contribution": 2232.0,
+            "net_after_acquisition": 1614.87
+          }
+        ],
+        "contribution_ltv": 2232.0,
+        "ltv_cac": 3.6167420154586556,
+        "payback_month": 2,
+        "net_12m_contribution": 1614.87
+      },
+      "upside": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 612.0,
+            "cumulative_contribution": 612.0,
+            "net_after_acquisition": -5.1299999999999955
+          },
+          {
+            "month": 2,
+            "expected_contribution": 309.0132271072925,
+            "cumulative_contribution": 921.0132271072926,
+            "net_after_acquisition": 303.88322710729256
+          },
+          {
+            "month": 3,
+            "expected_contribution": 271.9316398544173,
+            "cumulative_contribution": 1192.94486696171,
+            "net_after_acquisition": 575.81486696171
+          },
+          {
+            "month": 4,
+            "expected_contribution": 239.29984307188727,
+            "cumulative_contribution": 1432.2447100335971,
+            "net_after_acquisition": 815.1147100335971
+          },
+          {
+            "month": 5,
+            "expected_contribution": 210.58386190326078,
+            "cumulative_contribution": 1642.828571936858,
+            "net_after_acquisition": 1025.6985719368581
+          },
+          {
+            "month": 6,
+            "expected_contribution": 185.31379847486951,
+            "cumulative_contribution": 1828.1423704117276,
+            "net_after_acquisition": 1211.0123704117277
+          },
+          {
+            "month": 7,
+            "expected_contribution": 163.07614265788516,
+            "cumulative_contribution": 1991.2185130696128,
+            "net_after_acquisition": 1374.0885130696129
+          },
+          {
+            "month": 8,
+            "expected_contribution": 143.50700553893896,
+            "cumulative_contribution": 2134.7255186085517,
+            "net_after_acquisition": 1517.5955186085516
+          },
+          {
+            "month": 9,
+            "expected_contribution": 126.28616487426626,
+            "cumulative_contribution": 2261.011683482818,
+            "net_after_acquisition": 1643.881683482818
+          },
+          {
+            "month": 10,
+            "expected_contribution": 111.13182508935432,
+            "cumulative_contribution": 2372.1435085721723,
+            "net_after_acquisition": 1755.0135085721722
+          },
+          {
+            "month": 11,
+            "expected_contribution": 97.7960060786318,
+            "cumulative_contribution": 2469.939514650804,
+            "net_after_acquisition": 1852.809514650804
+          },
+          {
+            "month": 12,
+            "expected_contribution": 86.060485349196,
+            "cumulative_contribution": 2556.0,
+            "net_after_acquisition": 1938.87
+          }
+        ],
+        "contribution_ltv": 2556.0,
+        "ltv_cac": 4.141752953186525,
+        "payback_month": 2,
+        "net_12m_contribution": 1938.87
+      }
+    },
+    "observed_retention": false
+  },
+  {
+    "account_id": "A03",
+    "historical_synthetic_cac": 1553.88,
+    "scenarios": {
+      "downside": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1383.1999999999998,
+            "cumulative_contribution": 1383.1999999999998,
+            "net_after_acquisition": -170.6800000000003
+          },
+          {
+            "month": 2,
+            "expected_contribution": 314.67232393675573,
+            "cumulative_contribution": 1697.8723239367555,
+            "net_after_acquisition": 143.99232393675538
+          },
+          {
+            "month": 3,
+            "expected_contribution": 264.3247521068748,
+            "cumulative_contribution": 1962.1970760436302,
+            "net_after_acquisition": 408.3170760436301
+          },
+          {
+            "month": 4,
+            "expected_contribution": 222.03279176977483,
+            "cumulative_contribution": 2184.2298678134052,
+            "net_after_acquisition": 630.3498678134051
+          },
+          {
+            "month": 5,
+            "expected_contribution": 186.5075450866108,
+            "cumulative_contribution": 2370.737412900016,
+            "net_after_acquisition": 816.8574129000158
+          },
+          {
+            "month": 6,
+            "expected_contribution": 156.6663378727531,
+            "cumulative_contribution": 2527.403750772769,
+            "net_after_acquisition": 973.5237507727688
+          },
+          {
+            "month": 7,
+            "expected_contribution": 131.5997238131126,
+            "cumulative_contribution": 2659.0034745858816,
+            "net_after_acquisition": 1105.1234745858815
+          },
+          {
+            "month": 8,
+            "expected_contribution": 110.54376800301459,
+            "cumulative_contribution": 2769.547242588896,
+            "net_after_acquisition": 1215.667242588896
+          },
+          {
+            "month": 9,
+            "expected_contribution": 92.85676512253225,
+            "cumulative_contribution": 2862.404007711428,
+            "net_after_acquisition": 1308.524007711428
+          },
+          {
+            "month": 10,
+            "expected_contribution": 77.9996827029271,
+            "cumulative_contribution": 2940.4036904143554,
+            "net_after_acquisition": 1386.5236904143553
+          },
+          {
+            "month": 11,
+            "expected_contribution": 65.51973347045875,
+            "cumulative_contribution": 3005.9234238848144,
+            "net_after_acquisition": 1452.0434238848143
+          },
+          {
+            "month": 12,
+            "expected_contribution": 55.03657611518534,
+            "cumulative_contribution": 3060.9599999999996,
+            "net_after_acquisition": 1507.0799999999995
+          }
+        ],
+        "contribution_ltv": 3060.9599999999996,
+        "ltv_cac": 1.9698818441578496,
+        "payback_month": 2,
+        "net_12m_contribution": 1507.0799999999995
+      },
+      "base": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1383.1999999999998,
+            "cumulative_contribution": 1383.1999999999998,
+            "net_after_acquisition": -170.6800000000003
+          },
+          {
+            "month": 2,
+            "expected_contribution": 449.5318913382225,
+            "cumulative_contribution": 1832.7318913382223,
+            "net_after_acquisition": 278.85189133822223
+          },
+          {
+            "month": 3,
+            "expected_contribution": 377.6067887241069,
+            "cumulative_contribution": 2210.3386800623293,
+            "net_after_acquisition": 656.4586800623292
+          },
+          {
+            "month": 4,
+            "expected_contribution": 317.18970252824977,
+            "cumulative_contribution": 2527.528382590579,
+            "net_after_acquisition": 973.6483825905789
+          },
+          {
+            "month": 5,
+            "expected_contribution": 266.43935012372975,
+            "cumulative_contribution": 2793.9677327143086,
+            "net_after_acquisition": 1240.0877327143085
+          },
+          {
+            "month": 6,
+            "expected_contribution": 223.80905410393302,
+            "cumulative_contribution": 3017.776786818242,
+            "net_after_acquisition": 1463.8967868182417
+          },
+          {
+            "month": 7,
+            "expected_contribution": 187.99960544730374,
+            "cumulative_contribution": 3205.7763922655454,
+            "net_after_acquisition": 1651.8963922655453
+          },
+          {
+            "month": 8,
+            "expected_contribution": 157.91966857573513,
+            "cumulative_contribution": 3363.6960608412805,
+            "net_after_acquisition": 1809.8160608412804
+          },
+          {
+            "month": 9,
+            "expected_contribution": 132.65252160361752,
+            "cumulative_contribution": 3496.348582444898,
+            "net_after_acquisition": 1942.468582444898
+          },
+          {
+            "month": 10,
+            "expected_contribution": 111.42811814703872,
+            "cumulative_contribution": 3607.776700591937,
+            "net_after_acquisition": 2053.8967005919367
+          },
+          {
+            "month": 11,
+            "expected_contribution": 93.59961924351249,
+            "cumulative_contribution": 3701.376319835449,
+            "net_after_acquisition": 2147.496319835449
+          },
+          {
+            "month": 12,
+            "expected_contribution": 78.62368016455049,
+            "cumulative_contribution": 3779.9999999999995,
+            "net_after_acquisition": 2226.1199999999994
+          }
+        ],
+        "contribution_ltv": 3780.0,
+        "ltv_cac": 2.4326202795582668,
+        "payback_month": 2,
+        "net_12m_contribution": 2226.12
+      },
+      "upside": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1383.1999999999998,
+            "cumulative_contribution": 1383.1999999999998,
+            "net_after_acquisition": -170.6800000000003
+          },
+          {
+            "month": 2,
+            "expected_contribution": 539.438269605867,
+            "cumulative_contribution": 1922.6382696058668,
+            "net_after_acquisition": 368.75826960586664
+          },
+          {
+            "month": 3,
+            "expected_contribution": 453.12814646892826,
+            "cumulative_contribution": 2375.766416074795,
+            "net_after_acquisition": 821.8864160747949
+          },
+          {
+            "month": 4,
+            "expected_contribution": 380.6276430338997,
+            "cumulative_contribution": 2756.394059108695,
+            "net_after_acquisition": 1202.5140591086947
+          },
+          {
+            "month": 5,
+            "expected_contribution": 319.7272201484757,
+            "cumulative_contribution": 3076.1212792571705,
+            "net_after_acquisition": 1522.2412792571704
+          },
+          {
+            "month": 6,
+            "expected_contribution": 268.5708649247196,
+            "cumulative_contribution": 3344.69214418189,
+            "net_after_acquisition": 1790.8121441818898
+          },
+          {
+            "month": 7,
+            "expected_contribution": 225.59952653676447,
+            "cumulative_contribution": 3570.2916707186546,
+            "net_after_acquisition": 2016.4116707186545
+          },
+          {
+            "month": 8,
+            "expected_contribution": 189.50360229088216,
+            "cumulative_contribution": 3759.7952730095367,
+            "net_after_acquisition": 2205.9152730095366
+          },
+          {
+            "month": 9,
+            "expected_contribution": 159.18302592434102,
+            "cumulative_contribution": 3918.978298933878,
+            "net_after_acquisition": 2365.0982989338777
+          },
+          {
+            "month": 10,
+            "expected_contribution": 133.71374177644645,
+            "cumulative_contribution": 4052.6920407103244,
+            "net_after_acquisition": 2498.8120407103243
+          },
+          {
+            "month": 11,
+            "expected_contribution": 112.31954309221499,
+            "cumulative_contribution": 4165.0115838025395,
+            "net_after_acquisition": 2611.1315838025394
+          },
+          {
+            "month": 12,
+            "expected_contribution": 94.3484161974606,
+            "cumulative_contribution": 4259.36,
+            "net_after_acquisition": 2705.4799999999996
+          }
+        ],
+        "contribution_ltv": 4259.36,
+        "ltv_cac": 2.7411125698252112,
+        "payback_month": 2,
+        "net_12m_contribution": 2705.4799999999996
+      }
+    },
+    "observed_retention": false
+  },
+  {
+    "account_id": "A04",
+    "historical_synthetic_cac": 1301.32,
+    "scenarios": {
+      "downside": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1824.0,
+            "cumulative_contribution": 1824.0,
+            "net_after_acquisition": 522.6800000000001
+          },
+          {
+            "month": 2,
+            "expected_contribution": 372.1421498859122,
+            "cumulative_contribution": 2196.142149885912,
+            "net_after_acquisition": 894.8221498859123
+          },
+          {
+            "month": 3,
+            "expected_contribution": 334.927934897321,
+            "cumulative_contribution": 2531.070084783233,
+            "net_after_acquisition": 1229.7500847832332
+          },
+          {
+            "month": 4,
+            "expected_contribution": 301.4351414075889,
+            "cumulative_contribution": 2832.505226190822,
+            "net_after_acquisition": 1531.1852261908223
+          },
+          {
+            "month": 5,
+            "expected_contribution": 271.29162726683,
+            "cumulative_contribution": 3103.796853457652,
+            "net_after_acquisition": 1802.4768534576522
+          },
+          {
+            "month": 6,
+            "expected_contribution": 244.16246454014697,
+            "cumulative_contribution": 3347.959317997799,
+            "net_after_acquisition": 2046.6393179977993
+          },
+          {
+            "month": 7,
+            "expected_contribution": 219.74621808613233,
+            "cumulative_contribution": 3567.7055360839313,
+            "net_after_acquisition": 2266.3855360839316
+          },
+          {
+            "month": 8,
+            "expected_contribution": 197.77159627751905,
+            "cumulative_contribution": 3765.4771323614505,
+            "net_after_acquisition": 2464.1571323614507
+          },
+          {
+            "month": 9,
+            "expected_contribution": 177.99443664976718,
+            "cumulative_contribution": 3943.4715690112175,
+            "net_after_acquisition": 2642.1515690112174
+          },
+          {
+            "month": 10,
+            "expected_contribution": 160.19499298479047,
+            "cumulative_contribution": 4103.666561996008,
+            "net_after_acquisition": 2802.346561996008
+          },
+          {
+            "month": 11,
+            "expected_contribution": 144.17549368631143,
+            "cumulative_contribution": 4247.842055682319,
+            "net_after_acquisition": 2946.5220556823197
+          },
+          {
+            "month": 12,
+            "expected_contribution": 129.75794431768028,
+            "cumulative_contribution": 4377.599999999999,
+            "net_after_acquisition": 3076.2799999999997
+          }
+        ],
+        "contribution_ltv": 4377.599999999999,
+        "ltv_cac": 3.363968893123905,
+        "payback_month": 1,
+        "net_12m_contribution": 3076.2799999999997
+      },
+      "base": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1824.0,
+            "cumulative_contribution": 1824.0,
+            "net_after_acquisition": 522.6800000000001
+          },
+          {
+            "month": 2,
+            "expected_contribution": 531.6316426941603,
+            "cumulative_contribution": 2355.6316426941603,
+            "net_after_acquisition": 1054.3116426941604
+          },
+          {
+            "month": 3,
+            "expected_contribution": 478.4684784247443,
+            "cumulative_contribution": 2834.1001211189046,
+            "net_after_acquisition": 1532.7801211189046
+          },
+          {
+            "month": 4,
+            "expected_contribution": 430.62163058226986,
+            "cumulative_contribution": 3264.7217517011745,
+            "net_after_acquisition": 1963.4017517011746
+          },
+          {
+            "month": 5,
+            "expected_contribution": 387.5594675240429,
+            "cumulative_contribution": 3652.2812192252172,
+            "net_after_acquisition": 2350.961219225217
+          },
+          {
+            "month": 6,
+            "expected_contribution": 348.80352077163855,
+            "cumulative_contribution": 4001.0847399968557,
+            "net_after_acquisition": 2699.7647399968555
+          },
+          {
+            "month": 7,
+            "expected_contribution": 313.9231686944748,
+            "cumulative_contribution": 4315.00790869133,
+            "net_after_acquisition": 3013.6879086913304
+          },
+          {
+            "month": 8,
+            "expected_contribution": 282.53085182502724,
+            "cumulative_contribution": 4597.538760516358,
+            "net_after_acquisition": 3296.218760516358
+          },
+          {
+            "month": 9,
+            "expected_contribution": 254.27776664252454,
+            "cumulative_contribution": 4851.816527158882,
+            "net_after_acquisition": 3550.4965271588826
+          },
+          {
+            "month": 10,
+            "expected_contribution": 228.8499899782721,
+            "cumulative_contribution": 5080.666517137154,
+            "net_after_acquisition": 3779.3465171371545
+          },
+          {
+            "month": 11,
+            "expected_contribution": 205.9649909804449,
+            "cumulative_contribution": 5286.631508117599,
+            "net_after_acquisition": 3985.3115081175993
+          },
+          {
+            "month": 12,
+            "expected_contribution": 185.3684918824004,
+            "cumulative_contribution": 5471.999999999999,
+            "net_after_acquisition": 4170.679999999999
+          }
+        ],
+        "contribution_ltv": 5472.0,
+        "ltv_cac": 4.204961116404881,
+        "payback_month": 1,
+        "net_12m_contribution": 4170.68
+      },
+      "upside": {
+        "monthly": [
+          {
+            "month": 1,
+            "expected_contribution": 1824.0,
+            "cumulative_contribution": 1824.0,
+            "net_after_acquisition": 522.6800000000001
+          },
+          {
+            "month": 2,
+            "expected_contribution": 637.9579712329923,
+            "cumulative_contribution": 2461.9579712329923,
+            "net_after_acquisition": 1160.6379712329924
+          },
+          {
+            "month": 3,
+            "expected_contribution": 574.1621741096932,
+            "cumulative_contribution": 3036.1201453426856,
+            "net_after_acquisition": 1734.8001453426857
+          },
+          {
+            "month": 4,
+            "expected_contribution": 516.7459566987238,
+            "cumulative_contribution": 3552.8661020414092,
+            "net_after_acquisition": 2251.5461020414095
+          },
+          {
+            "month": 5,
+            "expected_contribution": 465.0713610288514,
+            "cumulative_contribution": 4017.9374630702605,
+            "net_after_acquisition": 2716.617463070261
+          },
+          {
+            "month": 6,
+            "expected_contribution": 418.56422492596624,
+            "cumulative_contribution": 4436.501687996227,
+            "net_after_acquisition": 3135.181687996227
+          },
+          {
+            "month": 7,
+            "expected_contribution": 376.70780243336975,
+            "cumulative_contribution": 4813.209490429596,
+            "net_after_acquisition": 3511.8894904295967
+          },
+          {
+            "month": 8,
+            "expected_contribution": 339.0370221900327,
+            "cumulative_contribution": 5152.246512619629,
+            "net_after_acquisition": 3850.9265126196296
+          },
+          {
+            "month": 9,
+            "expected_contribution": 305.13331997102944,
+            "cumulative_contribution": 5457.379832590659,
+            "net_after_acquisition": 4156.059832590659
+          },
+          {
+            "month": 10,
+            "expected_contribution": 274.6199879739265,
+            "cumulative_contribution": 5731.999820564586,
+            "net_after_acquisition": 4430.679820564586
+          },
+          {
+            "month": 11,
+            "expected_contribution": 247.15798917653387,
+            "cumulative_contribution": 5979.15780974112,
+            "net_after_acquisition": 4677.8378097411205
+          },
+          {
+            "month": 12,
+            "expected_contribution": 222.4421902588805,
+            "cumulative_contribution": 6201.6,
+            "net_after_acquisition": 4900.280000000001
+          }
+        ],
+        "contribution_ltv": 6201.599999999999,
+        "ltv_cac": 4.7656225985921985,
+        "payback_month": 1,
+        "net_12m_contribution": 4900.28
+      }
+    },
+    "observed_retention": false
+  }
+]

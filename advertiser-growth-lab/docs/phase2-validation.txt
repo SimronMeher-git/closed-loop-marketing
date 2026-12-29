@@ -1,0 +1,27 @@
+test_account_coverage (test_data.DataTests.test_account_coverage) ... ok
+test_account_week_grain (test_data.DataTests.test_account_week_grain) ... ok
+test_account_week_reconciliation (test_data.DataTests.test_account_week_reconciliation) ... ok
+test_auction_metrics_scope (test_data.DataTests.test_auction_metrics_scope) ... ok
+test_campaign_coverage (test_data.DataTests.test_campaign_coverage) ... ok
+test_contribution (test_data.DataTests.test_contribution) ... ok
+test_diagnostic_truth_references (test_data.DataTests.test_diagnostic_truth_references) ... ok
+test_feed_scope (test_data.DataTests.test_feed_scope) ... ok
+test_foreign_keys (test_data.DataTests.test_foreign_keys) ... ok
+test_frequency_scope (test_data.DataTests.test_frequency_scope) ... ok
+test_funnel (test_data.DataTests.test_funnel) ... ok
+test_grain (test_data.DataTests.test_grain) ... ok
+test_gross_value (test_data.DataTests.test_gross_value) ... ok
+test_injected_tracking_discrepancy (test_data.DataTests.test_injected_tracking_discrepancy) ... ok
+test_ltv (test_data.DataTests.test_ltv) ... ok
+test_net_revenue (test_data.DataTests.test_net_revenue) ... ok
+test_nonnegative_money (test_data.DataTests.test_nonnegative_money) ... ok
+test_quarter_reconciliation (test_data.DataTests.test_quarter_reconciliation) ... ok
+test_reproducible_generation (test_data.DataTests.test_reproducible_generation) ... ok
+test_subscription_new_customer_semantics (test_data.DataTests.test_subscription_new_customer_semantics) ... ok
+test_target_bounds (test_data.DataTests.test_target_bounds) ... ok
+test_tracking_value (test_data.DataTests.test_tracking_value) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.074s
+
+OK

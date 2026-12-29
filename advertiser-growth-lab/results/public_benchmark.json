@@ -1,0 +1,22 @@
+{
+  "source": "https://www.uplift-modeling.com/en/stable/tutorials/criteo-uplift-data-analysis.html",
+  "source_type": "third-party published aggregate analysis of anonymized public Criteo dataset",
+  "data_version": "full release reported in scikit-uplift 0.8 tutorial",
+  "counts": {
+    "control_n": 2096937,
+    "control_visits": 80105,
+    "treatment_n": 11882655,
+    "treatment_visits": 576824
+  },
+  "control_rate": 0.03820095691954503,
+  "treatment_rate": 0.048543360048743316,
+  "absolute_visit_lift": 0.010342403129198284,
+  "relative_visit_lift": 0.27073675539019615,
+  "naive_unpooled_95_ci": [
+    0.010055622944060531,
+    0.010629183314336037
+  ],
+  "interpretation": "Assignment to bidding eligibility, not exposure or purchase conversion. Approximate row-independent interval only; clustered/pooled test design may invalidate it.",
+  "raw_data_ingested": false,
+  "calibrates_advertisers": false
+}

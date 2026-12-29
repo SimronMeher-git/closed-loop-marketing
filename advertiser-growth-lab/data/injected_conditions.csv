@@ -1,0 +1,161 @@
+account_id,campaign_id,week,device,injected_conditions
+A01,A01-C01,8,mobile,mobile checkout conversion loss
+A01,A01-C01,9,mobile,mobile checkout conversion loss
+A01,A01-C01,10,mobile,mobile checkout conversion loss
+A01,A01-C01,11,mobile,mobile checkout conversion loss
+A01,A01-C01,12,mobile,mobile checkout conversion loss
+A01,A01-C01,13,mobile,mobile checkout conversion loss
+A01,A01-C02,1,mobile,budget suppressed eligible search demand
+A01,A01-C02,1,desktop,budget suppressed eligible search demand
+A01,A01-C02,2,mobile,budget suppressed eligible search demand
+A01,A01-C02,2,desktop,budget suppressed eligible search demand
+A01,A01-C02,3,mobile,budget suppressed eligible search demand
+A01,A01-C02,3,desktop,budget suppressed eligible search demand
+A01,A01-C02,4,mobile,budget suppressed eligible search demand
+A01,A01-C02,4,desktop,budget suppressed eligible search demand
+A01,A01-C02,5,mobile,budget suppressed eligible search demand
+A01,A01-C02,5,desktop,budget suppressed eligible search demand
+A01,A01-C02,6,mobile,budget suppressed eligible search demand
+A01,A01-C02,6,desktop,budget suppressed eligible search demand
+A01,A01-C02,7,mobile,budget suppressed eligible search demand
+A01,A01-C02,7,desktop,budget suppressed eligible search demand
+A01,A01-C02,8,mobile,mobile checkout conversion loss; budget suppressed eligible search demand
+A01,A01-C02,8,desktop,budget suppressed eligible search demand
+A01,A01-C02,9,mobile,mobile checkout conversion loss; budget suppressed eligible search demand
+A01,A01-C02,9,desktop,budget suppressed eligible search demand
+A01,A01-C02,10,mobile,mobile checkout conversion loss; budget suppressed eligible search demand
+A01,A01-C02,10,desktop,budget suppressed eligible search demand
+A01,A01-C02,11,mobile,mobile checkout conversion loss; budget suppressed eligible search demand
+A01,A01-C02,11,desktop,budget suppressed eligible search demand
+A01,A01-C02,12,mobile,mobile checkout conversion loss; budget suppressed eligible search demand
+A01,A01-C02,12,desktop,budget suppressed eligible search demand
+A01,A01-C02,13,mobile,mobile checkout conversion loss; budget suppressed eligible search demand
+A01,A01-C02,13,desktop,budget suppressed eligible search demand
+A01,A01-C03,8,mobile,mobile checkout conversion loss
+A01,A01-C03,9,mobile,mobile checkout conversion loss
+A01,A01-C03,10,mobile,mobile checkout conversion loss
+A01,A01-C03,11,mobile,mobile checkout conversion loss
+A01,A01-C03,12,mobile,mobile checkout conversion loss
+A01,A01-C03,13,mobile,mobile checkout conversion loss
+A01,A01-C04,8,mobile,mobile checkout conversion loss
+A01,A01-C04,9,mobile,mobile checkout conversion loss
+A01,A01-C04,10,mobile,mobile checkout conversion loss
+A01,A01-C04,11,mobile,mobile checkout conversion loss
+A01,A01-C04,12,mobile,mobile checkout conversion loss
+A01,A01-C04,13,mobile,mobile checkout conversion loss
+A02,A02-C01,9,mobile,brand saturation and cost pressure
+A02,A02-C01,9,desktop,brand saturation and cost pressure
+A02,A02-C01,10,mobile,brand saturation and cost pressure
+A02,A02-C01,10,desktop,brand saturation and cost pressure
+A02,A02-C01,11,mobile,brand saturation and cost pressure
+A02,A02-C01,11,desktop,brand saturation and cost pressure
+A02,A02-C01,12,mobile,brand saturation and cost pressure
+A02,A02-C01,12,desktop,brand saturation and cost pressure
+A02,A02-C01,13,mobile,brand saturation and cost pressure
+A02,A02-C01,13,desktop,brand saturation and cost pressure
+A02,A02-C03,7,mobile,product feed degradation
+A02,A02-C03,7,desktop,product feed degradation
+A02,A02-C03,8,mobile,product feed degradation
+A02,A02-C03,8,desktop,product feed degradation
+A02,A02-C03,9,mobile,product feed degradation
+A02,A02-C03,9,desktop,product feed degradation
+A02,A02-C03,10,mobile,product feed degradation
+A02,A02-C03,10,desktop,product feed degradation
+A02,A02-C03,11,mobile,product feed degradation
+A02,A02-C03,11,desktop,product feed degradation
+A02,A02-C03,12,mobile,product feed degradation
+A02,A02-C03,12,desktop,product feed degradation
+A02,A02-C03,13,mobile,product feed degradation
+A02,A02-C03,13,desktop,product feed degradation
+A03,A03-C02,6,mobile,low-intent traffic / serviceability mismatch
+A03,A03-C02,6,desktop,low-intent traffic / serviceability mismatch
+A03,A03-C02,7,mobile,low-intent traffic / serviceability mismatch
+A03,A03-C02,7,desktop,low-intent traffic / serviceability mismatch
+A03,A03-C02,8,mobile,low-intent traffic / serviceability mismatch
+A03,A03-C02,8,desktop,low-intent traffic / serviceability mismatch
+A03,A03-C02,9,mobile,low-intent traffic / serviceability mismatch
+A03,A03-C02,9,desktop,low-intent traffic / serviceability mismatch
+A03,A03-C02,10,mobile,low-intent traffic / serviceability mismatch
+A03,A03-C02,10,desktop,low-intent traffic / serviceability mismatch
+A03,A03-C02,11,mobile,low-intent traffic / serviceability mismatch
+A03,A03-C02,11,desktop,low-intent traffic / serviceability mismatch
+A03,A03-C02,12,mobile,low-intent traffic / serviceability mismatch
+A03,A03-C02,12,desktop,low-intent traffic / serviceability mismatch
+A03,A03-C02,13,mobile,low-intent traffic / serviceability mismatch
+A03,A03-C02,13,desktop,low-intent traffic / serviceability mismatch
+A03,A03-C03,8,mobile,offline conversion underreporting
+A03,A03-C03,8,desktop,offline conversion underreporting
+A03,A03-C03,9,mobile,offline conversion underreporting
+A03,A03-C03,9,desktop,offline conversion underreporting
+A03,A03-C03,10,mobile,offline conversion underreporting
+A03,A03-C03,10,desktop,offline conversion underreporting
+A03,A03-C03,11,mobile,offline conversion underreporting
+A03,A03-C03,11,desktop,offline conversion underreporting
+A03,A03-C03,12,mobile,offline conversion underreporting
+A03,A03-C03,12,desktop,offline conversion underreporting
+A03,A03-C03,13,mobile,offline conversion underreporting
+A03,A03-C03,13,desktop,offline conversion underreporting
+A04,A04-C01,9,mobile,trial-to-paid conversion loss
+A04,A04-C01,9,desktop,trial-to-paid conversion loss
+A04,A04-C01,10,mobile,trial-to-paid conversion loss
+A04,A04-C01,10,desktop,trial-to-paid conversion loss
+A04,A04-C01,11,mobile,trial-to-paid conversion loss
+A04,A04-C01,11,desktop,trial-to-paid conversion loss
+A04,A04-C01,12,mobile,trial-to-paid conversion loss
+A04,A04-C01,12,desktop,trial-to-paid conversion loss
+A04,A04-C01,13,mobile,trial-to-paid conversion loss
+A04,A04-C01,13,desktop,trial-to-paid conversion loss
+A04,A04-C02,9,mobile,trial-to-paid conversion loss
+A04,A04-C02,9,desktop,trial-to-paid conversion loss
+A04,A04-C02,10,mobile,trial-to-paid conversion loss
+A04,A04-C02,10,desktop,trial-to-paid conversion loss
+A04,A04-C02,11,mobile,trial-to-paid conversion loss
+A04,A04-C02,11,desktop,trial-to-paid conversion loss
+A04,A04-C02,12,mobile,trial-to-paid conversion loss
+A04,A04-C02,12,desktop,trial-to-paid conversion loss
+A04,A04-C02,13,mobile,trial-to-paid conversion loss
+A04,A04-C02,13,desktop,trial-to-paid conversion loss
+A04,A04-C03,9,mobile,trial-to-paid conversion loss
+A04,A04-C03,9,desktop,trial-to-paid conversion loss
+A04,A04-C03,10,mobile,trial-to-paid conversion loss
+A04,A04-C03,10,desktop,trial-to-paid conversion loss
+A04,A04-C03,11,mobile,trial-to-paid conversion loss
+A04,A04-C03,11,desktop,trial-to-paid conversion loss
+A04,A04-C03,12,mobile,trial-to-paid conversion loss
+A04,A04-C03,12,desktop,trial-to-paid conversion loss
+A04,A04-C03,13,mobile,trial-to-paid conversion loss
+A04,A04-C03,13,desktop,trial-to-paid conversion loss
+A04,A04-C04,9,mobile,trial-to-paid conversion loss
+A04,A04-C04,9,desktop,trial-to-paid conversion loss
+A04,A04-C04,10,mobile,trial-to-paid conversion loss
+A04,A04-C04,10,desktop,trial-to-paid conversion loss
+A04,A04-C04,11,mobile,trial-to-paid conversion loss
+A04,A04-C04,11,desktop,trial-to-paid conversion loss
+A04,A04-C04,12,mobile,trial-to-paid conversion loss
+A04,A04-C04,12,desktop,trial-to-paid conversion loss
+A04,A04-C04,13,mobile,trial-to-paid conversion loss
+A04,A04-C04,13,desktop,trial-to-paid conversion loss
+A04,A04-C05,7,mobile,creative fatigue
+A04,A04-C05,7,desktop,creative fatigue
+A04,A04-C05,8,mobile,creative fatigue
+A04,A04-C05,8,desktop,creative fatigue
+A04,A04-C05,9,mobile,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,9,desktop,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,10,mobile,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,10,desktop,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,11,mobile,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,11,desktop,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,12,mobile,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,12,desktop,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,13,mobile,creative fatigue; trial-to-paid conversion loss
+A04,A04-C05,13,desktop,creative fatigue; trial-to-paid conversion loss
+A04,A04-C06,9,mobile,trial-to-paid conversion loss
+A04,A04-C06,9,desktop,trial-to-paid conversion loss
+A04,A04-C06,10,mobile,trial-to-paid conversion loss
+A04,A04-C06,10,desktop,trial-to-paid conversion loss
+A04,A04-C06,11,mobile,trial-to-paid conversion loss
+A04,A04-C06,11,desktop,trial-to-paid conversion loss
+A04,A04-C06,12,mobile,trial-to-paid conversion loss
+A04,A04-C06,12,desktop,trial-to-paid conversion loss
+A04,A04-C06,13,mobile,trial-to-paid conversion loss
+A04,A04-C06,13,desktop,trial-to-paid conversion loss

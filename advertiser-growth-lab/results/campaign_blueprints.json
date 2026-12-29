@@ -1,0 +1,1120 @@
+[
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C01",
+    "campaign": "Search Brand",
+    "product": "Search",
+    "stage": "conversion",
+    "objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "historical_weekly_planned_budget_inr": 180000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "mobile funnel repair required",
+      "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase."
+    ],
+    "geo": "India serviceable pin codes; validate actual delivery",
+    "audience": "Skincare category shoppers and eligible existing customers; avoid sensitive-condition targeting.",
+    "landing": "Mobile category and product pages with transparent price and checkout",
+    "primary_conversion": "purchase with transaction_id and net order value",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Ingredient transparency; product demonstration; credible non-medical claims",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/7478529",
+      "https://support.google.com/google-ads/answer/2453972"
+    ],
+    "structure": "Separate brand campaign and intent-specific ad groups; one closely related theme per group.",
+    "keywords": [
+      "[A01 illustrative brand]"
+    ],
+    "negative_candidates": [
+      "free sample",
+      "wholesale supplier",
+      "jobs"
+    ],
+    "bidding": "Start with Maximize Conversions for uniform qualified outcomes or Maximize Conversion Value for differentiated business values; evaluate tCPA/tROAS only after trustworthy volume/value history. Brand holdout before expansion.",
+    "controls": "Review query report and negative conflicts; broad match only in a separately measured Smart Bidding test; brand/nonbrand reporting; no medical or misleading claims."
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "campaign": "Search Generic",
+    "product": "Search",
+    "stage": "conversion",
+    "objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "historical_weekly_planned_budget_inr": 380000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "mobile funnel repair required",
+      "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase."
+    ],
+    "geo": "India serviceable pin codes; validate actual delivery",
+    "audience": "Skincare category shoppers and eligible existing customers; avoid sensitive-condition targeting.",
+    "landing": "Mobile category and product pages with transparent price and checkout",
+    "primary_conversion": "purchase with transaction_id and net order value",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Ingredient transparency; product demonstration; credible non-medical claims",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/7478529",
+      "https://support.google.com/google-ads/answer/2453972"
+    ],
+    "structure": "Separate brand campaign and intent-specific ad groups; one closely related theme per group.",
+    "keywords": [
+      "[gentle cleanser]",
+      "[SPF moisturizer]",
+      "[skincare bundle]",
+      "\"gentle cleanser\"",
+      "\"SPF moisturizer\"",
+      "\"skincare bundle\""
+    ],
+    "negative_candidates": [
+      "free sample",
+      "wholesale supplier",
+      "jobs"
+    ],
+    "bidding": "Start with Maximize Conversions for uniform qualified outcomes or Maximize Conversion Value for differentiated business values; evaluate tCPA/tROAS only after trustworthy volume/value history. Brand holdout before expansion.",
+    "controls": "Review query report and negative conflicts; broad match only in a separately measured Smart Bidding test; brand/nonbrand reporting; no medical or misleading claims."
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C03",
+    "campaign": "Shopping",
+    "product": "Shopping",
+    "stage": "conversion",
+    "objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "historical_weekly_planned_budget_inr": 330000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "mobile funnel repair required",
+      "Eligible physical catalog, Merchant Center link and approved item data; feed quality checked before expansion."
+    ],
+    "geo": "India serviceable pin codes; validate actual delivery",
+    "audience": "Skincare category shoppers and eligible existing customers; avoid sensitive-condition targeting.",
+    "landing": "Mobile category and product pages with transparent price and checkout",
+    "primary_conversion": "purchase with transaction_id and net order value",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Ingredient transparency; product demonstration; credible non-medical claims",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "feed approval",
+      "net ROAS",
+      "verified CPA",
+      "new customer share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/2454022",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/merchants/answer/7052112"
+    ],
+    "structure": "Merchant Center link; product groups by category, inventory availability and margin custom label.",
+    "keywords": [],
+    "negative_candidates": [
+      "free sample",
+      "wholesale supplier",
+      "jobs"
+    ],
+    "bidding": "Evaluate value-based bidding and tROAS if supported and net business value is complete; test Standard Shopping vs feed-backed PMax without double-counting.",
+    "controls": "Validate ID, title, image, link, availability and price; check item approvals, inventory and returns before launch."
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C04",
+    "campaign": "PMax",
+    "product": "Performance Max",
+    "stage": "conversion",
+    "objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "historical_weekly_planned_budget_inr": 440000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "mobile funnel repair required",
+      "Reliable conversion/value signals, assets, catalog when used, brand controls and approved test plan. No scale on unresolved tracking/feed risk."
+    ],
+    "geo": "India serviceable pin codes; validate actual delivery",
+    "audience": "Skincare category shoppers and eligible existing customers; avoid sensitive-condition targeting.",
+    "landing": "Mobile category and product pages with transparent price and checkout",
+    "primary_conversion": "purchase with transaction_id and net order value",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Ingredient transparency; product demonstration; credible non-medical claims",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "net ROAS",
+      "verified CPA",
+      "new-customer CAC",
+      "incremental contribution if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/10724817",
+      "https://support.google.com/google-ads/answer/14587068",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/14104727",
+      "https://support.google.com/google-ads/answer/14753570"
+    ],
+    "structure": "Themed asset groups per gentle cleanser, SPF moisturizer, skincare bundle; Merchant Center product groups and matching URL pages.",
+    "keywords": [],
+    "negative_candidates": [
+      "free sample",
+      "wholesale supplier",
+      "jobs"
+    ],
+    "bidding": "Maximize Conversion Value with optional tROAS if value differences are reliable; otherwise Maximize Conversions with optional tCPA. Verify current interface and support.",
+    "controls": "Text, image, logo and video assets; audience signals are inputs, not restrictions; verify brand exclusions, negative controls, URL expansion and feed linkage. Isolate overlap with Search."
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C05",
+    "campaign": "Demand Gen",
+    "product": "Demand Gen",
+    "stage": "consideration",
+    "objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "historical_weekly_planned_budget_inr": 120000,
+    "planned_spend_authorized": false,
+    "readiness": "HOLD",
+    "gates": [
+      "efficiency or contribution gate not met",
+      "Creative readiness, trustworthy outcome tracking, consent/policy where audience data used, bounded experiment."
+    ],
+    "geo": "India serviceable pin codes; validate actual delivery",
+    "audience": "Skincare category shoppers and eligible existing customers; avoid sensitive-condition targeting.",
+    "landing": "Mobile category and product pages with transparent price and checkout",
+    "primary_conversion": "purchase with transaction_id and net order value",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Ingredient transparency; product demonstration; credible non-medical claims",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "new-customer CAC",
+      "verified qualified outcomes",
+      "incremental conversions if tested",
+      "creative engagement"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/13695777",
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/15973205"
+    ],
+    "structure": "Ad groups for visual prospecting and eligible lifecycle cohorts; test imagery vs short-form video.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "Choose available objective-specific conversion or value bidding only with reliable outcomes; test appropriate awareness/engagement measures separately.",
+    "controls": "Ad-group channel controls where available; automatic inventory baseline vs a controlled channel test; avoid overlap with PMax and migrated Display."
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C06",
+    "campaign": "YouTube",
+    "product": "YouTube",
+    "stage": "awareness",
+    "objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "historical_weekly_planned_budget_inr": 90000,
+    "planned_spend_authorized": false,
+    "readiness": "HOLD",
+    "gates": [
+      "efficiency or contribution gate not met",
+      "Suitable creative, audience and brand-safety review; non-overlapping test design and agreed brand objective."
+    ],
+    "geo": "India serviceable pin codes; validate actual delivery",
+    "audience": "Skincare category shoppers and eligible existing customers; avoid sensitive-condition targeting.",
+    "landing": "Mobile category and product pages with transparent price and checkout",
+    "primary_conversion": "purchase with transaction_id and net order value",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Ingredient transparency; product demonstration; credible non-medical claims",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "qualified reach",
+      "frequency",
+      "view rate",
+      "brand/search lift if eligible",
+      "incremental conversions if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/6340491",
+      "https://support.google.com/google-ads/answer/16104408",
+      "https://support.google.com/google-ads/answer/14697340"
+    ],
+    "structure": "Video reach/view campaign for awareness; test skippable in-stream and Shorts where eligible, separately measure format and asset.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "Goal-appropriate video reach/view bidding (e.g. CPM or CPV where supported); not an assumed direct-response tROAS strategy.",
+    "controls": "Multiple aspect ratios; review frequency, placement suitability, creative fatigue and lift eligibility; avoid judging brand activity by last-click CPA alone."
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "campaign": "Search Brand",
+    "product": "Search",
+    "stage": "conversion",
+    "objective": "Grow new buyers and profitable category demand",
+    "historical_weekly_planned_budget_inr": 420000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "brand efficiency review required",
+      "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase."
+    ],
+    "geo": "India cities by inventory and seller serviceability",
+    "audience": "Category shoppers, new-buyer cohorts; policy-compliant first-party segments only.",
+    "landing": "In-stock category and item pages; seller fulfillment and returns",
+    "primary_conversion": "completed order with commission/net platform value, not GMV",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Category lookbook, seller assortment, accurate price and delivery",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/7478529",
+      "https://support.google.com/google-ads/answer/2453972"
+    ],
+    "structure": "Separate brand campaign and intent-specific ad groups; one closely related theme per group.",
+    "keywords": [
+      "[A02 illustrative brand]"
+    ],
+    "negative_candidates": [
+      "vendor registration",
+      "wholesale job",
+      "free download"
+    ],
+    "bidding": "Start with Maximize Conversions for uniform qualified outcomes or Maximize Conversion Value for differentiated business values; evaluate tCPA/tROAS only after trustworthy volume/value history. Brand holdout before expansion.",
+    "controls": "Review query report and negative conflicts; broad match only in a separately measured Smart Bidding test; brand/nonbrand reporting; no medical or misleading claims."
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C02",
+    "campaign": "Search Generic",
+    "product": "Search",
+    "stage": "conversion",
+    "objective": "Grow new buyers and profitable category demand",
+    "historical_weekly_planned_budget_inr": 580000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "brand efficiency review required",
+      "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase."
+    ],
+    "geo": "India cities by inventory and seller serviceability",
+    "audience": "Category shoppers, new-buyer cohorts; policy-compliant first-party segments only.",
+    "landing": "In-stock category and item pages; seller fulfillment and returns",
+    "primary_conversion": "completed order with commission/net platform value, not GMV",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Category lookbook, seller assortment, accurate price and delivery",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/7478529",
+      "https://support.google.com/google-ads/answer/2453972"
+    ],
+    "structure": "Separate brand campaign and intent-specific ad groups; one closely related theme per group.",
+    "keywords": [
+      "[women casual wear]",
+      "[men footwear]",
+      "[fashion accessories]",
+      "\"women casual wear\"",
+      "\"men footwear\"",
+      "\"fashion accessories\""
+    ],
+    "negative_candidates": [
+      "vendor registration",
+      "wholesale job",
+      "free download"
+    ],
+    "bidding": "Start with Maximize Conversions for uniform qualified outcomes or Maximize Conversion Value for differentiated business values; evaluate tCPA/tROAS only after trustworthy volume/value history. Brand holdout before expansion.",
+    "controls": "Review query report and negative conflicts; broad match only in a separately measured Smart Bidding test; brand/nonbrand reporting; no medical or misleading claims."
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "campaign": "Shopping",
+    "product": "Shopping",
+    "stage": "conversion",
+    "objective": "Grow new buyers and profitable category demand",
+    "historical_weekly_planned_budget_inr": 720000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "feed repair required",
+      "Eligible physical catalog, Merchant Center link and approved item data; feed quality checked before expansion."
+    ],
+    "geo": "India cities by inventory and seller serviceability",
+    "audience": "Category shoppers, new-buyer cohorts; policy-compliant first-party segments only.",
+    "landing": "In-stock category and item pages; seller fulfillment and returns",
+    "primary_conversion": "completed order with commission/net platform value, not GMV",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Category lookbook, seller assortment, accurate price and delivery",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "feed approval",
+      "net ROAS",
+      "verified CPA",
+      "new customer share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/2454022",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/merchants/answer/7052112"
+    ],
+    "structure": "Merchant Center link; product groups by category, inventory availability and margin custom label.",
+    "keywords": [],
+    "negative_candidates": [
+      "vendor registration",
+      "wholesale job",
+      "free download"
+    ],
+    "bidding": "Evaluate value-based bidding and tROAS if supported and net business value is complete; test Standard Shopping vs feed-backed PMax without double-counting.",
+    "controls": "Validate ID, title, image, link, availability and price; check item approvals, inventory and returns before launch."
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C04",
+    "campaign": "PMax",
+    "product": "Performance Max",
+    "stage": "conversion",
+    "objective": "Grow new buyers and profitable category demand",
+    "historical_weekly_planned_budget_inr": 740000,
+    "planned_spend_authorized": false,
+    "readiness": "HOLD",
+    "gates": [
+      "feed linkage/quality unverified",
+      "Reliable conversion/value signals, assets, catalog when used, brand controls and approved test plan. No scale on unresolved tracking/feed risk."
+    ],
+    "geo": "India cities by inventory and seller serviceability",
+    "audience": "Category shoppers, new-buyer cohorts; policy-compliant first-party segments only.",
+    "landing": "In-stock category and item pages; seller fulfillment and returns",
+    "primary_conversion": "completed order with commission/net platform value, not GMV",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Category lookbook, seller assortment, accurate price and delivery",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "net ROAS",
+      "verified CPA",
+      "new-customer CAC",
+      "incremental contribution if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/10724817",
+      "https://support.google.com/google-ads/answer/14587068",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/14104727",
+      "https://support.google.com/google-ads/answer/14753570"
+    ],
+    "structure": "Themed asset groups per women casual wear, men footwear, fashion accessories; Merchant Center product groups and matching URL pages.",
+    "keywords": [],
+    "negative_candidates": [
+      "vendor registration",
+      "wholesale job",
+      "free download"
+    ],
+    "bidding": "Maximize Conversion Value with optional tROAS if value differences are reliable; otherwise Maximize Conversions with optional tCPA. Verify current interface and support.",
+    "controls": "Text, image, logo and video assets; audience signals are inputs, not restrictions; verify brand exclusions, negative controls, URL expansion and feed linkage. Isolate overlap with Search."
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C05",
+    "campaign": "Demand Gen",
+    "product": "Demand Gen",
+    "stage": "consideration",
+    "objective": "Grow new buyers and profitable category demand",
+    "historical_weekly_planned_budget_inr": 290000,
+    "planned_spend_authorized": false,
+    "readiness": "MAINTAIN",
+    "gates": [
+      "Creative readiness, trustworthy outcome tracking, consent/policy where audience data used, bounded experiment."
+    ],
+    "geo": "India cities by inventory and seller serviceability",
+    "audience": "Category shoppers, new-buyer cohorts; policy-compliant first-party segments only.",
+    "landing": "In-stock category and item pages; seller fulfillment and returns",
+    "primary_conversion": "completed order with commission/net platform value, not GMV",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Category lookbook, seller assortment, accurate price and delivery",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "new-customer CAC",
+      "verified qualified outcomes",
+      "incremental conversions if tested",
+      "creative engagement"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/13695777",
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/15973205"
+    ],
+    "structure": "Ad groups for visual prospecting and eligible lifecycle cohorts; test imagery vs short-form video.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "Choose available objective-specific conversion or value bidding only with reliable outcomes; test appropriate awareness/engagement measures separately.",
+    "controls": "Ad-group channel controls where available; automatic inventory baseline vs a controlled channel test; avoid overlap with PMax and migrated Display."
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C06",
+    "campaign": "Display Remarketing",
+    "product": "Display",
+    "stage": "retention",
+    "objective": "Grow new buyers and profitable category demand",
+    "historical_weekly_planned_budget_inr": 100000,
+    "planned_spend_authorized": false,
+    "readiness": "HOLD",
+    "gates": [
+      "live rollout and migration status unverified",
+      "audience consent and coverage unverified where applicable",
+      "Check live migration eligibility, format/content controls and audience consent; do not assume new standalone Display campaign availability."
+    ],
+    "geo": "India cities by inventory and seller serviceability",
+    "audience": "Category shoppers, new-buyer cohorts; policy-compliant first-party segments only.",
+    "landing": "In-stock category and item pages; seller fulfillment and returns",
+    "primary_conversion": "completed order with commission/net platform value, not GMV",
+    "secondary_events": [
+      "view_item",
+      "add_to_cart",
+      "begin_checkout"
+    ],
+    "creative": "Category lookbook, seller assortment, accurate price and delivery",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "qualified reach",
+      "frequency",
+      "verified CPA",
+      "incremental return if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/15890515",
+      "https://support.google.com/google-ads/answer/14697340"
+    ],
+    "structure": "Legacy Display historical line; verify migration into GDN on Demand Gen and consented audience eligibility.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "No new standalone activation or bid changes proposed until migration and policy are verified.",
+    "controls": "Check feature parity, frequency, placements, existing lift tests and audience policy; no duplicate budget."
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C01",
+    "campaign": "Search Brand",
+    "product": "Search",
+    "stage": "conversion",
+    "objective": "Increase qualified demand in serviceable cities",
+    "historical_weekly_planned_budget_inr": 100000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "targeting investigation required",
+      "account measurement hold: reconcile conversion signals first",
+      "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase."
+    ],
+    "geo": "Only verified serviceable city zones; exact availability reviewed with ops",
+    "audience": "People searching for specific local services; exclude unsupported areas after verification.",
+    "landing": "Serviceable location and appointment page, phone and form",
+    "primary_conversion": "completed paid booking imported from CRM with booking ID and net revenue",
+    "secondary_events": [
+      "generate_lead",
+      "booking_request",
+      "qualified_lead"
+    ],
+    "creative": "Verified service process, real service areas and price range",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/7478529",
+      "https://support.google.com/google-ads/answer/2453972"
+    ],
+    "structure": "Separate brand campaign and intent-specific ad groups; one closely related theme per group.",
+    "keywords": [
+      "[A03 illustrative brand]"
+    ],
+    "negative_candidates": [
+      "job vacancy",
+      "repair training",
+      "DIY tutorial"
+    ],
+    "bidding": "Start with Maximize Conversions for uniform qualified outcomes or Maximize Conversion Value for differentiated business values; evaluate tCPA/tROAS only after trustworthy volume/value history. Brand holdout before expansion.",
+    "controls": "Review query report and negative conflicts; broad match only in a separately measured Smart Bidding test; brand/nonbrand reporting; no medical or misleading claims."
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "campaign": "Search Local",
+    "product": "Search",
+    "stage": "conversion",
+    "objective": "Increase qualified demand in serviceable cities",
+    "historical_weekly_planned_budget_inr": 480000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "targeting investigation required",
+      "account measurement hold: reconcile conversion signals first",
+      "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase."
+    ],
+    "geo": "Only verified serviceable city zones; exact availability reviewed with ops",
+    "audience": "People searching for specific local services; exclude unsupported areas after verification.",
+    "landing": "Serviceable location and appointment page, phone and form",
+    "primary_conversion": "completed paid booking imported from CRM with booking ID and net revenue",
+    "secondary_events": [
+      "generate_lead",
+      "booking_request",
+      "qualified_lead"
+    ],
+    "creative": "Verified service process, real service areas and price range",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/7478529",
+      "https://support.google.com/google-ads/answer/2453972"
+    ],
+    "structure": "Separate brand campaign and intent-specific ad groups; one closely related theme per group.",
+    "keywords": [
+      "[home cleaning booking]",
+      "[appliance repair booking]",
+      "[plumber near me]",
+      "\"home cleaning booking\"",
+      "\"appliance repair booking\"",
+      "\"plumber near me\""
+    ],
+    "negative_candidates": [
+      "job vacancy",
+      "repair training",
+      "DIY tutorial"
+    ],
+    "bidding": "Start with Maximize Conversions for uniform qualified outcomes or Maximize Conversion Value for differentiated business values; evaluate tCPA/tROAS only after trustworthy volume/value history. Brand holdout before expansion.",
+    "controls": "Review query report and negative conflicts; broad match only in a separately measured Smart Bidding test; brand/nonbrand reporting; no medical or misleading claims."
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "campaign": "PMax",
+    "product": "Performance Max",
+    "stage": "conversion",
+    "objective": "Increase qualified demand in serviceable cities",
+    "historical_weekly_planned_budget_inr": 370000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "conversion measurement repair required",
+      "account measurement hold: reconcile conversion signals first",
+      "Reliable conversion/value signals, assets, catalog when used, brand controls and approved test plan. No scale on unresolved tracking/feed risk."
+    ],
+    "geo": "Only verified serviceable city zones; exact availability reviewed with ops",
+    "audience": "People searching for specific local services; exclude unsupported areas after verification.",
+    "landing": "Serviceable location and appointment page, phone and form",
+    "primary_conversion": "completed paid booking imported from CRM with booking ID and net revenue",
+    "secondary_events": [
+      "generate_lead",
+      "booking_request",
+      "qualified_lead"
+    ],
+    "creative": "Verified service process, real service areas and price range",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "net ROAS",
+      "verified CPA",
+      "new-customer CAC",
+      "incremental contribution if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/10724817",
+      "https://support.google.com/google-ads/answer/14587068",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/14104727",
+      "https://support.google.com/google-ads/answer/14753570"
+    ],
+    "structure": "Themed asset groups per home cleaning booking, appliance repair booking, plumber near me; service/course landing pages and verified conversion goal.",
+    "keywords": [],
+    "negative_candidates": [
+      "job vacancy",
+      "repair training",
+      "DIY tutorial"
+    ],
+    "bidding": "Maximize Conversion Value with optional tROAS if value differences are reliable; otherwise Maximize Conversions with optional tCPA. Verify current interface and support.",
+    "controls": "Text, image, logo and video assets; audience signals are inputs, not restrictions; verify brand exclusions, negative controls, URL expansion and feed linkage. Isolate overlap with Search."
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C04",
+    "campaign": "Demand Gen",
+    "product": "Demand Gen",
+    "stage": "consideration",
+    "objective": "Increase qualified demand in serviceable cities",
+    "historical_weekly_planned_budget_inr": 110000,
+    "planned_spend_authorized": false,
+    "readiness": "HOLD",
+    "gates": [
+      "efficiency or contribution gate not met",
+      "account measurement hold: reconcile conversion signals first",
+      "Creative readiness, trustworthy outcome tracking, consent/policy where audience data used, bounded experiment."
+    ],
+    "geo": "Only verified serviceable city zones; exact availability reviewed with ops",
+    "audience": "People searching for specific local services; exclude unsupported areas after verification.",
+    "landing": "Serviceable location and appointment page, phone and form",
+    "primary_conversion": "completed paid booking imported from CRM with booking ID and net revenue",
+    "secondary_events": [
+      "generate_lead",
+      "booking_request",
+      "qualified_lead"
+    ],
+    "creative": "Verified service process, real service areas and price range",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "new-customer CAC",
+      "verified qualified outcomes",
+      "incremental conversions if tested",
+      "creative engagement"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/13695777",
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/15973205"
+    ],
+    "structure": "Ad groups for visual prospecting and eligible lifecycle cohorts; test imagery vs short-form video.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "Choose available objective-specific conversion or value bidding only with reliable outcomes; test appropriate awareness/engagement measures separately.",
+    "controls": "Ad-group channel controls where available; automatic inventory baseline vs a controlled channel test; avoid overlap with PMax and migrated Display."
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C05",
+    "campaign": "Display Remarketing",
+    "product": "Display",
+    "stage": "retention",
+    "objective": "Increase qualified demand in serviceable cities",
+    "historical_weekly_planned_budget_inr": 80000,
+    "planned_spend_authorized": false,
+    "readiness": "HOLD",
+    "gates": [
+      "live rollout and migration status unverified",
+      "audience consent and coverage unverified where applicable",
+      "account measurement hold: reconcile conversion signals first",
+      "Check live migration eligibility, format/content controls and audience consent; do not assume new standalone Display campaign availability."
+    ],
+    "geo": "Only verified serviceable city zones; exact availability reviewed with ops",
+    "audience": "People searching for specific local services; exclude unsupported areas after verification.",
+    "landing": "Serviceable location and appointment page, phone and form",
+    "primary_conversion": "completed paid booking imported from CRM with booking ID and net revenue",
+    "secondary_events": [
+      "generate_lead",
+      "booking_request",
+      "qualified_lead"
+    ],
+    "creative": "Verified service process, real service areas and price range",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "qualified reach",
+      "frequency",
+      "verified CPA",
+      "incremental return if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/15890515",
+      "https://support.google.com/google-ads/answer/14697340"
+    ],
+    "structure": "Legacy Display historical line; verify migration into GDN on Demand Gen and consented audience eligibility.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "No new standalone activation or bid changes proposed until migration and policy are verified.",
+    "controls": "Check feature parity, frequency, placements, existing lift tests and audience policy; no duplicate budget."
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "campaign": "Search Brand",
+    "product": "Search",
+    "stage": "conversion",
+    "objective": "Increase paid subscribers and diversify acquisition",
+    "historical_weekly_planned_budget_inr": 95000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "trial funnel repair required",
+      "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase."
+    ],
+    "geo": "India; verify language and paid subscription availability",
+    "audience": "Eligible adult learning prospects; intent and trial cohorts, avoid targeting sensitive/minor attributes.",
+    "landing": "Course value proposition, clearly disclosed pricing and trial terms",
+    "primary_conversion": "first paid subscription with transaction ID and initial invoice",
+    "secondary_events": [
+      "sign_up",
+      "trial_start",
+      "lesson_complete"
+    ],
+    "creative": "Instructor/course preview, curriculum and transparent subscription value",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/7478529",
+      "https://support.google.com/google-ads/answer/2453972"
+    ],
+    "structure": "Separate brand campaign and intent-specific ad groups; one closely related theme per group.",
+    "keywords": [
+      "[A04 illustrative brand]"
+    ],
+    "negative_candidates": [
+      "free pdf",
+      "job vacancy",
+      "pirated course"
+    ],
+    "bidding": "Start with Maximize Conversions for uniform qualified outcomes or Maximize Conversion Value for differentiated business values; evaluate tCPA/tROAS only after trustworthy volume/value history. Brand holdout before expansion.",
+    "controls": "Review query report and negative conflicts; broad match only in a separately measured Smart Bidding test; brand/nonbrand reporting; no medical or misleading claims."
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "campaign": "Search Generic",
+    "product": "Search",
+    "stage": "conversion",
+    "objective": "Increase paid subscribers and diversify acquisition",
+    "historical_weekly_planned_budget_inr": 320000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "trial funnel repair required",
+      "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase."
+    ],
+    "geo": "India; verify language and paid subscription availability",
+    "audience": "Eligible adult learning prospects; intent and trial cohorts, avoid targeting sensitive/minor attributes.",
+    "landing": "Course value proposition, clearly disclosed pricing and trial terms",
+    "primary_conversion": "first paid subscription with transaction ID and initial invoice",
+    "secondary_events": [
+      "sign_up",
+      "trial_start",
+      "lesson_complete"
+    ],
+    "creative": "Instructor/course preview, curriculum and transparent subscription value",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/7478529",
+      "https://support.google.com/google-ads/answer/2453972"
+    ],
+    "structure": "Separate brand campaign and intent-specific ad groups; one closely related theme per group.",
+    "keywords": [
+      "[online skill course]",
+      "[digital learning subscription]",
+      "[online certification course]",
+      "\"online skill course\"",
+      "\"digital learning subscription\"",
+      "\"online certification course\""
+    ],
+    "negative_candidates": [
+      "free pdf",
+      "job vacancy",
+      "pirated course"
+    ],
+    "bidding": "Start with Maximize Conversions for uniform qualified outcomes or Maximize Conversion Value for differentiated business values; evaluate tCPA/tROAS only after trustworthy volume/value history. Brand holdout before expansion.",
+    "controls": "Review query report and negative conflicts; broad match only in a separately measured Smart Bidding test; brand/nonbrand reporting; no medical or misleading claims."
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "campaign": "PMax",
+    "product": "Performance Max",
+    "stage": "conversion",
+    "objective": "Increase paid subscribers and diversify acquisition",
+    "historical_weekly_planned_budget_inr": 170000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "trial funnel repair required",
+      "Reliable conversion/value signals, assets, catalog when used, brand controls and approved test plan. No scale on unresolved tracking/feed risk."
+    ],
+    "geo": "India; verify language and paid subscription availability",
+    "audience": "Eligible adult learning prospects; intent and trial cohorts, avoid targeting sensitive/minor attributes.",
+    "landing": "Course value proposition, clearly disclosed pricing and trial terms",
+    "primary_conversion": "first paid subscription with transaction ID and initial invoice",
+    "secondary_events": [
+      "sign_up",
+      "trial_start",
+      "lesson_complete"
+    ],
+    "creative": "Instructor/course preview, curriculum and transparent subscription value",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "net ROAS",
+      "verified CPA",
+      "new-customer CAC",
+      "incremental contribution if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/10724817",
+      "https://support.google.com/google-ads/answer/14587068",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/14104727",
+      "https://support.google.com/google-ads/answer/14753570"
+    ],
+    "structure": "Themed asset groups per online skill course, digital learning subscription, online certification course; service/course landing pages and verified conversion goal.",
+    "keywords": [],
+    "negative_candidates": [
+      "free pdf",
+      "job vacancy",
+      "pirated course"
+    ],
+    "bidding": "Maximize Conversion Value with optional tROAS if value differences are reliable; otherwise Maximize Conversions with optional tCPA. Verify current interface and support.",
+    "controls": "Text, image, logo and video assets; audience signals are inputs, not restrictions; verify brand exclusions, negative controls, URL expansion and feed linkage. Isolate overlap with Search."
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "campaign": "Demand Gen",
+    "product": "Demand Gen",
+    "stage": "consideration",
+    "objective": "Increase paid subscribers and diversify acquisition",
+    "historical_weekly_planned_budget_inr": 250000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "trial funnel repair required",
+      "Creative readiness, trustworthy outcome tracking, consent/policy where audience data used, bounded experiment."
+    ],
+    "geo": "India; verify language and paid subscription availability",
+    "audience": "Eligible adult learning prospects; intent and trial cohorts, avoid targeting sensitive/minor attributes.",
+    "landing": "Course value proposition, clearly disclosed pricing and trial terms",
+    "primary_conversion": "first paid subscription with transaction ID and initial invoice",
+    "secondary_events": [
+      "sign_up",
+      "trial_start",
+      "lesson_complete"
+    ],
+    "creative": "Instructor/course preview, curriculum and transparent subscription value",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "new-customer CAC",
+      "verified qualified outcomes",
+      "incremental conversions if tested",
+      "creative engagement"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/13695777",
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/14697340",
+      "https://support.google.com/google-ads/answer/15973205"
+    ],
+    "structure": "Ad groups for visual prospecting and eligible lifecycle cohorts; test imagery vs short-form video.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "Choose available objective-specific conversion or value bidding only with reliable outcomes; test appropriate awareness/engagement measures separately.",
+    "controls": "Ad-group channel controls where available; automatic inventory baseline vs a controlled channel test; avoid overlap with PMax and migrated Display."
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "campaign": "YouTube",
+    "product": "YouTube",
+    "stage": "awareness",
+    "objective": "Increase paid subscribers and diversify acquisition",
+    "historical_weekly_planned_budget_inr": 260000,
+    "planned_spend_authorized": false,
+    "readiness": "FIX_FIRST",
+    "gates": [
+      "creative repair required",
+      "Suitable creative, audience and brand-safety review; non-overlapping test design and agreed brand objective."
+    ],
+    "geo": "India; verify language and paid subscription availability",
+    "audience": "Eligible adult learning prospects; intent and trial cohorts, avoid targeting sensitive/minor attributes.",
+    "landing": "Course value proposition, clearly disclosed pricing and trial terms",
+    "primary_conversion": "first paid subscription with transaction ID and initial invoice",
+    "secondary_events": [
+      "sign_up",
+      "trial_start",
+      "lesson_complete"
+    ],
+    "creative": "Instructor/course preview, curriculum and transparent subscription value",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "qualified reach",
+      "frequency",
+      "view rate",
+      "brand/search lift if eligible",
+      "incremental conversions if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/6340491",
+      "https://support.google.com/google-ads/answer/16104408",
+      "https://support.google.com/google-ads/answer/14697340"
+    ],
+    "structure": "Video reach/view campaign for awareness; test skippable in-stream and Shorts where eligible, separately measure format and asset.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "Goal-appropriate video reach/view bidding (e.g. CPM or CPV where supported); not an assumed direct-response tROAS strategy.",
+    "controls": "Multiple aspect ratios; review frequency, placement suitability, creative fatigue and lift eligibility; avoid judging brand activity by last-click CPA alone."
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "campaign": "Display Remarketing",
+    "product": "Display",
+    "stage": "consideration",
+    "objective": "Increase paid subscribers and diversify acquisition",
+    "historical_weekly_planned_budget_inr": 65000,
+    "planned_spend_authorized": false,
+    "readiness": "HOLD",
+    "gates": [
+      "live rollout and migration status unverified",
+      "audience consent and coverage unverified where applicable",
+      "Check live migration eligibility, format/content controls and audience consent; do not assume new standalone Display campaign availability."
+    ],
+    "geo": "India; verify language and paid subscription availability",
+    "audience": "Eligible adult learning prospects; intent and trial cohorts, avoid targeting sensitive/minor attributes.",
+    "landing": "Course value proposition, clearly disclosed pricing and trial terms",
+    "primary_conversion": "first paid subscription with transaction ID and initial invoice",
+    "secondary_events": [
+      "sign_up",
+      "trial_start",
+      "lesson_complete"
+    ],
+    "creative": "Instructor/course preview, curriculum and transparent subscription value",
+    "cadence": "Daily QA and spend/eligibility check; weekly trend/query/creative review; evaluate after sufficient conversion lag; monthly stakeholder review.",
+    "guardrail": "No expansion without measurement QA, client approval, marginal economics and an appropriate experiment.",
+    "success_metrics": [
+      "qualified reach",
+      "frequency",
+      "verified CPA",
+      "incremental return if tested"
+    ],
+    "sources": [
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/15890515",
+      "https://support.google.com/google-ads/answer/14697340"
+    ],
+    "structure": "Legacy Display historical line; verify migration into GDN on Demand Gen and consented audience eligibility.",
+    "keywords": [],
+    "negative_candidates": [],
+    "bidding": "No new standalone activation or bid changes proposed until migration and policy are verified.",
+    "controls": "Check feature parity, frequency, placements, existing lift tests and audience policy; no duplicate budget."
+  }
+]

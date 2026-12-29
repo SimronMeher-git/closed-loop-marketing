@@ -1,0 +1,5 @@
+account_id,historical_ad_spend_inr,historical_verified_outcomes,historical_new_customers,historical_attributed_net_revenue_inr,historical_gross_value_inr,historical_total_business_net_revenue_inr,historical_attributed_contribution_after_ads_inr,historical_cpa,historical_cac,historical_net_roas,historical_gross_roas,next_q_ads_revenue_target_inr,next_q_budget_ceiling_inr,next_q_new_customer_target,next_q_business_net_revenue_target_inr
+A01,19744807,32069,18656,70551800.0,70551800,108212863.0,21175237.0,615.7,1058.36,3.5732,3.5732,22114184,23693768,21454,121198407
+A02,37394979,105099,60595,89334150.0,357336600,143737879.0,26925609.0,355.81,617.13,2.3889,9.5557,41882376,44873975,69684,160986424
+A03,14859777,15571,9563,30768296.0,80969200,51667423.0,6678030.2,954.32,1553.88,2.0706,5.4489,16642950,17831732,10997,57867514
+A04,15038070,11556,11556,27734400.0,27734400,56264125.0,6040074.0,1301.32,1301.32,1.8443,1.8443,16842638,18045684,13289,63015820

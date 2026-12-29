@@ -1,5 +1,7 @@
 # Closed-Loop Marketing & Connected Planning
 
+**[Advertiser Growth & Account Strategy Lab — interactive case study](https://simronmeher-git.github.io/closed-loop-marketing/advertiser-growth-lab/app/)** · [Source and methodology](advertiser-growth-lab/README.md) — independent AI-assisted simulation with synthetic advertiser data.
+
 **[Open the GitHub Pages demo](https://simronmeher-git.github.io/closed-loop-marketing/#performance)** · [Run locally](#run-the-demo)
 
 **[Five-minute walkthrough](docs/interview-guide.md#five-minute-walkthrough)** · [Screenshots](docs/test-evidence.md#screenshot-index) · [Consulting case](docs/consulting-case.md)

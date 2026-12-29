@@ -1,0 +1,3158 @@
+[
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C01",
+    "week": 8,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6523453200496002,
+      "desktop_cvr_ratio": 1.0215017376224613,
+      "intent_rate_ratio": 0.6519312477162503,
+      "intent_completion_ratio": 1.059813413131491
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C01",
+    "week": 9,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.714924605117062,
+      "desktop_cvr_ratio": 1.036433984972597,
+      "intent_rate_ratio": 0.7149812448983337,
+      "intent_completion_ratio": 1.064296523148982
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C01",
+    "week": 10,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6279676073055864,
+      "desktop_cvr_ratio": 1.0460920103049207,
+      "intent_rate_ratio": 0.6279456979591941,
+      "intent_completion_ratio": 0.9611464211464211
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C01",
+    "week": 11,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6979750803602687,
+      "desktop_cvr_ratio": 1.0739468559056002,
+      "intent_rate_ratio": 0.697846370081228,
+      "intent_completion_ratio": 0.9800218917490752
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C01",
+    "week": 12,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6417594291332597,
+      "desktop_cvr_ratio": 1.1640438237680422,
+      "intent_rate_ratio": 0.640614558899633,
+      "intent_completion_ratio": 1.0642439730811823
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C01",
+    "week": 13,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6439533640362807,
+      "desktop_cvr_ratio": 1.166882222813126,
+      "intent_rate_ratio": 0.6436051550749975,
+      "intent_completion_ratio": 0.9456093815440457
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 1,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35200050791433707,
+      "impression_share": 0.5599993651070787
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 1,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.352,
+      "impression_share": 0.56
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 2,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520011190841657,
+      "impression_share": 0.5599995463172301
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 2,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35200321696456416,
+      "impression_share": 0.5599980304298586
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 3,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35200173160679654,
+      "impression_share": 0.5599992979972447
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 3,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520042474117335,
+      "impression_share": 0.56
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 4,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35200068083090974,
+      "impression_share": 0.5599982239193659
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 4,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520006355953244,
+      "impression_share": 0.5599992055058445
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 5,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3519998048375883,
+      "impression_share": 0.5599982110112259
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 5,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3519956557154494,
+      "impression_share": 0.56
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 6,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520000658390154,
+      "impression_share": 0.5599978602320003
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 6,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520048404738079,
+      "impression_share": 0.55999394940774
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 7,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35199931236032317,
+      "impression_share": 0.56
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 7,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3519996040388042,
+      "impression_share": 0.559998020194021
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 8,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520002177954434,
+      "impression_share": 0.5599987554546091
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 8,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6115718772300917,
+      "desktop_cvr_ratio": 1.112701606514782,
+      "intent_rate_ratio": 0.8179335516934756,
+      "intent_completion_ratio": 0.7621134080686134
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 8,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520052273383004,
+      "impression_share": 0.5599955873118243
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 9,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35200205035191134,
+      "impression_share": 0.559998422806222
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 9,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6486114868327145,
+      "desktop_cvr_ratio": 1.1013516447725544,
+      "intent_rate_ratio": 0.8178409532273213,
+      "intent_completion_ratio": 0.824248645627311
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 9,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520057385642554,
+      "impression_share": 0.5599955857198036
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 10,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35200244204578124,
+      "impression_share": 0.559998722185347
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 10,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6345407031515373,
+      "desktop_cvr_ratio": 1.0075742429922114,
+      "intent_rate_ratio": 0.8179300881255167,
+      "intent_completion_ratio": 0.8181544158098808
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 10,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35200679473046964,
+      "impression_share": 0.5599960243598315
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 11,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520022891799087,
+      "impression_share": 0.5599980675754017
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 11,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6254842368774541,
+      "desktop_cvr_ratio": 0.9574614201447199,
+      "intent_rate_ratio": 0.8179379866499441,
+      "intent_completion_ratio": 0.7685640432072728
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 11,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520008919883231,
+      "impression_share": 0.5599963509568602
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 12,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520000606883577,
+      "impression_share": 0.5599980276283748
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 12,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6841630103881102,
+      "desktop_cvr_ratio": 1.0332223156816023,
+      "intent_rate_ratio": 0.8179262781216022,
+      "intent_completion_ratio": 0.801089638827214
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 12,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35200031439125995,
+      "impression_share": 0.5599996070109251
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 13,
+    "device": "mobile",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.35199925435734924,
+      "impression_share": 0.56
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 13,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.63099876943952,
+      "desktop_cvr_ratio": 1.119059901409152,
+      "intent_rate_ratio": 0.8179059069506992,
+      "intent_completion_ratio": 0.7396972117383801
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C02",
+    "week": 13,
+    "device": "desktop",
+    "rule": "budget_limited",
+    "signals": {
+      "lost_budget_share": 0.3520066446356937,
+      "impression_share": 0.559996112181243
+    },
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C03",
+    "week": 8,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6551022723780663,
+      "desktop_cvr_ratio": 0.9720824008225708,
+      "intent_rate_ratio": 0.7586646369007591,
+      "intent_completion_ratio": 0.8507142302113551
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C03",
+    "week": 9,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.5882370818557253,
+      "desktop_cvr_ratio": 1.034213167135765,
+      "intent_rate_ratio": 0.7586840609143629,
+      "intent_completion_ratio": 0.7990080849979697
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C03",
+    "week": 10,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6524747320492224,
+      "desktop_cvr_ratio": 1.121933273322224,
+      "intent_rate_ratio": 0.758469086670226,
+      "intent_completion_ratio": 0.8634061587372001
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C03",
+    "week": 11,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6343446713056218,
+      "desktop_cvr_ratio": 1.0371678099038915,
+      "intent_rate_ratio": 0.7584842179212068,
+      "intent_completion_ratio": 0.8796500883818094
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C03",
+    "week": 12,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.7091110992778811,
+      "desktop_cvr_ratio": 1.1494670727949294,
+      "intent_rate_ratio": 0.7586955533848858,
+      "intent_completion_ratio": 0.9191963171390319
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C03",
+    "week": 13,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6347709910369717,
+      "desktop_cvr_ratio": 0.9975477602498266,
+      "intent_rate_ratio": 0.7585401640251294,
+      "intent_completion_ratio": 0.8218164205066083
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C04",
+    "week": 8,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6611782047516932,
+      "desktop_cvr_ratio": 1.0640428730180778,
+      "intent_rate_ratio": 0.7304125256944654,
+      "intent_completion_ratio": 0.8541474317112167
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C04",
+    "week": 9,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.689303807612791,
+      "desktop_cvr_ratio": 0.9360410226467424,
+      "intent_rate_ratio": 0.7302629176541287,
+      "intent_completion_ratio": 0.9395487027185483
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C04",
+    "week": 10,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.7095173136366113,
+      "desktop_cvr_ratio": 1.031061706626004,
+      "intent_rate_ratio": 0.7302904316045039,
+      "intent_completion_ratio": 0.9611933076981843
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C04",
+    "week": 11,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.7016049547068371,
+      "desktop_cvr_ratio": 0.9414136674072179,
+      "intent_rate_ratio": 0.7302767732817551,
+      "intent_completion_ratio": 0.9471023691167926
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C04",
+    "week": 12,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.6125554025200517,
+      "desktop_cvr_ratio": 0.9476590033266361,
+      "intent_rate_ratio": 0.7304218827448891,
+      "intent_completion_ratio": 0.8821322204821349
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate mixed or unresolved deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "mixed or unresolved"
+  },
+  {
+    "account_id": "A01",
+    "campaign_id": "A01-C04",
+    "week": 13,
+    "device": "mobile",
+    "rule": "mobile_funnel",
+    "signals": {
+      "mobile_cvr_ratio": 0.7235787141426405,
+      "desktop_cvr_ratio": 0.926731344107709,
+      "intent_rate_ratio": 0.7304266533558456,
+      "intent_completion_ratio": 0.9764805962185259
+    },
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Investigate pre-intent deterioration; confirm with event-level QA and matched traffic before choosing a controlled intervention.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed",
+    "suspected_stage": "pre-intent"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "week": 9,
+    "device": "desktop",
+    "rule": "brand_cost",
+    "signals": {
+      "cpc_ratio": 1.3274290348239226
+    },
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "week": 10,
+    "device": "mobile",
+    "rule": "brand_cost",
+    "signals": {
+      "cpc_ratio": 1.2500748070550485
+    },
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "week": 10,
+    "device": "desktop",
+    "rule": "brand_cost",
+    "signals": {
+      "cpc_ratio": 1.271835124348404
+    },
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "week": 11,
+    "device": "mobile",
+    "rule": "brand_cost",
+    "signals": {
+      "cpc_ratio": 1.2443435217400045
+    },
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "week": 11,
+    "device": "desktop",
+    "rule": "brand_cost",
+    "signals": {
+      "cpc_ratio": 1.311846923143822
+    },
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "week": 12,
+    "device": "desktop",
+    "rule": "brand_cost",
+    "signals": {
+      "cpc_ratio": 1.152159233192641
+    },
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "week": 13,
+    "device": "mobile",
+    "rule": "brand_cost",
+    "signals": {
+      "cpc_ratio": 1.2400682280150557
+    },
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C01",
+    "week": 13,
+    "device": "desktop",
+    "rule": "brand_cost",
+    "signals": {
+      "cpc_ratio": 1.2308216509997585
+    },
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 7,
+    "device": "mobile",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.788
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 7,
+    "device": "desktop",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.806
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 8,
+    "device": "mobile",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.715
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 8,
+    "device": "desktop",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.72
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 9,
+    "device": "mobile",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.791
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 9,
+    "device": "desktop",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.778
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 10,
+    "device": "mobile",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.735
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 10,
+    "device": "desktop",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.797
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 11,
+    "device": "mobile",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.701
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 11,
+    "device": "desktop",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.751
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 12,
+    "device": "mobile",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.723
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 12,
+    "device": "desktop",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.728
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 13,
+    "device": "mobile",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.709
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A02",
+    "campaign_id": "A02-C03",
+    "week": 13,
+    "device": "desktop",
+    "rule": "feed_quality",
+    "signals": {
+      "approval": 0.808
+    },
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 6,
+    "device": "mobile",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.6858915190929626
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 6,
+    "device": "desktop",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7449683529452794
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 7,
+    "device": "mobile",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.6844879172295787
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 7,
+    "device": "desktop",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7140481668610678
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 8,
+    "device": "mobile",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7501780043886703
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 8,
+    "device": "desktop",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.6557793946443294
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 9,
+    "device": "mobile",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.6873638346265633
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 9,
+    "device": "desktop",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.6976094519223379
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 10,
+    "device": "mobile",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7643776692624706
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 10,
+    "device": "desktop",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7651017683441869
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 11,
+    "device": "mobile",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7376794757657312
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 11,
+    "device": "desktop",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7258162398349314
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 12,
+    "device": "mobile",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7277970559140742
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 12,
+    "device": "desktop",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.6916896857152219
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 13,
+    "device": "mobile",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.7932297011351012
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C02",
+    "week": 13,
+    "device": "desktop",
+    "rule": "targeting_risk",
+    "signals": {
+      "cvr_ratio": 0.6914276131089414
+    },
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 8,
+    "device": "mobile",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.23954372623574144,
+      "verified": 263.0,
+      "reported": 200.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 8,
+    "device": "desktop",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.23809523809523808,
+      "verified": 105.0,
+      "reported": 80.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 9,
+    "device": "mobile",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.23963133640552994,
+      "verified": 217.0,
+      "reported": 165.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 9,
+    "device": "desktop",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.24324324324324326,
+      "verified": 111.0,
+      "reported": 84.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 10,
+    "device": "mobile",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.241635687732342,
+      "verified": 269.0,
+      "reported": 204.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 10,
+    "device": "desktop",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.23770491803278687,
+      "verified": 122.0,
+      "reported": 93.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 11,
+    "device": "mobile",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.2384937238493724,
+      "verified": 239.0,
+      "reported": 182.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 11,
+    "device": "desktop",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.24271844660194175,
+      "verified": 103.0,
+      "reported": 78.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 12,
+    "device": "mobile",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.24083769633507854,
+      "verified": 191.0,
+      "reported": 145.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 12,
+    "device": "desktop",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.24324324324324326,
+      "verified": 111.0,
+      "reported": 84.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 13,
+    "device": "mobile",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.24,
+      "verified": 225.0,
+      "reported": 171.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A03",
+    "campaign_id": "A03-C03",
+    "week": 13,
+    "device": "desktop",
+    "rule": "tracking_gap",
+    "signals": {
+      "relative_gap": -0.23655913978494625,
+      "verified": 93.0,
+      "reported": 71.0
+    },
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "week": 9,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.7967411403464129,
+      "cvr_ratio": 0.7336250040545155
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "week": 9,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.7556932182985554,
+      "cvr_ratio": 0.6880790973704581
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "week": 10,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.8017965180886529,
+      "cvr_ratio": 0.7004006905911572
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "week": 11,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.8075644222776392,
+      "cvr_ratio": 0.8583389513070241
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "week": 11,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.7626333916774886,
+      "cvr_ratio": 0.7886860730137151
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "week": 12,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.7433011858109828,
+      "cvr_ratio": 0.7288195642881796
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "week": 12,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.7439413967834324,
+      "cvr_ratio": 0.7080536310442618
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C01",
+    "week": 13,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.8187350661004392,
+      "cvr_ratio": 0.862205358509002
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 9,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6316196525983347,
+      "cvr_ratio": 0.8425157802566619
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 9,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6447964571623233,
+      "cvr_ratio": 0.8514046726503711
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 10,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5989800076293521,
+      "cvr_ratio": 0.7296953522714397
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 10,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5956244181407102,
+      "cvr_ratio": 0.8360024864838338
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 11,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.61550003882289,
+      "cvr_ratio": 0.8114801506868948
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 11,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.63555777274646,
+      "cvr_ratio": 0.8295133341526361
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 12,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6325408285622605,
+      "cvr_ratio": 0.7624435320745219
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 12,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5686446321544986,
+      "cvr_ratio": 0.7590527420624509
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 13,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6113459921871136,
+      "cvr_ratio": 0.761548175027159
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C02",
+    "week": 13,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5657850686307332,
+      "cvr_ratio": 0.790346178593237
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 9,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5891433479717877,
+      "cvr_ratio": 0.8000017504934204
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 9,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6173873873873874,
+      "cvr_ratio": 0.7928309665597801
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 10,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5891195461235341,
+      "cvr_ratio": 0.7211672814395362
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 10,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6299871299871299,
+      "cvr_ratio": 0.7720139494333043
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 11,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6298762442830239,
+      "cvr_ratio": 0.7756747115996337
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 11,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6690531591193842,
+      "cvr_ratio": 0.8297477077964882
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 12,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5831719937049239,
+      "cvr_ratio": 0.7570249519402061
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 12,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.571654988321655,
+      "cvr_ratio": 0.7457207207207207
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 13,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5332786226301333,
+      "cvr_ratio": 0.7047360932046163
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C03",
+    "week": 13,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5205245568148794,
+      "cvr_ratio": 0.7082762485988292
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 9,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6651410831614536,
+      "cvr_ratio": 0.86240532423841
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 9,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6476778135222081,
+      "cvr_ratio": 0.8094459994640146
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 10,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5610099823840281,
+      "cvr_ratio": 0.7311643886033826
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 10,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6747723181192417,
+      "cvr_ratio": 0.8305594168600511
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 11,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6246512085768235,
+      "cvr_ratio": 0.8121074910467884
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 11,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6174436619718309,
+      "cvr_ratio": 0.7712097109296022
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 12,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6553843553702713,
+      "cvr_ratio": 0.8188442228008992
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 12,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5961382010474399,
+      "cvr_ratio": 0.7888880652335064
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 13,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5725891357872073,
+      "cvr_ratio": 0.7491282587059337
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C04",
+    "week": 13,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5664620752035147,
+      "cvr_ratio": 0.7365085170400029
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 7,
+    "device": "mobile",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 3.56,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7617517559708572
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 7,
+    "device": "desktop",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 3.52,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.6776283819232001
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 8,
+    "device": "mobile",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.04,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7681322487620426
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 8,
+    "device": "desktop",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.07,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.6670247369785782
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 9,
+    "device": "mobile",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.41,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7321049167366369
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 9,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6087965977067838,
+      "cvr_ratio": 0.795973524183867
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 9,
+    "device": "desktop",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.1,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7119974634157611
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 9,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6056129985228951,
+      "cvr_ratio": 0.7995492938558648
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 10,
+    "device": "mobile",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.67,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7000099471882718
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 10,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.7104817976141505,
+      "cvr_ratio": 0.8515735562382097
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 10,
+    "device": "desktop",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.68,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7128143350899792
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 10,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5367177522349936,
+      "cvr_ratio": 0.7316308561583095
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 11,
+    "device": "mobile",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.43,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7220213173928024
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 11,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6355397180139447,
+      "cvr_ratio": 0.7965839641938177
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 11,
+    "device": "desktop",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.82,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.6779169782911455
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 11,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5931008902077151,
+      "cvr_ratio": 0.8173428577380084
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 12,
+    "device": "mobile",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 5.15,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7717467806041095
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 12,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.572909135695046,
+      "cvr_ratio": 0.7501726062217555
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 12,
+    "device": "desktop",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 5.12,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.6583792605201721
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 12,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6078167115902965,
+      "cvr_ratio": 0.8180380665769119
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 13,
+    "device": "mobile",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.96,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.7667033437468276
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 13,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5793565104728999,
+      "cvr_ratio": 0.7881495477280452
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 13,
+    "device": "desktop",
+    "rule": "creative_fatigue",
+    "signals": {
+      "frequency": 4.95,
+      "asset_coverage": 0.49,
+      "ctr_ratio": 0.6889489640595685
+    },
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C05",
+    "week": 13,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6302588996763754,
+      "cvr_ratio": 0.7947983487764315
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 9,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5961949580765173,
+      "cvr_ratio": 0.7855384189662703
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 9,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5312137386864701,
+      "cvr_ratio": 0.6853520900751517
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 10,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6428503989047821,
+      "cvr_ratio": 0.7783759989164296
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 10,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.604538395715146,
+      "cvr_ratio": 0.8250971725305041
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 11,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6412474018393554,
+      "cvr_ratio": 0.8056935817805383
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 11,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5302076520601701,
+      "cvr_ratio": 0.7239813139093715
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 12,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.5577307672328711,
+      "cvr_ratio": 0.7069845770696432
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 12,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.642354201744987,
+      "cvr_ratio": 0.8134604229973421
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 13,
+    "device": "mobile",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6179941002949852,
+      "cvr_ratio": 0.8223152321671318
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  },
+  {
+    "account_id": "A04",
+    "campaign_id": "A04-C06",
+    "week": 13,
+    "device": "desktop",
+    "rule": "trial_conversion",
+    "signals": {
+      "intent_completion_ratio": 0.6576932002784869,
+      "cvr_ratio": 0.832612909151574
+    },
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2,
+    "evidence_status": "observed synthetic symptom; underlying cause unconfirmed"
+  }
+]

@@ -1,0 +1,2094 @@
+{
+  "simulated": true,
+  "accounts": [
+    {
+      "account_id": "A01",
+      "name": "Luma Leaf (fictional)",
+      "plan": {
+        "events": [
+          [
+            "view_item",
+            "item_id, currency, value"
+          ],
+          [
+            "add_to_cart",
+            "items, currency, value"
+          ],
+          [
+            "begin_checkout",
+            "items, currency, value"
+          ],
+          [
+            "purchase",
+            "transaction_id, items, currency, value"
+          ],
+          [
+            "refund",
+            "transaction_id, currency, value"
+          ]
+        ],
+        "primary": "Net fulfilled order in reconciled commerce ledger; purchase key event only when verified; adjust cancelled/refunded value in downstream ledger",
+        "secondary": "view_item / add_to_cart / begin_checkout",
+        "identity": "Merchant first-paid-order flag; consented pseudonymous customer join",
+        "dedup": "transaction_id",
+        "metric": "Net fulfilled purchase per eligible assigned user",
+        "lag_days": 14,
+        "owner": "Ecommerce lead + measurement specialist",
+        "sources": {
+          "events": "https://support.google.com/analytics/answer/9267735",
+          "attribution": "https://support.google.com/analytics/answer/10597962",
+          "lift": "https://support.google.com/google-ads/answer/12005564",
+          "offline": "https://support.google.com/google-ads/answer/15479486",
+          "experiment": "https://support.google.com/google-ads/answer/16856494",
+          "key_events": "https://support.google.com/analytics/answer/10607798"
+        },
+        "consent_gate": "Confirm consent/eligibility and data minimisation; no PII in GA4 event fields; no new remarketing list until eligibility checked",
+        "conversion_scope": "Only one primary action for same business outcome; secondary funnel signals for observation",
+        "qa": [
+          "Validate DebugView/test events and expected parameters",
+          "Verify duplicate transaction/booking IDs and currency",
+          "Reconcile cancelled/refunded value and late CRM outcomes",
+          "Align cohort, conversion window, timezone, attribution scope and lag; reconcile to source ledger",
+          "Review tag consent and linkage; do not equate modeled data with verified IDs"
+        ],
+        "attribution": "GA4 data-driven attribution assigns credit; source ledger measures recorded business outcomes; neither establishes causal incrementality"
+      },
+      "attribution_sensitivity": {
+        "attributed_net_revenue": 70551800.0,
+        "media_spend": 19744807.0,
+        "assumed_variable_margin": 0.58,
+        "break_even_incremental_fraction": 0.48252164635991107,
+        "hypothetical_cases": [
+          {
+            "assumed_incremental_fraction": 0,
+            "incremental_net_revenue": 0.0,
+            "incremental_contribution": -19744807.0
+          },
+          {
+            "assumed_incremental_fraction": 0.25,
+            "incremental_net_revenue": 17637950.0,
+            "incremental_contribution": -9514796.0
+          },
+          {
+            "assumed_incremental_fraction": 0.5,
+            "incremental_net_revenue": 35275900.0,
+            "incremental_contribution": 715215.0
+          },
+          {
+            "assumed_incremental_fraction": 0.75,
+            "incremental_net_revenue": 52913850.0,
+            "incremental_contribution": 10945225.999999996
+          },
+          {
+            "assumed_incremental_fraction": 1,
+            "incremental_net_revenue": 70551800.0,
+            "incremental_contribution": 21175237.0
+          }
+        ],
+        "note": "Uniform incremental share sensitivity only. No estimated causal fraction, no proof of profit; before additional implementation costs."
+      },
+      "full_quarter": {
+        "counts": {
+          "clicks": 875589.0,
+          "landing_sessions": 788998.0,
+          "intent_events": 107560.0,
+          "verified_outcomes": 32069.0,
+          "verified_new_customers": 18656.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.9011054273180682,
+          "intent_events": 0.13632480690698837,
+          "verified_outcomes": 0.29814986984008923
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.09889457268193182,
+          "intent_events": 0.8636751930930117,
+          "verified_outcomes": 0.7018501301599107
+        },
+        "click_to_outcome": 0.03662563143209885,
+        "new_outcome_share": 0.5817456110262247,
+        "non_new_outcomes": 13413.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 19744807.0,
+        "cpa": 615.6976207552465,
+        "cac": 1058.3622963121784,
+        "net_roas": 3.5731825588368626,
+        "verified_net_revenue": 70551800.0,
+        "reported_conversion_gap": 0.0
+      },
+      "reference": {
+        "counts": {
+          "clicks": 336517.0,
+          "landing_sessions": 303124.0,
+          "intent_events": 44030.0,
+          "verified_outcomes": 13585.0,
+          "verified_new_customers": 7886.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.9007687575961987,
+          "intent_events": 0.14525408743616475,
+          "verified_outcomes": 0.30853963206904383
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.0992312424038013,
+          "intent_events": 0.8547459125638353,
+          "verified_outcomes": 0.6914603679309562
+        },
+        "click_to_outcome": 0.04036943155917829,
+        "new_outcome_share": 0.5804931910195068,
+        "non_new_outcomes": 5699.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 7600494.0,
+        "cpa": 559.4769230769231,
+        "cac": 963.7958407304084,
+        "net_roas": 3.9322444041137325,
+        "verified_net_revenue": 29887000.0,
+        "reported_conversion_gap": 0.0
+      },
+      "recent": {
+        "counts": {
+          "clicks": 271347.0,
+          "landing_sessions": 245208.0,
+          "intent_events": 30560.0,
+          "verified_outcomes": 8726.0,
+          "verified_new_customers": 4977.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.9036694711937113,
+          "intent_events": 0.12462888649636228,
+          "verified_outcomes": 0.2855366492146597
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.09633052880628863,
+          "intent_events": 0.8753711135036377,
+          "verified_outcomes": 0.7144633507853403
+        },
+        "click_to_outcome": 0.03215808540356076,
+        "new_outcome_share": 0.5703644281457713,
+        "non_new_outcomes": 3749.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 6102952.0,
+        "cpa": 699.3985789594316,
+        "cac": 1226.2310628892908,
+        "net_roas": 3.1455597225736005,
+        "verified_net_revenue": 19197200.0,
+        "reported_conversion_gap": 0.0
+      },
+      "device": [
+        {
+          "device": "mobile",
+          "full": {
+            "counts": {
+              "clicks": 652762.0,
+              "landing_sessions": 589262.0,
+              "intent_events": 72643.0,
+              "verified_outcomes": 20881.0,
+              "verified_new_customers": 12220.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.9027210530024725,
+              "intent_events": 0.12327793069975665,
+              "verified_outcomes": 0.28744682901311897
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.09727894699752743,
+              "intent_events": 0.8767220693002433,
+              "verified_outcomes": 0.7125531709868811
+            },
+            "click_to_outcome": 0.0319886880670137,
+            "new_outcome_share": 0.5852210143192376,
+            "non_new_outcomes": 8661.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 14205806.0,
+            "cpa": 680.322111010009,
+            "cac": 1162.5045826513913,
+            "net_roas": 3.2337623081717433,
+            "verified_net_revenue": 45938200.0,
+            "reported_conversion_gap": 0.0
+          },
+          "reference": {
+            "counts": {
+              "clicks": 250885.0,
+              "landing_sessions": 226579.0,
+              "intent_events": 30973.0,
+              "verified_outcomes": 9385.0,
+              "verified_new_customers": 5431.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.9031189588855452,
+              "intent_events": 0.13669845837434183,
+              "verified_outcomes": 0.30300584379943823
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.09688104111445484,
+              "intent_events": 0.8633015416256582,
+              "verified_outcomes": 0.6969941562005618
+            },
+            "click_to_outcome": 0.037407577176794146,
+            "new_outcome_share": 0.5786893979754928,
+            "non_new_outcomes": 3954.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 5476079.0,
+            "cpa": 583.4927011188066,
+            "cac": 1008.3003130178604,
+            "net_roas": 3.7703984913292885,
+            "verified_net_revenue": 20647000.0,
+            "reported_conversion_gap": 0.0
+          },
+          "recent": {
+            "counts": {
+              "clicks": 201823.0,
+              "landing_sessions": 182916.0,
+              "intent_events": 19494.0,
+              "verified_outcomes": 5185.0,
+              "verified_new_customers": 3003.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.9063189031973561,
+              "intent_events": 0.10657350915174178,
+              "verified_outcomes": 0.26597927567456653
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.0936810968026439,
+              "intent_events": 0.8934264908482582,
+              "verified_outcomes": 0.7340207243254334
+            },
+            "click_to_outcome": 0.025690828101851623,
+            "new_outcome_share": 0.5791706846673096,
+            "non_new_outcomes": 2182.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 4391225.0,
+            "cpa": 846.9093539054966,
+            "cac": 1462.2793872793873,
+            "net_roas": 2.597680601654436,
+            "verified_net_revenue": 11407000.0,
+            "reported_conversion_gap": 0.0
+          }
+        },
+        {
+          "device": "desktop",
+          "full": {
+            "counts": {
+              "clicks": 222827.0,
+              "landing_sessions": 199736.0,
+              "intent_events": 34917.0,
+              "verified_outcomes": 11188.0,
+              "verified_new_customers": 6436.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8963725221808847,
+              "intent_events": 0.17481575679897465,
+              "verified_outcomes": 0.3204169888592949
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10362747781911527,
+              "intent_events": 0.8251842432010253,
+              "verified_outcomes": 0.6795830111407051
+            },
+            "click_to_outcome": 0.05020935523971511,
+            "new_outcome_share": 0.5752592062924562,
+            "non_new_outcomes": 4752.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 5539001.0,
+            "cpa": 495.084107972828,
+            "cac": 860.6278744561839,
+            "net_roas": 4.443689394531614,
+            "verified_net_revenue": 24613600.0,
+            "reported_conversion_gap": 0.0
+          },
+          "reference": {
+            "counts": {
+              "clicks": 85632.0,
+              "landing_sessions": 76545.0,
+              "intent_events": 13057.0,
+              "verified_outcomes": 4200.0,
+              "verified_new_customers": 2455.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8938831278026906,
+              "intent_events": 0.17057939773989156,
+              "verified_outcomes": 0.32166653902121467
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10611687219730942,
+              "intent_events": 0.8294206022601084,
+              "verified_outcomes": 0.6783334609787853
+            },
+            "click_to_outcome": 0.049047085201793725,
+            "new_outcome_share": 0.5845238095238096,
+            "non_new_outcomes": 1745.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 2124415.0,
+            "cpa": 505.81309523809523,
+            "cac": 865.3421588594705,
+            "net_roas": 4.349432667346069,
+            "verified_net_revenue": 9240000.0,
+            "reported_conversion_gap": 0.0
+          },
+          "recent": {
+            "counts": {
+              "clicks": 69524.0,
+              "landing_sessions": 62292.0,
+              "intent_events": 11066.0,
+              "verified_outcomes": 3541.0,
+              "verified_new_customers": 1974.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8959783671825556,
+              "intent_events": 0.1776472099145958,
+              "verified_outcomes": 0.3199891559732514
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10402163281744434,
+              "intent_events": 0.8223527900854042,
+              "verified_outcomes": 0.6800108440267486
+            },
+            "click_to_outcome": 0.05093205224095276,
+            "new_outcome_share": 0.557469641344253,
+            "non_new_outcomes": 1567.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 1711727.0,
+            "cpa": 483.40214628635977,
+            "cac": 867.1362715298885,
+            "net_roas": 4.551076193808942,
+            "verified_net_revenue": 7790200.0,
+            "reported_conversion_gap": 0.0
+          }
+        }
+      ],
+      "segments": [
+        {
+          "account_id": "A01",
+          "geo": "Metro",
+          "intent_segment": "Core intent",
+          "counts": {
+            "clicks": 317422.0,
+            "landing_sessions": 285982.0,
+            "intent_events": 39752.0,
+            "verified_outcomes": 12514.0,
+            "verified_new_customers": 7702.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.9009520449118209,
+            "intent_events": 0.13900175535523215,
+            "verified_outcomes": 0.3148017709800765
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.09904795508817914,
+            "intent_events": 0.8609982446447678,
+            "verified_outcomes": 0.6851982290199236
+          },
+          "click_to_outcome": 0.03942385845971609,
+          "new_outcome_share": 0.615470672846412,
+          "non_new_outcomes": 4812.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 7130874.0,
+          "cac": 925.8470527135809,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A01",
+          "geo": "Metro",
+          "intent_segment": "Exploration",
+          "counts": {
+            "clicks": 213280.0,
+            "landing_sessions": 192249.0,
+            "intent_events": 26351.0,
+            "verified_outcomes": 8009.0,
+            "verified_new_customers": 4760.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.9013925356339085,
+            "intent_events": 0.1370670328584284,
+            "verified_outcomes": 0.303935334522409
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.09860746436609152,
+            "intent_events": 0.8629329671415716,
+            "verified_outcomes": 0.6960646654775909
+          },
+          "click_to_outcome": 0.037551575393848464,
+          "new_outcome_share": 0.5943313772006493,
+          "non_new_outcomes": 3249.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 4806392.0,
+          "cac": 1009.7462184873949,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A01",
+          "geo": "Tier 2/3",
+          "intent_segment": "Core intent",
+          "counts": {
+            "clicks": 205677.0,
+            "landing_sessions": 185249.0,
+            "intent_events": 24750.0,
+            "verified_outcomes": 6956.0,
+            "verified_new_customers": 3782.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.9006792203309072,
+            "intent_events": 0.13360396007535802,
+            "verified_outcomes": 0.28105050505050505
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.0993207796690928,
+            "intent_events": 0.866396039924642,
+            "verified_outcomes": 0.718949494949495
+          },
+          "click_to_outcome": 0.03382001876729046,
+          "new_outcome_share": 0.5437032777458309,
+          "non_new_outcomes": 3174.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 4670198.0,
+          "cac": 1234.848757271285,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A01",
+          "geo": "Tier 2/3",
+          "intent_segment": "Exploration",
+          "counts": {
+            "clicks": 139210.0,
+            "landing_sessions": 125518.0,
+            "intent_events": 16707.0,
+            "verified_outcomes": 4590.0,
+            "verified_new_customers": 2412.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.9016449967674736,
+            "intent_events": 0.13310441530298442,
+            "verified_outcomes": 0.2747351409588795
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.0983550032325264,
+            "intent_events": 0.8668955846970156,
+            "verified_outcomes": 0.7252648590411205
+          },
+          "click_to_outcome": 0.03297176926944903,
+          "new_outcome_share": 0.5254901960784314,
+          "non_new_outcomes": 2178.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 3137343.0,
+          "cac": 1300.7226368159204,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        }
+      ],
+      "tracking_reconciliation": {
+        "relative_reported_vs_verified_gap": 0.0,
+        "status": "WITHIN_ILLUSTRATIVE_THRESHOLD",
+        "note": "Aggregated simulated discrepancy; compare IDs/cohorts/lag before claiming tracking root cause."
+      }
+    },
+    {
+      "account_id": "A02",
+      "name": "ModeLane (fictional)",
+      "plan": {
+        "events": [
+          [
+            "view_item",
+            "item_id, currency, value"
+          ],
+          [
+            "add_to_cart",
+            "items, currency, value"
+          ],
+          [
+            "begin_checkout",
+            "items, currency, value"
+          ],
+          [
+            "purchase",
+            "transaction_id, items, currency, value"
+          ],
+          [
+            "refund",
+            "transaction_id, currency, value"
+          ]
+        ],
+        "primary": "Completed order; GA4 purchase value follows documented commerce definition; separate commission-value conversion for bidding only after validation",
+        "secondary": "view_item / add_to_cart / begin_checkout",
+        "identity": "Marketplace first completed buyer flag from CRM, not seller or GMV",
+        "dedup": "transaction_id",
+        "metric": "Completed first-buyer order per eligible assigned user",
+        "lag_days": 21,
+        "owner": "Catalog/growth lead + finance + measurement specialist",
+        "sources": {
+          "events": "https://support.google.com/analytics/answer/9267735",
+          "attribution": "https://support.google.com/analytics/answer/10597962",
+          "lift": "https://support.google.com/google-ads/answer/12005564",
+          "offline": "https://support.google.com/google-ads/answer/15479486",
+          "experiment": "https://support.google.com/google-ads/answer/16856494",
+          "key_events": "https://support.google.com/analytics/answer/10607798"
+        },
+        "consent_gate": "Confirm consent/eligibility and data minimisation; no PII in GA4 event fields; no new remarketing list until eligibility checked",
+        "conversion_scope": "Only one primary action for same business outcome; secondary funnel signals for observation",
+        "qa": [
+          "Validate DebugView/test events and expected parameters",
+          "Verify duplicate transaction/booking IDs and currency",
+          "Reconcile cancelled/refunded value and late CRM outcomes",
+          "Align cohort, conversion window, timezone, attribution scope and lag; reconcile to source ledger",
+          "Review tag consent and linkage; do not equate modeled data with verified IDs"
+        ],
+        "attribution": "GA4 data-driven attribution assigns credit; source ledger measures recorded business outcomes; neither establishes causal incrementality"
+      },
+      "attribution_sensitivity": {
+        "attributed_net_revenue": 89334150.0,
+        "media_spend": 37394979.0,
+        "assumed_variable_margin": 0.72,
+        "break_even_incremental_fraction": 0.5813842839869561,
+        "hypothetical_cases": [
+          {
+            "assumed_incremental_fraction": 0,
+            "incremental_net_revenue": 0.0,
+            "incremental_contribution": -37394979.0
+          },
+          {
+            "assumed_incremental_fraction": 0.25,
+            "incremental_net_revenue": 22333537.5,
+            "incremental_contribution": -21314832.0
+          },
+          {
+            "assumed_incremental_fraction": 0.5,
+            "incremental_net_revenue": 44667075.0,
+            "incremental_contribution": -5234685.0
+          },
+          {
+            "assumed_incremental_fraction": 0.75,
+            "incremental_net_revenue": 67000612.5,
+            "incremental_contribution": 10845462.0
+          },
+          {
+            "assumed_incremental_fraction": 1,
+            "incremental_net_revenue": 89334150.0,
+            "incremental_contribution": 26925609.0
+          }
+        ],
+        "note": "Uniform incremental share sensitivity only. No estimated causal fraction, no proof of profit; before additional implementation costs."
+      },
+      "full_quarter": {
+        "counts": {
+          "clicks": 2165412.0,
+          "landing_sessions": 1946882.0,
+          "intent_events": 306859.0,
+          "verified_outcomes": 105099.0,
+          "verified_new_customers": 60595.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.8990815604605498,
+          "intent_events": 0.15761561306745864,
+          "verified_outcomes": 0.3424993237936642
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.10091843953945023,
+          "intent_events": 0.8423843869325414,
+          "verified_outcomes": 0.6575006762063358
+        },
+        "click_to_outcome": 0.04853533646252999,
+        "new_outcome_share": 0.5765516322705259,
+        "non_new_outcomes": 44504.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 37394979.0,
+        "cpa": 355.80718180001713,
+        "cac": 617.1297796847924,
+        "net_roas": 2.3889343539944226,
+        "verified_net_revenue": 89334150.0,
+        "reported_conversion_gap": 0.0
+      },
+      "reference": {
+        "counts": {
+          "clicks": 836529.0,
+          "landing_sessions": 757157.0,
+          "intent_events": 123827.0,
+          "verified_outcomes": 42232.0,
+          "verified_new_customers": 24028.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.9051174555813367,
+          "intent_events": 0.16354203949775278,
+          "verified_outcomes": 0.34105647395156147
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.09488254441866331,
+          "intent_events": 0.8364579605022472,
+          "verified_outcomes": 0.6589435260484385
+        },
+        "click_to_outcome": 0.05048480088556404,
+        "new_outcome_share": 0.5689524531161205,
+        "non_new_outcomes": 18204.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 14363332.0,
+        "cpa": 340.1054176927448,
+        "cac": 597.7747627767604,
+        "net_roas": 2.499225110162461,
+        "verified_net_revenue": 35897200.0,
+        "reported_conversion_gap": 0.0
+      },
+      "recent": {
+        "counts": {
+          "clicks": 654731.0,
+          "landing_sessions": 585890.0,
+          "intent_events": 89424.0,
+          "verified_outcomes": 30624.0,
+          "verified_new_customers": 17866.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.8948560553876325,
+          "intent_events": 0.15262933315127414,
+          "verified_outcomes": 0.34245840042941494
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.10514394461236752,
+          "intent_events": 0.8473706668487259,
+          "verified_outcomes": 0.6575415995705851
+        },
+        "click_to_outcome": 0.046773407704843666,
+        "new_outcome_share": 0.5833986415882968,
+        "non_new_outcomes": 12758.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 11462970.0,
+        "cpa": 374.3132836990596,
+        "cac": 641.608082391134,
+        "net_roas": 2.2708251003012307,
+        "verified_net_revenue": 26030400.0,
+        "reported_conversion_gap": 0.0
+      },
+      "device": [
+        {
+          "device": "mobile",
+          "full": {
+            "counts": {
+              "clicks": 1610015.0,
+              "landing_sessions": 1447085.0,
+              "intent_events": 211598.0,
+              "verified_outcomes": 72000.0,
+              "verified_new_customers": 41489.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8988021850728098,
+              "intent_events": 0.14622361506062187,
+              "verified_outcomes": 0.34026786642595863
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10119781492719011,
+              "intent_events": 0.8537763849393781,
+              "verified_outcomes": 0.6597321335740414
+            },
+            "click_to_outcome": 0.04472008024769956,
+            "new_outcome_share": 0.5762361111111111,
+            "non_new_outcomes": 30511.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 27006368.0,
+            "cpa": 375.08844444444446,
+            "cac": 650.9283906577647,
+            "net_roas": 2.2661321951918896,
+            "verified_net_revenue": 61200000.0,
+            "reported_conversion_gap": 0.0
+          },
+          "reference": {
+            "counts": {
+              "clicks": 622494.0,
+              "landing_sessions": 564853.0,
+              "intent_events": 85562.0,
+              "verified_outcomes": 28879.0,
+              "verified_new_customers": 16390.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.9074031235642432,
+              "intent_events": 0.15147657886211102,
+              "verified_outcomes": 0.33752132956218883
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.09259687643575681,
+              "intent_events": 0.8485234211378889,
+              "verified_outcomes": 0.6624786704378112
+            },
+            "click_to_outcome": 0.04639241502729344,
+            "new_outcome_share": 0.5675404273001142,
+            "non_new_outcomes": 12489.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 10348839.0,
+            "cpa": 358.3517088541847,
+            "cac": 631.4117754728493,
+            "net_roas": 2.3719713873218047,
+            "verified_net_revenue": 24547150.0,
+            "reported_conversion_gap": 0.0
+          },
+          "recent": {
+            "counts": {
+              "clicks": 486644.0,
+              "landing_sessions": 434777.0,
+              "intent_events": 61722.0,
+              "verified_outcomes": 20991.0,
+              "verified_new_customers": 12289.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8934190085565629,
+              "intent_events": 0.14196243131536396,
+              "verified_outcomes": 0.3400894332652863
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10658099144343709,
+              "intent_events": 0.858037568684636,
+              "verified_outcomes": 0.6599105667347137
+            },
+            "click_to_outcome": 0.043134200770994814,
+            "new_outcome_share": 0.5854413796388929,
+            "non_new_outcomes": 8702.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 8323942.0,
+            "cpa": 396.54813967891,
+            "cac": 677.3490113109285,
+            "net_roas": 2.1434976360959745,
+            "verified_net_revenue": 17842350.0,
+            "reported_conversion_gap": 0.0
+          }
+        },
+        {
+          "device": "desktop",
+          "full": {
+            "counts": {
+              "clicks": 555397.0,
+              "landing_sessions": 499797.0,
+              "intent_events": 95261.0,
+              "verified_outcomes": 33099.0,
+              "verified_new_customers": 19106.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8998914290138406,
+              "intent_events": 0.19059938334963997,
+              "verified_outcomes": 0.34745593684718823
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10010857098615945,
+              "intent_events": 0.80940061665036,
+              "verified_outcomes": 0.6525440631528118
+            },
+            "click_to_outcome": 0.05959520847249805,
+            "new_outcome_share": 0.5772379830206351,
+            "non_new_outcomes": 13993.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 10388611.0,
+            "cpa": 313.8647995407716,
+            "cac": 543.7355281063541,
+            "net_roas": 2.7081724399922185,
+            "verified_net_revenue": 28134150.0,
+            "reported_conversion_gap": 0.0
+          },
+          "reference": {
+            "counts": {
+              "clicks": 214035.0,
+              "landing_sessions": 192304.0,
+              "intent_events": 38265.0,
+              "verified_outcomes": 13353.0,
+              "verified_new_customers": 7638.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8984698764220805,
+              "intent_events": 0.19898182045095267,
+              "verified_outcomes": 0.3489611916895335
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.1015301235779195,
+              "intent_events": 0.8010181795490473,
+              "verified_outcomes": 0.6510388083104665
+            },
+            "click_to_outcome": 0.06238699278155442,
+            "new_outcome_share": 0.5720062907211863,
+            "non_new_outcomes": 5715.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 4014493.0,
+            "cpa": 300.6435257994458,
+            "cac": 525.5947892118355,
+            "net_roas": 2.8272685990484976,
+            "verified_net_revenue": 11350050.0,
+            "reported_conversion_gap": 0.0
+          },
+          "recent": {
+            "counts": {
+              "clicks": 168087.0,
+              "landing_sessions": 151113.0,
+              "intent_events": 27702.0,
+              "verified_outcomes": 9633.0,
+              "verified_new_customers": 5577.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8990165806992807,
+              "intent_events": 0.18331976732643784,
+              "verified_outcomes": 0.3477366255144033
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10098341930071927,
+              "intent_events": 0.8166802326735622,
+              "verified_outcomes": 0.6522633744855967
+            },
+            "click_to_outcome": 0.05730960752467472,
+            "new_outcome_share": 0.5789473684210527,
+            "non_new_outcomes": 4056.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 3139028.0,
+            "cpa": 325.861932938856,
+            "cac": 562.8524296216603,
+            "net_roas": 2.6084666973343342,
+            "verified_net_revenue": 8188050.0,
+            "reported_conversion_gap": 0.0
+          }
+        }
+      ],
+      "segments": [
+        {
+          "account_id": "A02",
+          "geo": "Metro",
+          "intent_segment": "Core intent",
+          "counts": {
+            "clicks": 788943.0,
+            "landing_sessions": 709380.0,
+            "intent_events": 114124.0,
+            "verified_outcomes": 41188.0,
+            "verified_new_customers": 25112.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8991524102501701,
+            "intent_events": 0.16087851363162198,
+            "verified_outcomes": 0.36090568153937824
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10084758974982984,
+            "intent_events": 0.839121486368378,
+            "verified_outcomes": 0.6390943184606218
+          },
+          "click_to_outcome": 0.052206559916242366,
+          "new_outcome_share": 0.6096921433427211,
+          "non_new_outcomes": 16076.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 13571714.0,
+          "cac": 540.4473558458108,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A02",
+          "geo": "Metro",
+          "intent_segment": "Exploration",
+          "counts": {
+            "clicks": 518468.0,
+            "landing_sessions": 466305.0,
+            "intent_events": 74494.0,
+            "verified_outcomes": 25980.0,
+            "verified_new_customers": 15213.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8993901262951619,
+            "intent_events": 0.15975380920213164,
+            "verified_outcomes": 0.34875291969823075
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.1006098737048381,
+            "intent_events": 0.8402461907978683,
+            "verified_outcomes": 0.6512470803017693
+          },
+          "click_to_outcome": 0.05010916777891789,
+          "new_outcome_share": 0.5855658198614319,
+          "non_new_outcomes": 10767.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 8944599.0,
+          "cac": 587.9576020508775,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A02",
+          "geo": "Tier 2/3",
+          "intent_segment": "Core intent",
+          "counts": {
+            "clicks": 511413.0,
+            "landing_sessions": 459731.0,
+            "intent_events": 70751.0,
+            "verified_outcomes": 22889.0,
+            "verified_new_customers": 12354.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8989427331726022,
+            "intent_events": 0.15389651774624727,
+            "verified_outcomes": 0.3235148619807494
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10105726682739782,
+            "intent_events": 0.8461034822537528,
+            "verified_outcomes": 0.6764851380192506
+          },
+          "click_to_outcome": 0.044756390627535864,
+          "new_outcome_share": 0.5397352440036699,
+          "non_new_outcomes": 10535.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 8868419.0,
+          "cac": 717.8581026388214,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A02",
+          "geo": "Tier 2/3",
+          "intent_segment": "Exploration",
+          "counts": {
+            "clicks": 346588.0,
+            "landing_sessions": 311466.0,
+            "intent_events": 47490.0,
+            "verified_outcomes": 15042.0,
+            "verified_new_customers": 7916.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8986635428808845,
+            "intent_events": 0.15247250101134635,
+            "verified_outcomes": 0.3167403663929248
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10133645711911549,
+            "intent_events": 0.8475274989886536,
+            "verified_outcomes": 0.6832596336070752
+          },
+          "click_to_outcome": 0.04340023312982561,
+          "new_outcome_share": 0.526259805876878,
+          "non_new_outcomes": 7126.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 6010247.0,
+          "cac": 759.2530318342597,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        }
+      ],
+      "tracking_reconciliation": {
+        "relative_reported_vs_verified_gap": 0.0,
+        "status": "WITHIN_ILLUSTRATIVE_THRESHOLD",
+        "note": "Aggregated simulated discrepancy; compare IDs/cohorts/lag before claiming tracking root cause."
+      }
+    },
+    {
+      "account_id": "A03",
+      "name": "HearthLink (fictional)",
+      "plan": {
+        "events": [
+          [
+            "generate_lead",
+            "lead_source; no PII"
+          ],
+          [
+            "qualify_lead",
+            "qualification_state"
+          ],
+          [
+            "close_convert_lead",
+            "conversion status; non-PII booking reference"
+          ],
+          [
+            "booking_paid",
+            "custom event: booking_id, net revenue, currency"
+          ]
+        ],
+        "primary": "Completed paid booking imported from CRM; enhanced conversions for leads via supported consented path; deduplicate primary action",
+        "secondary": "generate_lead / qualify_lead / booking_requested (custom)",
+        "identity": "First completed booking by CRM customer; do not send raw email, phone or name to GA4",
+        "dedup": "booking_id",
+        "metric": "Completed paid booking per eligible assigned user",
+        "lag_days": 21,
+        "owner": "CRM/analytics lead + measurement specialist",
+        "sources": {
+          "events": "https://support.google.com/analytics/answer/9267735",
+          "attribution": "https://support.google.com/analytics/answer/10597962",
+          "lift": "https://support.google.com/google-ads/answer/12005564",
+          "offline": "https://support.google.com/google-ads/answer/15479486",
+          "experiment": "https://support.google.com/google-ads/answer/16856494",
+          "key_events": "https://support.google.com/analytics/answer/10607798"
+        },
+        "consent_gate": "Confirm consent/eligibility and data minimisation; no PII in GA4 event fields; no new remarketing list until eligibility checked",
+        "conversion_scope": "Only one primary action for same business outcome; secondary funnel signals for observation",
+        "qa": [
+          "Validate DebugView/test events and expected parameters",
+          "Verify duplicate transaction/booking IDs and currency",
+          "Reconcile cancelled/refunded value and late CRM outcomes",
+          "Align cohort, conversion window, timezone, attribution scope and lag; reconcile to source ledger",
+          "Review tag consent and linkage; do not equate modeled data with verified IDs"
+        ],
+        "attribution": "GA4 data-driven attribution assigns credit; source ledger measures recorded business outcomes; neither establishes causal incrementality"
+      },
+      "attribution_sensitivity": {
+        "attributed_net_revenue": 30768296.0,
+        "media_spend": 14859777.0,
+        "assumed_variable_margin": 0.7,
+        "break_even_incremental_fraction": 0.6899391782093769,
+        "hypothetical_cases": [
+          {
+            "assumed_incremental_fraction": 0,
+            "incremental_net_revenue": 0.0,
+            "incremental_contribution": -14859777.0
+          },
+          {
+            "assumed_incremental_fraction": 0.25,
+            "incremental_net_revenue": 7692074.0,
+            "incremental_contribution": -9475325.2
+          },
+          {
+            "assumed_incremental_fraction": 0.5,
+            "incremental_net_revenue": 15384148.0,
+            "incremental_contribution": -4090873.4000000004
+          },
+          {
+            "assumed_incremental_fraction": 0.75,
+            "incremental_net_revenue": 23076222.0,
+            "incremental_contribution": 1293578.3999999985
+          },
+          {
+            "assumed_incremental_fraction": 1,
+            "incremental_net_revenue": 30768296.0,
+            "incremental_contribution": 6678030.199999999
+          }
+        ],
+        "note": "Uniform incremental share sensitivity only. No estimated causal fraction, no proof of profit; before additional implementation costs."
+      },
+      "full_quarter": {
+        "counts": {
+          "clicks": 500866.0,
+          "landing_sessions": 447827.0,
+          "intent_events": 52427.0,
+          "verified_outcomes": 15571.0,
+          "verified_new_customers": 9563.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.8941054094308657,
+          "intent_events": 0.11706976131407887,
+          "verified_outcomes": 0.29700345241955484
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.10589459056913426,
+          "intent_events": 0.8829302386859211,
+          "verified_outcomes": 0.7029965475804452
+        },
+        "click_to_outcome": 0.03108815531499443,
+        "new_outcome_share": 0.6141545180142572,
+        "non_new_outcomes": 6008.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 14859777.0,
+        "cpa": 954.32387129921,
+        "cac": 1553.882359092335,
+        "net_roas": 2.0705758908764245,
+        "verified_net_revenue": 30768296.0,
+        "reported_conversion_gap": -0.03159719992293366
+      },
+      "reference": {
+        "counts": {
+          "clicks": 191945.0,
+          "landing_sessions": 171251.0,
+          "intent_events": 20829.0,
+          "verified_outcomes": 6299.0,
+          "verified_new_customers": 3932.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.8921878663158718,
+          "intent_events": 0.12162848684095276,
+          "verified_outcomes": 0.3024149022996783
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.10781213368412827,
+          "intent_events": 0.8783715131590473,
+          "verified_outcomes": 0.6975850977003216
+        },
+        "click_to_outcome": 0.03281669228164318,
+        "new_outcome_share": 0.6242260676297825,
+        "non_new_outcomes": 2367.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 5749955.0,
+        "cpa": 912.8361644705509,
+        "cac": 1462.3486775178026,
+        "net_roas": 2.1646819844677045,
+        "verified_net_revenue": 12446824.0,
+        "reported_conversion_gap": 0.0
+      },
+      "recent": {
+        "counts": {
+          "clicks": 154422.0,
+          "landing_sessions": 137198.0,
+          "intent_events": 15810.0,
+          "verified_outcomes": 4713.0,
+          "verified_new_customers": 2852.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.8884614886479906,
+          "intent_events": 0.11523491596087407,
+          "verified_outcomes": 0.2981024667931689
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.11153851135200943,
+          "intent_events": 0.8847650840391259,
+          "verified_outcomes": 0.7018975332068311
+        },
+        "click_to_outcome": 0.030520262656875317,
+        "new_outcome_share": 0.6051347337152557,
+        "non_new_outcomes": 1861.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 4544557.0,
+        "cpa": 964.2599193719499,
+        "cac": 1593.4631837307154,
+        "net_roas": 2.0492400029309787,
+        "verified_net_revenue": 9312888.0,
+        "reported_conversion_gap": -0.06895820072140887
+      },
+      "device": [
+        {
+          "device": "mobile",
+          "full": {
+            "counts": {
+              "clicks": 372591.0,
+              "landing_sessions": 332804.0,
+              "intent_events": 36900.0,
+              "verified_outcomes": 10608.0,
+              "verified_new_customers": 6512.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.893215348733598,
+              "intent_events": 0.1108760712010673,
+              "verified_outcomes": 0.28747967479674796
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10678465126640203,
+              "intent_events": 0.8891239287989327,
+              "verified_outcomes": 0.712520325203252
+            },
+            "click_to_outcome": 0.028470897042601674,
+            "new_outcome_share": 0.6138763197586727,
+            "non_new_outcomes": 4096.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 10675812.0,
+            "cpa": 1006.3925339366516,
+            "cac": 1639.4060196560197,
+            "net_roas": 1.9634485882666348,
+            "verified_net_revenue": 20961408.0,
+            "reported_conversion_gap": -0.031768476621417796
+          },
+          "reference": {
+            "counts": {
+              "clicks": 142064.0,
+              "landing_sessions": 126104.0,
+              "intent_events": 14383.0,
+              "verified_outcomes": 4257.0,
+              "verified_new_customers": 2650.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8876562675977024,
+              "intent_events": 0.1140566516526042,
+              "verified_outcomes": 0.2959744142390322
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.11234373240229756,
+              "intent_events": 0.8859433483473959,
+              "verified_outcomes": 0.7040255857609679
+            },
+            "click_to_outcome": 0.02996536772159027,
+            "new_outcome_share": 0.6225041108762039,
+            "non_new_outcomes": 1607.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 4122784.0,
+            "cpa": 968.471693680996,
+            "cac": 1555.7675471698112,
+            "net_roas": 2.04032808898065,
+            "verified_net_revenue": 8411832.0,
+            "reported_conversion_gap": 0.0
+          },
+          "recent": {
+            "counts": {
+              "clicks": 114862.0,
+              "landing_sessions": 102186.0,
+              "intent_events": 11247.0,
+              "verified_outcomes": 3234.0,
+              "verified_new_customers": 1962.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8896414828228657,
+              "intent_events": 0.11006400093946334,
+              "verified_outcomes": 0.2875433448919712
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.1103585171771343,
+              "intent_events": 0.8899359990605367,
+              "verified_outcomes": 0.7124566551080288
+            },
+            "click_to_outcome": 0.0281555257613484,
+            "new_outcome_share": 0.6066790352504638,
+            "non_new_outcomes": 1272.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 3273003.0,
+            "cpa": 1012.0602968460112,
+            "cac": 1668.197247706422,
+            "net_roas": 1.9524528391816323,
+            "verified_net_revenue": 6390384.0,
+            "reported_conversion_gap": -0.0686456400742115
+          }
+        },
+        {
+          "device": "desktop",
+          "full": {
+            "counts": {
+              "clicks": 128275.0,
+              "landing_sessions": 115023.0,
+              "intent_events": 15527.0,
+              "verified_outcomes": 4963.0,
+              "verified_new_customers": 3051.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8966907035665562,
+              "intent_events": 0.1349903932257027,
+              "verified_outcomes": 0.3196367617698203
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10330929643344378,
+              "intent_events": 0.8650096067742973,
+              "verified_outcomes": 0.6803632382301796
+            },
+            "click_to_outcome": 0.03869031377899045,
+            "new_outcome_share": 0.614749143663107,
+            "non_new_outcomes": 1912.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 4183965.0,
+            "cpa": 843.0314326012492,
+            "cac": 1371.3421828908554,
+            "net_roas": 2.3439220930385414,
+            "verified_net_revenue": 9806888.0,
+            "reported_conversion_gap": -0.031231110215595406
+          },
+          "reference": {
+            "counts": {
+              "clicks": 49881.0,
+              "landing_sessions": 45147.0,
+              "intent_events": 6446.0,
+              "verified_outcomes": 2042.0,
+              "verified_new_customers": 1282.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.9050941240151561,
+              "intent_events": 0.14277803619288104,
+              "verified_outcomes": 0.31678560347502327
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.09490587598484393,
+              "intent_events": 0.857221963807119,
+              "verified_outcomes": 0.6832143965249767
+            },
+            "click_to_outcome": 0.040937431085984646,
+            "new_outcome_share": 0.6278158667972575,
+            "non_new_outcomes": 760.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 1627171.0,
+            "cpa": 796.8516160626837,
+            "cac": 1269.2441497659906,
+            "net_roas": 2.479759041919995,
+            "verified_net_revenue": 4034992.0,
+            "reported_conversion_gap": 0.0
+          },
+          "recent": {
+            "counts": {
+              "clicks": 39560.0,
+              "landing_sessions": 35012.0,
+              "intent_events": 4563.0,
+              "verified_outcomes": 1479.0,
+              "verified_new_customers": 890.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8850353892821031,
+              "intent_events": 0.13032674511596024,
+              "verified_outcomes": 0.3241288625904011
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.11496461071789686,
+              "intent_events": 0.8696732548840398,
+              "verified_outcomes": 0.6758711374095989
+            },
+            "click_to_outcome": 0.03738624873609707,
+            "new_outcome_share": 0.6017579445571332,
+            "non_new_outcomes": 589.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 1271554.0,
+            "cpa": 859.7390128465179,
+            "cac": 1428.7123595505618,
+            "net_roas": 2.2983719134224736,
+            "verified_net_revenue": 2922504.0,
+            "reported_conversion_gap": -0.06964164976335362
+          }
+        }
+      ],
+      "segments": [
+        {
+          "account_id": "A03",
+          "geo": "Metro",
+          "intent_segment": "Core intent",
+          "counts": {
+            "clicks": 180841.0,
+            "landing_sessions": 161761.0,
+            "intent_events": 19339.0,
+            "verified_outcomes": 6072.0,
+            "verified_new_customers": 3927.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8944929523725261,
+            "intent_events": 0.11955292066690983,
+            "verified_outcomes": 0.31397693779409486
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10550704762747386,
+            "intent_events": 0.8804470793330902,
+            "verified_outcomes": 0.6860230622059051
+          },
+          "click_to_outcome": 0.03357645666635332,
+          "new_outcome_share": 0.6467391304347826,
+          "non_new_outcomes": 2145.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 5343008.0,
+          "cac": 1360.5826330532213,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A03",
+          "geo": "Metro",
+          "intent_segment": "Exploration",
+          "counts": {
+            "clicks": 122450.0,
+            "landing_sessions": 109502.0,
+            "intent_events": 12892.0,
+            "verified_outcomes": 3921.0,
+            "verified_new_customers": 2455.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8942588811759902,
+            "intent_events": 0.1177330094427499,
+            "verified_outcomes": 0.30414210363015826
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.1057411188240098,
+            "intent_events": 0.8822669905572501,
+            "verified_outcomes": 0.6958578963698417
+          },
+          "click_to_outcome": 0.03202123315639036,
+          "new_outcome_share": 0.6261157867890844,
+          "non_new_outcomes": 1466.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 3627235.0,
+          "cac": 1477.4887983706722,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A03",
+          "geo": "Tier 2/3",
+          "intent_segment": "Core intent",
+          "counts": {
+            "clicks": 118318.0,
+            "landing_sessions": 105771.0,
+            "intent_events": 12160.0,
+            "verified_outcomes": 3394.0,
+            "verified_new_customers": 1953.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8939552730776382,
+            "intent_events": 0.1149653496705146,
+            "verified_outcomes": 0.27911184210526313
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10604472692236178,
+            "intent_events": 0.8850346503294854,
+            "verified_outcomes": 0.7208881578947368
+          },
+          "click_to_outcome": 0.028685407123176524,
+          "new_outcome_share": 0.575427224513848,
+          "non_new_outcomes": 1441.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 3531609.0,
+          "cac": 1808.299539170507,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A03",
+          "geo": "Tier 2/3",
+          "intent_segment": "Exploration",
+          "counts": {
+            "clicks": 79257.0,
+            "landing_sessions": 70793.0,
+            "intent_events": 8036.0,
+            "verified_outcomes": 2184.0,
+            "verified_new_customers": 1228.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.893208170887114,
+            "intent_events": 0.11351404799909595,
+            "verified_outcomes": 0.27177700348432055
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10679182911288593,
+            "intent_events": 0.8864859520009041,
+            "verified_outcomes": 0.7282229965156795
+          },
+          "click_to_outcome": 0.027555925659563194,
+          "new_outcome_share": 0.5622710622710623,
+          "non_new_outcomes": 956.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 2357925.0,
+          "cac": 1920.134364820847,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        }
+      ],
+      "tracking_reconciliation": {
+        "relative_reported_vs_verified_gap": -0.06895820072140887,
+        "status": "INVESTIGATE",
+        "note": "Aggregated simulated discrepancy; compare IDs/cohorts/lag before claiming tracking root cause."
+      }
+    },
+    {
+      "account_id": "A04",
+      "name": "BrightCourse (fictional)",
+      "plan": {
+        "events": [
+          [
+            "sign_up",
+            "method"
+          ],
+          [
+            "trial_start",
+            "custom event: trial plan"
+          ],
+          [
+            "lesson_complete",
+            "custom event: course cohort"
+          ],
+          [
+            "purchase",
+            "transaction_id, currency, value, items"
+          ],
+          [
+            "refund",
+            "transaction_id, currency, value"
+          ]
+        ],
+        "primary": "First paid invoice only for acquisition; recurring invoices separately labelled in business ledger; do not bid on duplicated primary events",
+        "secondary": "sign_up / trial_start / lesson_complete",
+        "identity": "Billing first-paid subscriber flag; renewal cohort tracked separately",
+        "dedup": "transaction_id / invoice_id",
+        "metric": "First paid subscription per eligible assigned trial user",
+        "lag_days": 28,
+        "owner": "Product and billing analytics lead",
+        "sources": {
+          "events": "https://support.google.com/analytics/answer/9267735",
+          "attribution": "https://support.google.com/analytics/answer/10597962",
+          "lift": "https://support.google.com/google-ads/answer/12005564",
+          "offline": "https://support.google.com/google-ads/answer/15479486",
+          "experiment": "https://support.google.com/google-ads/answer/16856494",
+          "key_events": "https://support.google.com/analytics/answer/10607798"
+        },
+        "consent_gate": "Confirm consent/eligibility and data minimisation; no PII in GA4 event fields; no new remarketing list until eligibility checked",
+        "conversion_scope": "Only one primary action for same business outcome; secondary funnel signals for observation",
+        "qa": [
+          "Validate DebugView/test events and expected parameters",
+          "Verify duplicate transaction/booking IDs and currency",
+          "Reconcile cancelled/refunded value and late CRM outcomes",
+          "Align cohort, conversion window, timezone, attribution scope and lag; reconcile to source ledger",
+          "Review tag consent and linkage; do not equate modeled data with verified IDs"
+        ],
+        "attribution": "GA4 data-driven attribution assigns credit; source ledger measures recorded business outcomes; neither establishes causal incrementality"
+      },
+      "attribution_sensitivity": {
+        "attributed_net_revenue": 27734400.0,
+        "media_spend": 15038070.0,
+        "assumed_variable_margin": 0.76,
+        "break_even_incremental_fraction": 0.7134437453316573,
+        "hypothetical_cases": [
+          {
+            "assumed_incremental_fraction": 0,
+            "incremental_net_revenue": 0.0,
+            "incremental_contribution": -15038070.0
+          },
+          {
+            "assumed_incremental_fraction": 0.25,
+            "incremental_net_revenue": 6933600.0,
+            "incremental_contribution": -9768534.0
+          },
+          {
+            "assumed_incremental_fraction": 0.5,
+            "incremental_net_revenue": 13867200.0,
+            "incremental_contribution": -4498998.0
+          },
+          {
+            "assumed_incremental_fraction": 0.75,
+            "incremental_net_revenue": 20800800.0,
+            "incremental_contribution": 770538.0
+          },
+          {
+            "assumed_incremental_fraction": 1,
+            "incremental_net_revenue": 27734400.0,
+            "incremental_contribution": 6040074.0
+          }
+        ],
+        "note": "Uniform incremental share sensitivity only. No estimated causal fraction, no proof of profit; before additional implementation costs."
+      },
+      "full_quarter": {
+        "counts": {
+          "clicks": 891426.0,
+          "landing_sessions": 799815.0,
+          "intent_events": 91080.0,
+          "verified_outcomes": 11556.0,
+          "verified_new_customers": 11556.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.8972309535508276,
+          "intent_events": 0.11387633390221488,
+          "verified_outcomes": 0.12687747035573121
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.10276904644917245,
+          "intent_events": 0.8861236660977851,
+          "verified_outcomes": 0.8731225296442687
+        },
+        "click_to_outcome": 0.01296349893317,
+        "new_outcome_share": 1.0,
+        "non_new_outcomes": 0.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 15038070.0,
+        "cpa": 1301.321391484943,
+        "cac": 1301.321391484943,
+        "net_roas": 1.8442792193413118,
+        "verified_net_revenue": 27734400.0,
+        "reported_conversion_gap": 0.0
+      },
+      "reference": {
+        "counts": {
+          "clicks": 341550.0,
+          "landing_sessions": 305536.0,
+          "intent_events": 31659.0,
+          "verified_outcomes": 4787.0,
+          "verified_new_customers": 4787.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.8945571658615137,
+          "intent_events": 0.10361790427314621,
+          "verified_outcomes": 0.15120502858586815
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.10544283413848632,
+          "intent_events": 0.8963820957268538,
+          "verified_outcomes": 0.8487949714141318
+        },
+        "click_to_outcome": 0.014015517493778364,
+        "new_outcome_share": 1.0,
+        "non_new_outcomes": 0.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 5791286.0,
+        "cpa": 1209.7944432838938,
+        "cac": 1209.7944432838938,
+        "net_roas": 1.9838080868394343,
+        "verified_net_revenue": 11488800.0,
+        "reported_conversion_gap": 0.0
+      },
+      "recent": {
+        "counts": {
+          "clicks": 278468.0,
+          "landing_sessions": 249646.0,
+          "intent_events": 32431.0,
+          "verified_outcomes": 3029.0,
+          "verified_new_customers": 3029.0
+        },
+        "step_rates": {
+          "landing_sessions": 0.8964979818147866,
+          "intent_events": 0.1299079496567139,
+          "verified_outcomes": 0.09339829175788597
+        },
+        "step_dropoffs": {
+          "landing_sessions": 0.10350201818521339,
+          "intent_events": 0.8700920503432861,
+          "verified_outcomes": 0.9066017082421141
+        },
+        "click_to_outcome": 0.010877371906287257,
+        "new_outcome_share": 1.0,
+        "non_new_outcomes": 0.0,
+        "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+        "spend": 4648899.0,
+        "cpa": 1534.7966325519974,
+        "cac": 1534.7966325519974,
+        "net_roas": 1.563725088456428,
+        "verified_net_revenue": 7269600.0,
+        "reported_conversion_gap": 0.0
+      },
+      "device": [
+        {
+          "device": "mobile",
+          "full": {
+            "counts": {
+              "clicks": 668311.0,
+              "landing_sessions": 599453.0,
+              "intent_events": 67773.0,
+              "verified_outcomes": 7993.0,
+              "verified_new_customers": 7993.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.896967130572443,
+              "intent_events": 0.11305807127497902,
+              "verified_outcomes": 0.11793782184645803
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10303286942755693,
+              "intent_events": 0.886941928725021,
+              "verified_outcomes": 0.8820621781535419
+            },
+            "click_to_outcome": 0.011960000658376116,
+            "new_outcome_share": 1.0,
+            "non_new_outcomes": 0.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 10872937.0,
+            "cpa": 1360.3073939697235,
+            "cac": 1360.3073939697235,
+            "net_roas": 1.7643071048788381,
+            "verified_net_revenue": 19183200.0,
+            "reported_conversion_gap": 0.0
+          },
+          "reference": {
+            "counts": {
+              "clicks": 257139.0,
+              "landing_sessions": 230614.0,
+              "intent_events": 23680.0,
+              "verified_outcomes": 3307.0,
+              "verified_new_customers": 3307.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8968456749073458,
+              "intent_events": 0.10268240436400218,
+              "verified_outcomes": 0.13965371621621622
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10315432509265417,
+              "intent_events": 0.8973175956359978,
+              "verified_outcomes": 0.8603462837837837
+            },
+            "click_to_outcome": 0.012860748466782557,
+            "new_outcome_share": 1.0,
+            "non_new_outcomes": 0.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 4209061.0,
+            "cpa": 1272.773208345933,
+            "cac": 1272.773208345933,
+            "net_roas": 1.8856462284580813,
+            "verified_net_revenue": 7936800.0,
+            "reported_conversion_gap": 0.0
+          },
+          "recent": {
+            "counts": {
+              "clicks": 209117.0,
+              "landing_sessions": 186580.0,
+              "intent_events": 24123.0,
+              "verified_outcomes": 2091.0,
+              "verified_new_customers": 2091.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8922277959228566,
+              "intent_events": 0.12929038482152427,
+              "verified_outcomes": 0.08668076109936575
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10777220407714341,
+              "intent_events": 0.8707096151784757,
+              "verified_outcomes": 0.9133192389006343
+            },
+            "click_to_outcome": 0.009999187057962768,
+            "new_outcome_share": 1.0,
+            "non_new_outcomes": 0.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 3347139.0,
+            "cpa": 1600.7360114777618,
+            "cac": 1600.7360114777618,
+            "net_roas": 1.4993103065035542,
+            "verified_net_revenue": 5018400.0,
+            "reported_conversion_gap": 0.0
+          }
+        },
+        {
+          "device": "desktop",
+          "full": {
+            "counts": {
+              "clicks": 223115.0,
+              "landing_sessions": 200362.0,
+              "intent_events": 23307.0,
+              "verified_outcomes": 3563.0,
+              "verified_new_customers": 3563.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.8980211998296842,
+              "intent_events": 0.11632445274053962,
+              "verified_outcomes": 0.15287252756682543
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.10197880017031576,
+              "intent_events": 0.8836755472594604,
+              "verified_outcomes": 0.8471274724331745
+            },
+            "click_to_outcome": 0.015969343163839276,
+            "new_outcome_share": 1.0,
+            "non_new_outcomes": 0.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 4165133.0,
+            "cpa": 1168.9960707269156,
+            "cac": 1168.9960707269156,
+            "net_roas": 2.053043684319324,
+            "verified_net_revenue": 8551200.0,
+            "reported_conversion_gap": 0.0
+          },
+          "reference": {
+            "counts": {
+              "clicks": 84411.0,
+              "landing_sessions": 74922.0,
+              "intent_events": 7979.0,
+              "verified_outcomes": 1480.0,
+              "verified_new_customers": 1480.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.887585741194868,
+              "intent_events": 0.10649742398761379,
+              "verified_outcomes": 0.18548690312069183
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.11241425880513203,
+              "intent_events": 0.8935025760123863,
+              "verified_outcomes": 0.8145130968793082
+            },
+            "click_to_outcome": 0.01753325988319058,
+            "new_outcome_share": 1.0,
+            "non_new_outcomes": 0.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 1582225.0,
+            "cpa": 1069.070945945946,
+            "cac": 1069.070945945946,
+            "net_roas": 2.244939878967909,
+            "verified_net_revenue": 3552000.0,
+            "reported_conversion_gap": 0.0
+          },
+          "recent": {
+            "counts": {
+              "clicks": 69351.0,
+              "landing_sessions": 63066.0,
+              "intent_events": 8308.0,
+              "verified_outcomes": 938.0,
+              "verified_new_customers": 938.0
+            },
+            "step_rates": {
+              "landing_sessions": 0.9093740537266947,
+              "intent_events": 0.13173500776963815,
+              "verified_outcomes": 0.11290322580645161
+            },
+            "step_dropoffs": {
+              "landing_sessions": 0.09062594627330536,
+              "intent_events": 0.8682649922303618,
+              "verified_outcomes": 0.8870967741935484
+            },
+            "click_to_outcome": 0.013525399777941198,
+            "new_outcome_share": 1.0,
+            "non_new_outcomes": 0.0,
+            "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+            "spend": 1301760.0,
+            "cpa": 1387.8038379530917,
+            "cac": 1387.8038379530917,
+            "net_roas": 1.7293510324483776,
+            "verified_net_revenue": 2251200.0,
+            "reported_conversion_gap": 0.0
+          }
+        }
+      ],
+      "segments": [
+        {
+          "account_id": "A04",
+          "geo": "Metro",
+          "intent_segment": "Core intent",
+          "counts": {
+            "clicks": 317500.0,
+            "landing_sessions": 284818.0,
+            "intent_events": 32955.0,
+            "verified_outcomes": 4736.0,
+            "verified_new_customers": 4736.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8970645669291338,
+            "intent_events": 0.11570546805328315,
+            "verified_outcomes": 0.14371112122591412
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10293543307086614,
+            "intent_events": 0.8842945319467168,
+            "verified_outcomes": 0.8562888787740859
+          },
+          "click_to_outcome": 0.014916535433070865,
+          "new_outcome_share": 1.0,
+          "non_new_outcomes": 0.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 5380968.0,
+          "cac": 1136.1841216216217,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A04",
+          "geo": "Metro",
+          "intent_segment": "Exploration",
+          "counts": {
+            "clicks": 218057.0,
+            "landing_sessions": 195633.0,
+            "intent_events": 22419.0,
+            "verified_outcomes": 2939.0,
+            "verified_new_customers": 2939.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8971645028593441,
+            "intent_events": 0.1145972305285918,
+            "verified_outcomes": 0.1310941612025514
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10283549714065589,
+            "intent_events": 0.8854027694714082,
+            "verified_outcomes": 0.8689058387974485
+          },
+          "click_to_outcome": 0.013478127278647327,
+          "new_outcome_share": 1.0,
+          "non_new_outcomes": 0.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 3642258.0,
+          "cac": 1239.2847907451514,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A04",
+          "geo": "Tier 2/3",
+          "intent_segment": "Core intent",
+          "counts": {
+            "clicks": 214335.0,
+            "landing_sessions": 192308.0,
+            "intent_events": 21508.0,
+            "verified_outcomes": 2393.0,
+            "verified_new_customers": 2393.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8972309702101849,
+            "intent_events": 0.11184142105372631,
+            "verified_outcomes": 0.11126092616700763
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.102769029789815,
+            "intent_events": 0.8881585789462737,
+            "verified_outcomes": 0.8887390738329923
+          },
+          "click_to_outcome": 0.011164765437282759,
+          "new_outcome_share": 1.0,
+          "non_new_outcomes": 0.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 3626507.0,
+          "cac": 1515.464688675303,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        },
+        {
+          "account_id": "A04",
+          "geo": "Tier 2/3",
+          "intent_segment": "Exploration",
+          "counts": {
+            "clicks": 141534.0,
+            "landing_sessions": 127056.0,
+            "intent_events": 14198.0,
+            "verified_outcomes": 1488.0,
+            "verified_new_customers": 1488.0
+          },
+          "step_rates": {
+            "landing_sessions": 0.8977065581415067,
+            "intent_events": 0.11174600176300215,
+            "verified_outcomes": 0.10480349344978165
+          },
+          "step_dropoffs": {
+            "landing_sessions": 0.10229344185849337,
+            "intent_events": 0.8882539982369979,
+            "verified_outcomes": 0.8951965065502183
+          },
+          "click_to_outcome": 0.010513374878121158,
+          "new_outcome_share": 1.0,
+          "non_new_outcomes": 0.0,
+          "note": "Aggregate stage counts, not user/session path; non-new outcomes are events, not unique returning customers.",
+          "spend": 2388337.0,
+          "cac": 1605.065188172043,
+          "source": "Synthetic allocated geography/intent, not observed user segments"
+        }
+      ],
+      "tracking_reconciliation": {
+        "relative_reported_vs_verified_gap": 0.0,
+        "status": "WITHIN_ILLUSTRATIVE_THRESHOLD",
+        "note": "Aggregated simulated discrepancy; compare IDs/cohorts/lag before claiming tracking root cause."
+      }
+    }
+  ],
+  "sql_funnel": [
+    {
+      "account_id": "A01",
+      "device": "desktop",
+      "clicks": 222827,
+      "landing_sessions": 199736,
+      "intent_events": 34917,
+      "verified_outcomes": 11188,
+      "verified_new_customers": 6436,
+      "spend": 5539001.0,
+      "session_rate": 0.8963725221808847,
+      "intent_rate": 0.17481575679897465,
+      "completion_rate": 0.3204169888592949,
+      "new_share": 0.5752592062924562,
+      "cac": 860.6278744561839
+    },
+    {
+      "account_id": "A01",
+      "device": "mobile",
+      "clicks": 652762,
+      "landing_sessions": 589262,
+      "intent_events": 72643,
+      "verified_outcomes": 20881,
+      "verified_new_customers": 12220,
+      "spend": 14205806.0,
+      "session_rate": 0.9027210530024725,
+      "intent_rate": 0.12327793069975665,
+      "completion_rate": 0.28744682901311897,
+      "new_share": 0.5852210143192376,
+      "cac": 1162.5045826513913
+    },
+    {
+      "account_id": "A02",
+      "device": "desktop",
+      "clicks": 555397,
+      "landing_sessions": 499797,
+      "intent_events": 95261,
+      "verified_outcomes": 33099,
+      "verified_new_customers": 19106,
+      "spend": 10388611.0,
+      "session_rate": 0.8998914290138406,
+      "intent_rate": 0.19059938334963997,
+      "completion_rate": 0.34745593684718823,
+      "new_share": 0.5772379830206351,
+      "cac": 543.7355281063541
+    },
+    {
+      "account_id": "A02",
+      "device": "mobile",
+      "clicks": 1610015,
+      "landing_sessions": 1447085,
+      "intent_events": 211598,
+      "verified_outcomes": 72000,
+      "verified_new_customers": 41489,
+      "spend": 27006368.0,
+      "session_rate": 0.8988021850728098,
+      "intent_rate": 0.14622361506062187,
+      "completion_rate": 0.34026786642595863,
+      "new_share": 0.5762361111111111,
+      "cac": 650.9283906577647
+    },
+    {
+      "account_id": "A03",
+      "device": "desktop",
+      "clicks": 128275,
+      "landing_sessions": 115023,
+      "intent_events": 15527,
+      "verified_outcomes": 4963,
+      "verified_new_customers": 3051,
+      "spend": 4183965.0,
+      "session_rate": 0.8966907035665562,
+      "intent_rate": 0.1349903932257027,
+      "completion_rate": 0.3196367617698203,
+      "new_share": 0.614749143663107,
+      "cac": 1371.3421828908554
+    },
+    {
+      "account_id": "A03",
+      "device": "mobile",
+      "clicks": 372591,
+      "landing_sessions": 332804,
+      "intent_events": 36900,
+      "verified_outcomes": 10608,
+      "verified_new_customers": 6512,
+      "spend": 10675812.0,
+      "session_rate": 0.893215348733598,
+      "intent_rate": 0.1108760712010673,
+      "completion_rate": 0.28747967479674796,
+      "new_share": 0.6138763197586727,
+      "cac": 1639.4060196560197
+    },
+    {
+      "account_id": "A04",
+      "device": "desktop",
+      "clicks": 223115,
+      "landing_sessions": 200362,
+      "intent_events": 23307,
+      "verified_outcomes": 3563,
+      "verified_new_customers": 3563,
+      "spend": 4165133.0,
+      "session_rate": 0.8980211998296842,
+      "intent_rate": 0.11632445274053962,
+      "completion_rate": 0.15287252756682543,
+      "new_share": 1.0,
+      "cac": 1168.9960707269156
+    },
+    {
+      "account_id": "A04",
+      "device": "mobile",
+      "clicks": 668311,
+      "landing_sessions": 599453,
+      "intent_events": 67773,
+      "verified_outcomes": 7993,
+      "verified_new_customers": 7993,
+      "spend": 10872937.0,
+      "session_rate": 0.896967130572443,
+      "intent_rate": 0.11305807127497902,
+      "completion_rate": 0.11793782184645803,
+      "new_share": 1.0,
+      "cac": 1360.3073939697235
+    }
+  ],
+  "event_sequence_fixture": {
+    "source": "Synthetic six-session edge-case fixture; no actual user data",
+    "sessions": [
+      {
+        "user_id": "U1",
+        "session_id": "S1",
+        "viewed": 1,
+        "carted": 2,
+        "checkout": 3,
+        "bought": 4
+      },
+      {
+        "user_id": "U2",
+        "session_id": "S2",
+        "viewed": 2,
+        "carted": null,
+        "checkout": null,
+        "bought": null
+      },
+      {
+        "user_id": "U3",
+        "session_id": "S3",
+        "viewed": 1,
+        "carted": 2,
+        "checkout": 3,
+        "bought": null
+      },
+      {
+        "user_id": "U4",
+        "session_id": "S4",
+        "viewed": 1,
+        "carted": 2,
+        "checkout": 3,
+        "bought": null
+      },
+      {
+        "user_id": "U5",
+        "session_id": "S5",
+        "viewed": 1,
+        "carted": null,
+        "checkout": null,
+        "bought": null
+      },
+      {
+        "user_id": "U6",
+        "session_id": "S6",
+        "viewed": 1,
+        "carted": 2,
+        "checkout": 3,
+        "bought": 4
+      }
+    ],
+    "completed_ordered_sessions": 2,
+    "notes": "Duplicate IDs, missing IDs, invalid order and tied timestamps rejected; not full event pipeline."
+  }
+}

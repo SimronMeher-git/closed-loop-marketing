@@ -1,0 +1,506 @@
+{
+  "proposed_experiments": [
+    {
+      "experiment_id": "A01-R",
+      "account_id": "A01",
+      "type": "repair experiment",
+      "title": "Mobile checkout improvement",
+      "hypothesis": "Treatment improves Mobile completed order per assigned visitor by at least 15% relative without harming commercial guardrails.",
+      "randomization": "Eligible mobile visitors randomized once; hold ad acquisition mix and pricing fixed",
+      "control": "Existing mobile checkout",
+      "treatment": "Fewer validated checkout steps and error fixes",
+      "primary": "Mobile completed order per assigned visitor",
+      "guardrails": "Protect mobile checkout error rate, refund rate and desktop spillover; incremental contribution after implementation cost",
+      "control_rate_proxy": 0.025690828101851623,
+      "relative_mde": 0.15,
+      "absolute_mde": 0.00385362421527774,
+      "alpha": 0.0125,
+      "power": 0.8,
+      "independent_unit_n_per_arm": 40330,
+      "illustrative_independent_unit_reference_n_per_arm": 40330,
+      "required_eligible_units_per_week_if_4_weeks": 20165,
+      "sample_status": "Planning proxy, not confirmed eligible user volume",
+      "cluster_design_sensitivity": null,
+      "statistical_analysis": "ITT two-sided difference in proportions; Newcombe CI; SRM QA; adjusted alpha; Welch interval for unit-level profit",
+      "prelaunch": "Consent, assignment audit, outcome deduplication, approved scope, baseline eligible-user rate and volume, no overlapping test",
+      "planned_enrolment_weeks": 4,
+      "conversion_lag_days": 14,
+      "status": "PROPOSED_NOT_EXECUTED",
+      "source": "https://support.google.com/google-ads/answer/16856494"
+    },
+    {
+      "experiment_id": "A01-L",
+      "account_id": "A01",
+      "type": "incrementality / holdout",
+      "title": "Incremental new customer lift from candidate media",
+      "hypothesis": "Ad eligibility produces a positive incremental new-customer effect and contribution after incremental media cost; 20% relative MDE for planning.",
+      "randomization": "Eligible user-based randomized holdout if platform/account eligibility verified; otherwise prepowered matched geo cluster design, no user-level inference",
+      "control": "Not eligible for candidate media exposure; other media and promotions held constant",
+      "treatment": "Eligible for candidate media; exposure not guaranteed; analyse randomized assignment",
+      "primary": "Verified first-time completed business outcome per assigned eligible unit",
+      "guardrails": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+      "control_rate_proxy": 0.018341827991464804,
+      "relative_mde": 0.2,
+      "absolute_mde": 0.00366836559829296,
+      "alpha": 0.05,
+      "power": 0.8,
+      "independent_unit_n_per_arm": 23060,
+      "illustrative_independent_unit_reference_n_per_arm": 23060,
+      "required_eligible_units_per_week_if_4_weeks": 11530,
+      "sample_status": "Click-derived proxy only; holdout population may have very different rate. Separate prospective protocol; correct multiplicity if joint tests.",
+      "statistical_analysis": "ITT user-level lift if randomized users, otherwise cluster randomization or matched-geo analysis; no causal claim from attribution",
+      "prelaunch": "Verify Conversion Lift availability with Google account team; power with eligible unit count, approve study, no parallel overlap, verify assignment and conversion lag",
+      "planned_enrolment_weeks": 4,
+      "conversion_lag_days": 14,
+      "status": "PROPOSED_NOT_EXECUTED",
+      "source": "https://support.google.com/google-ads/answer/12005564"
+    },
+    {
+      "experiment_id": "A02-R",
+      "account_id": "A02",
+      "type": "repair experiment",
+      "title": "Product feed remediation pilot",
+      "hypothesis": "Treatment improves Completed new-buyer outcome per eligible cluster by at least 15% relative without harming commercial guardrails.",
+      "randomization": "Randomize mutually exclusive product-category clusters matched by history; avoid SKU overlap; no user-level z-test on clusters",
+      "control": "Existing compliant feed fields; no withholding mandatory fixes",
+      "treatment": "Improved titles, images and attributes on already compliant items",
+      "primary": "Completed new-buyer outcome per eligible cluster",
+      "guardrails": "Feed approval \u226595%; commission margin and stock/service levels protected; cluster inference",
+      "control_rate_proxy": 0.046773407704843666,
+      "relative_mde": 0.15,
+      "absolute_mde": 0.007016011155726545,
+      "alpha": 0.0125,
+      "power": 0.8,
+      "independent_unit_n_per_arm": null,
+      "illustrative_independent_unit_reference_n_per_arm": 21635,
+      "required_eligible_units_per_week_if_4_weeks": null,
+      "sample_status": "Planning proxy, not confirmed eligible user volume; cluster ICC/size and power required before launch",
+      "cluster_design_sensitivity": [
+        {
+          "icc": 0.01,
+          "assumed_cluster_size": 100,
+          "design_effect": 1.99,
+          "approx_clusters_per_arm": 431
+        },
+        {
+          "icc": 0.05,
+          "assumed_cluster_size": 100,
+          "design_effect": 5.95,
+          "approx_clusters_per_arm": 1288
+        },
+        {
+          "icc": 0.1,
+          "assumed_cluster_size": 100,
+          "design_effect": 10.9,
+          "approx_clusters_per_arm": 2359
+        }
+      ],
+      "statistical_analysis": "Cluster-level randomization inference / matched-pair analysis and cluster-based power; not standard individual-level z-test",
+      "prelaunch": "Consent, assignment audit, outcome deduplication, approved scope, baseline eligible-user rate and volume, no overlapping test",
+      "planned_enrolment_weeks": 4,
+      "conversion_lag_days": 21,
+      "status": "PROPOSED_NOT_EXECUTED",
+      "source": "https://support.google.com/google-ads/answer/16856494"
+    },
+    {
+      "experiment_id": "A02-L",
+      "account_id": "A02",
+      "type": "incrementality / holdout",
+      "title": "Incremental new customer lift from candidate media",
+      "hypothesis": "Ad eligibility produces a positive incremental new-customer effect and contribution after incremental media cost; 20% relative MDE for planning.",
+      "randomization": "Eligible user-based randomized holdout if platform/account eligibility verified; otherwise prepowered matched geo cluster design, no user-level inference",
+      "control": "Not eligible for candidate media exposure; other media and promotions held constant",
+      "treatment": "Eligible for candidate media; exposure not guaranteed; analyse randomized assignment",
+      "primary": "Verified first-time completed business outcome per assigned eligible unit",
+      "guardrails": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+      "control_rate_proxy": 0.02728754251746137,
+      "relative_mde": 0.2,
+      "absolute_mde": 0.0054575085034922755,
+      "alpha": 0.05,
+      "power": 0.8,
+      "independent_unit_n_per_arm": 15344,
+      "illustrative_independent_unit_reference_n_per_arm": 15344,
+      "required_eligible_units_per_week_if_4_weeks": 7672,
+      "sample_status": "Click-derived proxy only; holdout population may have very different rate. Separate prospective protocol; correct multiplicity if joint tests.",
+      "statistical_analysis": "ITT user-level lift if randomized users, otherwise cluster randomization or matched-geo analysis; no causal claim from attribution",
+      "prelaunch": "Verify Conversion Lift availability with Google account team; power with eligible unit count, approve study, no parallel overlap, verify assignment and conversion lag",
+      "planned_enrolment_weeks": 4,
+      "conversion_lag_days": 21,
+      "status": "PROPOSED_NOT_EXECUTED",
+      "source": "https://support.google.com/google-ads/answer/12005564"
+    },
+    {
+      "experiment_id": "A03-R",
+      "account_id": "A03",
+      "type": "repair experiment",
+      "title": "Serviceability targeting repair",
+      "hypothesis": "Treatment improves Completed paid booking per assigned eligible unit by at least 15% relative without harming commercial guardrails.",
+      "randomization": "After CRM measurement QA, randomly assign eligible independent traffic/users only where feasible; otherwise matched geo clusters",
+      "control": "Current eligible search settings",
+      "treatment": "Serviceable geographic/query restrictions with equivalent other settings",
+      "primary": "Completed paid booking per assigned eligible unit",
+      "guardrails": "Absolute matched tracking gap \u22645%; service availability and booking quality; cluster inference if geo",
+      "control_rate_proxy": 0.030520262656875317,
+      "relative_mde": 0.15,
+      "absolute_mde": 0.004578039398531297,
+      "alpha": 0.0125,
+      "power": 0.8,
+      "independent_unit_n_per_arm": 33766,
+      "illustrative_independent_unit_reference_n_per_arm": 33766,
+      "required_eligible_units_per_week_if_4_weeks": 16883,
+      "sample_status": "Planning proxy, not confirmed eligible user volume",
+      "cluster_design_sensitivity": null,
+      "statistical_analysis": "ITT two-sided difference in proportions; Newcombe CI; SRM QA; adjusted alpha; Welch interval for unit-level profit",
+      "prelaunch": "Consent, assignment audit, outcome deduplication, approved scope, baseline eligible-user rate and volume, no overlapping test",
+      "planned_enrolment_weeks": 4,
+      "conversion_lag_days": 21,
+      "status": "PROPOSED_NOT_EXECUTED",
+      "source": "https://support.google.com/google-ads/answer/16856494"
+    },
+    {
+      "experiment_id": "A03-L",
+      "account_id": "A03",
+      "type": "incrementality / holdout",
+      "title": "Incremental new customer lift from candidate media",
+      "hypothesis": "Ad eligibility produces a positive incremental new-customer effect and contribution after incremental media cost; 20% relative MDE for planning.",
+      "randomization": "Eligible user-based randomized holdout if platform/account eligibility verified; otherwise prepowered matched geo cluster design, no user-level inference",
+      "control": "Not eligible for candidate media exposure; other media and promotions held constant",
+      "treatment": "Eligible for candidate media; exposure not guaranteed; analyse randomized assignment",
+      "primary": "Verified first-time completed business outcome per assigned eligible unit",
+      "guardrails": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+      "control_rate_proxy": 0.018468871015787907,
+      "relative_mde": 0.2,
+      "absolute_mde": 0.0036937742031575814,
+      "alpha": 0.05,
+      "power": 0.8,
+      "independent_unit_n_per_arm": 22898,
+      "illustrative_independent_unit_reference_n_per_arm": 22898,
+      "required_eligible_units_per_week_if_4_weeks": 11449,
+      "sample_status": "Click-derived proxy only; holdout population may have very different rate. Separate prospective protocol; correct multiplicity if joint tests.",
+      "statistical_analysis": "ITT user-level lift if randomized users, otherwise cluster randomization or matched-geo analysis; no causal claim from attribution",
+      "prelaunch": "Verify Conversion Lift availability with Google account team; power with eligible unit count, approve study, no parallel overlap, verify assignment and conversion lag",
+      "planned_enrolment_weeks": 4,
+      "conversion_lag_days": 21,
+      "status": "PROPOSED_NOT_EXECUTED",
+      "source": "https://support.google.com/google-ads/answer/12005564"
+    },
+    {
+      "experiment_id": "A04-R",
+      "account_id": "A04",
+      "type": "repair experiment",
+      "title": "Trial activation A/B test",
+      "hypothesis": "Treatment improves First paid subscription per assigned trial user by at least 15% relative without harming commercial guardrails.",
+      "randomization": "Eligible trial users randomized once, before onboarding treatment; retain all assigned users",
+      "control": "Current trial onboarding",
+      "treatment": "Revised course onboarding sequence and reminders",
+      "primary": "First paid subscription per assigned trial user",
+      "guardrails": "Guardrail refund/churn, consent and contribution after onboarding cost",
+      "control_rate_proxy": 0.09339829175788597,
+      "relative_mde": 0.15,
+      "absolute_mde": 0.014009743763682886,
+      "alpha": 0.0125,
+      "power": 0.8,
+      "independent_unit_n_per_arm": 10262,
+      "illustrative_independent_unit_reference_n_per_arm": 10262,
+      "required_eligible_units_per_week_if_4_weeks": 5131,
+      "sample_status": "Planning proxy, not confirmed eligible user volume",
+      "cluster_design_sensitivity": null,
+      "statistical_analysis": "ITT two-sided difference in proportions; Newcombe CI; SRM QA; adjusted alpha; Welch interval for unit-level profit",
+      "prelaunch": "Consent, assignment audit, outcome deduplication, approved scope, baseline eligible-user rate and volume, no overlapping test",
+      "planned_enrolment_weeks": 4,
+      "conversion_lag_days": 28,
+      "status": "PROPOSED_NOT_EXECUTED",
+      "source": "https://support.google.com/google-ads/answer/16856494"
+    },
+    {
+      "experiment_id": "A04-L",
+      "account_id": "A04",
+      "type": "incrementality / holdout",
+      "title": "Incremental new customer lift from candidate media",
+      "hypothesis": "Ad eligibility produces a positive incremental new-customer effect and contribution after incremental media cost; 20% relative MDE for planning.",
+      "randomization": "Eligible user-based randomized holdout if platform/account eligibility verified; otherwise prepowered matched geo cluster design, no user-level inference",
+      "control": "Not eligible for candidate media exposure; other media and promotions held constant",
+      "treatment": "Eligible for candidate media; exposure not guaranteed; analyse randomized assignment",
+      "primary": "Verified first-time completed business outcome per assigned eligible unit",
+      "guardrails": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+      "control_rate_proxy": 0.010877371906287257,
+      "relative_mde": 0.2,
+      "absolute_mde": 0.002175474381257451,
+      "alpha": 0.05,
+      "power": 0.8,
+      "independent_unit_n_per_arm": 39211,
+      "illustrative_independent_unit_reference_n_per_arm": 39211,
+      "required_eligible_units_per_week_if_4_weeks": 19606,
+      "sample_status": "Click-derived proxy only; holdout population may have very different rate. Separate prospective protocol; correct multiplicity if joint tests.",
+      "statistical_analysis": "ITT user-level lift if randomized users, otherwise cluster randomization or matched-geo analysis; no causal claim from attribution",
+      "prelaunch": "Verify Conversion Lift availability with Google account team; power with eligible unit count, approve study, no parallel overlap, verify assignment and conversion lag",
+      "planned_enrolment_weeks": 4,
+      "conversion_lag_days": 28,
+      "status": "PROPOSED_NOT_EXECUTED",
+      "source": "https://support.google.com/google-ads/answer/12005564"
+    }
+  ],
+  "synthetic_statistical_fixtures": [
+    {
+      "account_id": "A01",
+      "fixture_seed": 701,
+      "fixture_independent_users": true,
+      "fixture_inputs": {
+        "control_probability": 0.05,
+        "treatment_probability": 0.065,
+        "control_media_cost_per_unit": 10,
+        "treatment_media_cost_per_unit": 10
+      },
+      "decision": "PASS_SIMULATED",
+      "control_n": 20000,
+      "treatment_n": 20000,
+      "control_conversions": 953,
+      "treatment_conversions": 1310,
+      "sample_ratio_mismatch_p": 1.0,
+      "missing_outcomes": 0,
+      "mature": true,
+      "planned_per_arm": 5000,
+      "primary": {
+        "control_rate": 0.04765,
+        "treatment_rate": 0.0655,
+        "absolute_lift": 0.017850000000000005,
+        "relative_lift": 0.3746065057712488,
+        "p_value": 1.1070698610205846e-14,
+        "confidence_level": 0.9875,
+        "absolute_lift_ci": [
+          0.012088776799222418,
+          0.02363244122028789
+        ],
+        "test": "pooled two-proportion z-test"
+      },
+      "estimated_incremental_outcomes": 357.0000000000001,
+      "estimated_incremental_outcomes_ci": [
+        241.77553598444837,
+        472.6488244057578
+      ],
+      "estimated_incremental_net_revenue": 803924.0360557048,
+      "estimated_incremental_net_revenue_ci": [
+        547237.2882990972,
+        1060610.7838123122
+      ],
+      "incremental_media_cost": 0.0,
+      "incremental_repair_cost": 10000,
+      "estimated_incremental_contribution": 456275.94091230904,
+      "estimated_incremental_contribution_ci": [
+        307397.62721347663,
+        605154.2546111415
+      ],
+      "incremental_media_roas": null,
+      "incremental_media_cpa": null,
+      "decision_scope": "Synthetic ITT only; no actual spend authorized",
+      "actual_experiment": false,
+      "spend_authorized": false
+    },
+    {
+      "account_id": "A02",
+      "fixture_seed": 702,
+      "fixture_independent_users": true,
+      "fixture_inputs": {
+        "control_probability": 0.05,
+        "treatment_probability": 0.07,
+        "control_media_cost_per_unit": 7,
+        "treatment_media_cost_per_unit": 7
+      },
+      "decision": "INVALID_QA",
+      "control_n": 10000,
+      "treatment_n": 13000,
+      "control_conversions": 513,
+      "treatment_conversions": 935,
+      "sample_ratio_mismatch_p": 4.304476699471586e-87,
+      "missing_outcomes": 0,
+      "mature": true,
+      "planned_per_arm": 5000,
+      "primary": {
+        "control_rate": 0.0513,
+        "treatment_rate": 0.07192307692307692,
+        "absolute_lift": 0.020623076923076925,
+        "relative_lift": 0.4020092967461389,
+        "p_value": 1.7305031203498688e-10,
+        "confidence_level": 0.9875,
+        "absolute_lift_ci": [
+          0.012663070792501663,
+          0.028486933095172542
+        ],
+        "test": "pooled two-proportion z-test"
+      },
+      "estimated_incremental_outcomes": 268.1,
+      "estimated_incremental_outcomes_ci": [
+        164.61992030252162,
+        370.33013023724305
+      ],
+      "estimated_incremental_net_revenue": 228729.75318977164,
+      "estimated_incremental_net_revenue_ci": [
+        140033.36996342186,
+        317426.1364161214
+      ],
+      "incremental_media_cost": 0.0,
+      "incremental_repair_cost": 0,
+      "estimated_incremental_contribution": 164685.42229663557,
+      "estimated_incremental_contribution_ci": [
+        100824.02637366374,
+        228546.81821960738
+      ],
+      "incremental_media_roas": null,
+      "incremental_media_cpa": null,
+      "decision_scope": "Synthetic ITT only; no actual spend authorized",
+      "actual_experiment": false,
+      "spend_authorized": false
+    },
+    {
+      "account_id": "A03",
+      "fixture_seed": 703,
+      "fixture_independent_users": true,
+      "fixture_inputs": {
+        "control_probability": 0.06,
+        "treatment_probability": 0.045,
+        "control_media_cost_per_unit": 12,
+        "treatment_media_cost_per_unit": 12
+      },
+      "decision": "NEGATIVE_EFFECT",
+      "control_n": 20000,
+      "treatment_n": 20000,
+      "control_conversions": 1288,
+      "treatment_conversions": 880,
+      "sample_ratio_mismatch_p": 1.0,
+      "missing_outcomes": 0,
+      "mature": true,
+      "planned_per_arm": 5000,
+      "primary": {
+        "control_rate": 0.0644,
+        "treatment_rate": 0.044,
+        "absolute_lift": -0.0204,
+        "relative_lift": -0.31677018633540377,
+        "p_value": 2.058196891549745e-19,
+        "confidence_level": 0.9875,
+        "absolute_lift_ci": [
+          -0.026068336605989433,
+          -0.014757721675150449
+        ],
+        "test": "pooled two-proportion z-test"
+      },
+      "estimated_incremental_outcomes": -408.00000000000006,
+      "estimated_incremental_outcomes_ci": [
+        -521.3667321197887,
+        -295.154433503009
+      ],
+      "estimated_incremental_net_revenue": -802364.9480958992,
+      "estimated_incremental_net_revenue_ci": [
+        -1028963.4150264927,
+        -575766.4811653056
+      ],
+      "incremental_media_cost": 0.0,
+      "incremental_repair_cost": 0,
+      "estimated_incremental_contribution": -561655.4636671294,
+      "estimated_incremental_contribution_ci": [
+        -720274.3905185448,
+        -403036.53681571403
+      ],
+      "incremental_media_roas": null,
+      "incremental_media_cpa": null,
+      "decision_scope": "Synthetic ITT only; no actual spend authorized",
+      "actual_experiment": false,
+      "spend_authorized": false
+    },
+    {
+      "account_id": "A04",
+      "fixture_seed": 704,
+      "fixture_independent_users": true,
+      "fixture_inputs": {
+        "control_probability": 0.05,
+        "treatment_probability": 0.07,
+        "control_media_cost_per_unit": 12,
+        "treatment_media_cost_per_unit": 100
+      },
+      "decision": "GUARDRAIL_NOT_MET",
+      "control_n": 20000,
+      "treatment_n": 20000,
+      "control_conversions": 1028,
+      "treatment_conversions": 1438,
+      "sample_ratio_mismatch_p": 1.0,
+      "missing_outcomes": 0,
+      "mature": true,
+      "planned_per_arm": 5000,
+      "primary": {
+        "control_rate": 0.0514,
+        "treatment_rate": 0.0719,
+        "absolute_lift": 0.020500000000000004,
+        "relative_lift": 0.3988326848249028,
+        "p_value": 1.55146256790716e-17,
+        "confidence_level": 0.9875,
+        "absolute_lift_ci": [
+          0.014503280331484455,
+          0.026517829876003665
+        ],
+        "test": "pooled two-proportion z-test"
+      },
+      "estimated_incremental_outcomes": 410.0000000000001,
+      "estimated_incremental_outcomes_ci": [
+        290.0656066296891,
+        530.3565975200733
+      ],
+      "estimated_incremental_net_revenue": 964397.2011052929,
+      "estimated_incremental_net_revenue_ci": [
+        672228.6209477922,
+        1256565.7812627938
+      ],
+      "incremental_media_cost": 1760000.0,
+      "incremental_repair_cost": 0,
+      "estimated_incremental_contribution": -1027058.127159978,
+      "estimated_incremental_contribution_ci": [
+        -1249106.2480796787,
+        -805010.0062402776
+      ],
+      "incremental_media_roas": 0.5479529551734619,
+      "incremental_media_cpa": 4292.682926829267,
+      "decision_scope": "Synthetic ITT only; no actual spend authorized",
+      "actual_experiment": false,
+      "spend_authorized": false
+    }
+  ],
+  "synthetic_cluster_fixture": {
+    "pairs": 8,
+    "mean_pair_rate_difference": 0.01,
+    "exact_two_sided_p": 0.0078125,
+    "assignments": 256,
+    "analysis": "Pair-level exact sign-flip test; not individual-level z-test",
+    "actual_experiment": false
+  },
+  "monte_carlo_primary_validation": {
+    "seed": 707,
+    "planned_alpha": 0.0125,
+    "planned_power": 0.8,
+    "results": [
+      {
+        "case": "null",
+        "replicates": 2000,
+        "n_per_arm": 11591,
+        "rejections": 29,
+        "rate": 0.0145,
+        "monte_carlo_95_ci": [
+          0.01011467734679028,
+          0.020746775563306317
+        ]
+      },
+      {
+        "case": "alternative",
+        "replicates": 2000,
+        "n_per_arm": 11591,
+        "rejections": 1586,
+        "rate": 0.793,
+        "monte_carlo_95_ci": [
+          0.7746900452495411,
+          0.8101865650436446
+        ]
+      }
+    ],
+    "note": "Synthetic Bernoulli test size/power only; not real advertiser lift and not composite decision power."
+  },
+  "actual_experiments_executed": 0,
+  "scope": "Fixture results test the statistical decision engine; not executions of proposed experiments. A02 fixture is SRM test, not cluster inference.",
+  "multiplicity": "Four repair primaries Bonferroni alpha=.0125; future lift studies use stand-alone alpha=.05 subject to protocol-level multiplicity adjustment"
+}

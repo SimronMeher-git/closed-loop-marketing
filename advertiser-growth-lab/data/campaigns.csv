@@ -1,0 +1,24 @@
+account_id,campaign_id,campaign,product,funnel_stage,planned_weekly_budget,min_weekly_test_spend,baseline_cpc,baseline_click_ctr,baseline_outcome_cvr,baseline_new_share,remarketing_eligible
+A01,A01-C01,Search Brand,Search,conversion,180000,70000,18,0.09,0.075,0.24,not assessed
+A01,A01-C02,Search Generic,Search,conversion,380000,150000,32,0.055,0.042,0.75,not assessed
+A01,A01-C03,Shopping,Shopping,conversion,330000,120000,24,0.034,0.045,0.68,not assessed
+A01,A01-C04,PMax,Performance Max,conversion,440000,180000,28,0.032,0.048,0.65,not assessed
+A01,A01-C05,Demand Gen,Demand Gen,consideration,120000,50000,14,0.017,0.014,0.86,not assessed
+A01,A01-C06,YouTube,YouTube,awareness,90000,40000,12,0.008,0.006,0.9,not assessed
+A02,A02-C01,Search Brand,Search,conversion,420000,160000,15,0.09,0.085,0.26,not assessed
+A02,A02-C02,Search Generic,Search,conversion,580000,230000,24,0.05,0.05,0.74,not assessed
+A02,A02-C03,Shopping,Shopping,conversion,720000,260000,18,0.04,0.047,0.72,not assessed
+A02,A02-C04,PMax,Performance Max,conversion,740000,280000,19,0.032,0.049,0.71,not assessed
+A02,A02-C05,Demand Gen,Demand Gen,consideration,290000,90000,12,0.015,0.027,0.88,not assessed
+A02,A02-C06,Display Remarketing,Display,retention,100000,35000,9,0.012,0.038,0.18,assumed consented audience; verify before activation
+A03,A03-C01,Search Brand,Search,conversion,100000,40000,24,0.08,0.06,0.37,not assessed
+A03,A03-C02,Search Local,Search,conversion,480000,180000,45,0.05,0.043,0.78,not assessed
+A03,A03-C03,PMax,Performance Max,conversion,370000,140000,37,0.031,0.034,0.76,not assessed
+A03,A03-C04,Demand Gen,Demand Gen,consideration,110000,40000,17,0.014,0.009,0.84,not assessed
+A03,A03-C05,Display Remarketing,Display,retention,80000,25000,11,0.012,0.026,0.28,assumed consented audience; verify before activation
+A04,A04-C01,Search Brand,Search,conversion,95000,30000,19,0.08,0.047,1.0,not assessed
+A04,A04-C02,Search Generic,Search,conversion,320000,120000,36,0.046,0.022,1.0,not assessed
+A04,A04-C03,PMax,Performance Max,conversion,170000,60000,30,0.03,0.018,1.0,not assessed
+A04,A04-C04,Demand Gen,Demand Gen,consideration,250000,80000,13,0.015,0.01,1.0,not assessed
+A04,A04-C05,YouTube,YouTube,awareness,260000,85000,11,0.009,0.007,1.0,not assessed
+A04,A04-C06,Display Remarketing,Display,consideration,65000,20000,10,0.012,0.013,1.0,assumed consented audience; verify before activation

@@ -1,0 +1,689 @@
+{
+  "integrity": {
+    "snapshot_id": "ace28e6d3d4fa6214a8ca0566ce13a5fe2f7b990332f74d606e82a0c28dd29ee",
+    "recommendations": 24,
+    "events": 3,
+    "integrity": "PASS",
+    "scope": "Local integrity check; no authentication or tamper-proof guarantees"
+  },
+  "actions": [
+    {
+      "recommendation_id": "A01-ADOPTION-M",
+      "account_id": "A01",
+      "title": "Improve adoption depth: Performance Max",
+      "owner": "CMO",
+      "due_day": 45,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": {
+          "cac": 1172.7390410958903,
+          "contribution_after_ads": 1185597.0,
+          "cpa": 753.9405548216645,
+          "lost_budget_share": null,
+          "net_roas": 2.918001937858859,
+          "new_customers": 1460.0,
+          "outcomes": 2271.0,
+          "spend": 1712199.0,
+          "tracking_gap": 0.0
+        },
+        "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+        "forecast": null,
+        "metric": [
+          "net ROAS",
+          "verified CPA",
+          "new-customer CAC",
+          "incremental contribution if tested"
+        ]
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A01-BUDGET-DECISION",
+        "A01-MOBILE-FUNNEL"
+      ]
+    },
+    {
+      "recommendation_id": "A01-ADOPTION-X",
+      "account_id": "A01",
+      "title": "Evaluate GA4 / conversion measurement",
+      "owner": "Measurement and Search/Shopping specialists",
+      "due_day": 60,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": null,
+        "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+        "forecast": null,
+        "metric": [
+          "matched conversion gap",
+          "event completeness",
+          "value reconciliation",
+          "deduplicated business outcomes"
+        ]
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A01-BUDGET-DECISION",
+        "A01-MOBILE-FUNNEL"
+      ]
+    },
+    {
+      "recommendation_id": "A01-BUDGET-DECISION",
+      "account_id": "A01",
+      "title": "Protect advertiser economics before expansion",
+      "owner": "CFO",
+      "due_day": 7,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Economic buyer + client measurement owner",
+        "baseline": -4132583.0520802042,
+        "baseline_unit": "INR; hypothetical next quarter",
+        "criterion": "Nonnegative conservative hypothetical incremental contribution AND efficiency targets AND strict growth feasibility AND measured test evidence before commercial review",
+        "forecast": null,
+        "metric": "Conservative incremental contribution; verified CPA/CAC/ROAS"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A01-BUDGET-LIMITED",
+      "account_id": "A01",
+      "title": "Investigate lost impression share without raising spend",
+      "owner": "Ecommerce lead",
+      "due_day": 45,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": "Recent eligible impression metrics",
+        "criterion": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+        "forecast": null,
+        "metric": "Lost budget impression share"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A01-BUDGET-DECISION"
+      ]
+    },
+    {
+      "recommendation_id": "A01-LIFT-PLAN",
+      "account_id": "A01",
+      "title": "Design incrementality holdout",
+      "owner": "Measurement and Search/Shopping specialists",
+      "due_day": 60,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": "Click-derived planning proxy only",
+        "criterion": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+        "experiment_id": "A01-L",
+        "forecast": null,
+        "metric": "Verified first-time completed business outcome per assigned eligible unit"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A01-BUDGET-DECISION"
+      ]
+    },
+    {
+      "recommendation_id": "A01-MOBILE-FUNNEL",
+      "account_id": "A01",
+      "title": "Rising CPA / weak conversion funnel",
+      "owner": "Ecommerce lead",
+      "due_day": 30,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+        "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+        "criterion": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+        "experiment_id": "A01-R",
+        "experiment_link_status": "Linked proposal only; not executed",
+        "forecast": null,
+        "metric": "Rising CPA / weak conversion funnel",
+        "numeric_acceptance_target": {
+          "current": 0.030741609737759745,
+          "direction": "at_least",
+          "metric": "cvr",
+          "target": 0.035352851198423706,
+          "unit": "fraction"
+        }
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A02-ADOPTION-M",
+      "account_id": "A02",
+      "title": "Improve adoption depth: Shopping",
+      "owner": "CEO",
+      "due_day": 45,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": {
+          "cac": 697.9593554593555,
+          "contribution_after_ads": 701953.0,
+          "cpa": 492.8026829682459,
+          "lost_budget_share": 0.1444788449901863,
+          "net_roas": 1.7248282717948806,
+          "new_customers": 4158.0,
+          "outcomes": 5889.0,
+          "spend": 2902115.0,
+          "tracking_gap": 0.0
+        },
+        "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+        "forecast": null,
+        "metric": [
+          "feed approval",
+          "net ROAS",
+          "verified CPA",
+          "new customer share"
+        ]
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A02-BUDGET-DECISION",
+        "A02-FEED-QUALITY",
+        "A02-BRAND-COST"
+      ]
+    },
+    {
+      "recommendation_id": "A02-ADOPTION-X",
+      "account_id": "A02",
+      "title": "Evaluate YouTube",
+      "owner": "Merchant Center and Search specialists",
+      "due_day": 60,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": null,
+        "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+        "forecast": null,
+        "metric": [
+          "qualified reach",
+          "frequency",
+          "view rate",
+          "brand/search lift if eligible",
+          "incremental conversions if tested"
+        ]
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A02-BUDGET-DECISION",
+        "A02-FEED-QUALITY",
+        "A02-BRAND-COST"
+      ]
+    },
+    {
+      "recommendation_id": "A02-BRAND-COST",
+      "account_id": "A02",
+      "title": "Rising CPA / keyword cost pressure",
+      "owner": "Growth lead / catalog lead",
+      "due_day": 30,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+        "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+        "criterion": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+        "experiment_id": null,
+        "experiment_link_status": "Separate diagnostic or proposed test required",
+        "forecast": null,
+        "metric": "Rising CPA / keyword cost pressure",
+        "numeric_acceptance_target": {
+          "current": 18.65903842347197,
+          "direction": "at_most",
+          "metric": "CPC",
+          "target": 16.79313458112477,
+          "unit": "INR"
+        }
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A02-BUDGET-DECISION",
+      "account_id": "A02",
+      "title": "Protect advertiser economics before expansion",
+      "owner": "CEO / finance lead (validate)",
+      "due_day": 7,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Economic buyer + client measurement owner",
+        "baseline": -10819385.765582763,
+        "baseline_unit": "INR; hypothetical next quarter",
+        "criterion": "Nonnegative conservative hypothetical incremental contribution AND efficiency targets AND strict growth feasibility AND measured test evidence before commercial review",
+        "forecast": null,
+        "metric": "Conservative incremental contribution; verified CPA/CAC/ROAS"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A02-FEED-QUALITY",
+      "account_id": "A02",
+      "title": "Poor product-feed quality",
+      "owner": "Growth lead / catalog lead",
+      "due_day": 30,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+        "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+        "criterion": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+        "experiment_id": "A02-R",
+        "experiment_link_status": "Linked proposal only; not executed",
+        "forecast": null,
+        "metric": "Poor product-feed quality",
+        "numeric_acceptance_target": {
+          "current": 0.744,
+          "direction": "at_least",
+          "metric": "Mean row feed approval (unweighted; item counts unavailable)",
+          "target": 0.95,
+          "unit": "fraction"
+        }
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A02-LIFT-PLAN",
+      "account_id": "A02",
+      "title": "Design incrementality holdout",
+      "owner": "Merchant Center and Search specialists",
+      "due_day": 60,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": "Click-derived planning proxy only",
+        "criterion": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+        "experiment_id": "A02-L",
+        "forecast": null,
+        "metric": "Verified first-time completed business outcome per assigned eligible unit"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A02-BUDGET-DECISION"
+      ]
+    },
+    {
+      "recommendation_id": "A03-ADOPTION-M",
+      "account_id": "A03",
+      "title": "Improve adoption depth: Search",
+      "owner": "Marketing head",
+      "due_day": 45,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": {
+          "cac": 1618.7595552466992,
+          "contribution_after_ads": 993051.3999999999,
+          "cpa": 969.7731057452123,
+          "lost_budget_share": 0.13892429469256817,
+          "net_roas": 2.037590018008968,
+          "new_customers": 1439.0,
+          "outcomes": 2402.0,
+          "spend": 2329395.0,
+          "tracking_gap": 0.0
+        },
+        "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+        "forecast": null,
+        "metric": [
+          "verified CPA",
+          "new-customer CAC",
+          "net ROAS",
+          "eligible Search impression share"
+        ]
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A03-BUDGET-DECISION",
+        "A03-TRACKING-GAP",
+        "A03-TARGETING-RISK"
+      ]
+    },
+    {
+      "recommendation_id": "A03-ADOPTION-X",
+      "account_id": "A03",
+      "title": "Evaluate GA4 / conversion measurement",
+      "owner": "Measurement and Search specialists",
+      "due_day": 60,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": null,
+        "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+        "forecast": null,
+        "metric": [
+          "matched conversion gap",
+          "event completeness",
+          "value reconciliation",
+          "deduplicated business outcomes"
+        ]
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A03-BUDGET-DECISION",
+        "A03-TRACKING-GAP",
+        "A03-TARGETING-RISK"
+      ]
+    },
+    {
+      "recommendation_id": "A03-BUDGET-DECISION",
+      "account_id": "A03",
+      "title": "Protect advertiser economics before expansion",
+      "owner": "COO",
+      "due_day": 7,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Economic buyer + client measurement owner",
+        "baseline": -6535603.381489828,
+        "baseline_unit": "INR; hypothetical next quarter",
+        "criterion": "Nonnegative conservative hypothetical incremental contribution AND efficiency targets AND strict growth feasibility AND measured test evidence before commercial review",
+        "forecast": null,
+        "metric": "Conservative incremental contribution; verified CPA/CAC/ROAS"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A03-LIFT-PLAN",
+      "account_id": "A03",
+      "title": "Design incrementality holdout",
+      "owner": "Measurement and Search specialists",
+      "due_day": 60,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": "Click-derived planning proxy only",
+        "criterion": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+        "experiment_id": "A03-L",
+        "forecast": null,
+        "metric": "Verified first-time completed business outcome per assigned eligible unit"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A03-BUDGET-DECISION",
+        "A03-TRACKING-GAP"
+      ]
+    },
+    {
+      "recommendation_id": "A03-TARGETING-RISK",
+      "account_id": "A03",
+      "title": "Falling conversion volume",
+      "owner": "Analytics lead / CRM operations",
+      "due_day": 30,
+      "status": "PLAN_DRAFTED",
+      "revision": 2,
+      "expected_outcome": {
+        "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+        "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+        "criterion": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+        "experiment_id": "A03-R",
+        "experiment_link_status": "Linked proposal only; not executed",
+        "forecast": null,
+        "metric": "Falling conversion volume",
+        "numeric_acceptance_target": {
+          "current": 0.030814699413489736,
+          "direction": "at_least",
+          "metric": "cvr",
+          "target": 0.03543690432551319,
+          "unit": "fraction"
+        }
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A03-TRACKING-GAP"
+      ]
+    },
+    {
+      "recommendation_id": "A03-TRACKING-GAP",
+      "account_id": "A03",
+      "title": "Conversion tracking discrepancies",
+      "owner": "Measurement and Search specialists",
+      "due_day": 7,
+      "status": "REVIEWED",
+      "revision": 1,
+      "expected_outcome": {
+        "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+        "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+        "criterion": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+        "experiment_id": null,
+        "experiment_link_status": "Separate diagnostic or proposed test required",
+        "forecast": null,
+        "metric": "Conversion tracking discrepancies",
+        "numeric_acceptance_target": {
+          "current": 0.2402069475240207,
+          "direction": "at_most",
+          "metric": "Absolute reported vs verified conversion gap in affected campaigns",
+          "target": 0.05,
+          "unit": "fraction"
+        }
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A04-ADOPTION-M",
+      "account_id": "A04",
+      "title": "Improve adoption depth: Demand Gen",
+      "owner": "CEO",
+      "due_day": 45,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": {
+          "cac": 1727.738137082601,
+          "contribution_after_ads": 54773.0,
+          "cpa": 1727.738137082601,
+          "lost_budget_share": null,
+          "net_roas": 1.3890993944560124,
+          "new_customers": 569.0,
+          "outcomes": 569.0,
+          "spend": 983083.0,
+          "tracking_gap": 0.0
+        },
+        "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+        "forecast": null,
+        "metric": [
+          "new-customer CAC",
+          "verified qualified outcomes",
+          "incremental conversions if tested",
+          "creative engagement"
+        ]
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A04-BUDGET-DECISION",
+        "A04-CREATIVE-FATIGUE",
+        "A04-TRIAL-CONVERSION"
+      ]
+    },
+    {
+      "recommendation_id": "A04-ADOPTION-X",
+      "account_id": "A04",
+      "title": "Evaluate GA4 / conversion measurement",
+      "owner": "YouTube, Demand Gen and measurement specialists",
+      "due_day": 60,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": null,
+        "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+        "forecast": null,
+        "metric": [
+          "matched conversion gap",
+          "event completeness",
+          "value reconciliation",
+          "deduplicated business outcomes"
+        ]
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A04-BUDGET-DECISION",
+        "A04-CREATIVE-FATIGUE",
+        "A04-TRIAL-CONVERSION"
+      ]
+    },
+    {
+      "recommendation_id": "A04-BUDGET-DECISION",
+      "account_id": "A04",
+      "title": "Protect advertiser economics before expansion",
+      "owner": "Finance lead",
+      "due_day": 7,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Economic buyer + client measurement owner",
+        "baseline": -6887528.4994559875,
+        "baseline_unit": "INR; hypothetical next quarter",
+        "criterion": "Nonnegative conservative hypothetical incremental contribution AND efficiency targets AND strict growth feasibility AND measured test evidence before commercial review",
+        "forecast": null,
+        "metric": "Conservative incremental contribution; verified CPA/CAC/ROAS"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A04-CREATIVE-FATIGUE",
+      "account_id": "A04",
+      "title": "Creative fatigue",
+      "owner": "Product / trial activation lead",
+      "due_day": 30,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+        "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+        "criterion": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+        "experiment_id": null,
+        "experiment_link_status": "Separate diagnostic or proposed test required",
+        "forecast": null,
+        "metric": "Creative fatigue",
+        "numeric_acceptance_target": {
+          "current": 0.006551039831481058,
+          "direction": "at_least",
+          "metric": "ctr",
+          "target": 0.007533695806203216,
+          "unit": "fraction"
+        }
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    },
+    {
+      "recommendation_id": "A04-LIFT-PLAN",
+      "account_id": "A04",
+      "title": "Design incrementality holdout",
+      "owner": "YouTube, Demand Gen and measurement specialists",
+      "due_day": 60,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "baseline": "Click-derived planning proxy only",
+        "criterion": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+        "experiment_id": "A04-L",
+        "forecast": null,
+        "metric": "Verified first-time completed business outcome per assigned eligible unit"
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": [
+        "A04-BUDGET-DECISION"
+      ]
+    },
+    {
+      "recommendation_id": "A04-TRIAL-CONVERSION",
+      "account_id": "A04",
+      "title": "Declining customer acquisition",
+      "owner": "Product / trial activation lead",
+      "due_day": 30,
+      "status": "PROPOSED",
+      "revision": 0,
+      "expected_outcome": {
+        "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+        "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+        "criterion": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+        "experiment_id": "A04-R",
+        "experiment_link_status": "Linked proposal only; not executed",
+        "forecast": null,
+        "metric": "Declining customer acquisition",
+        "numeric_acceptance_target": {
+          "current": 0.09339829175788597,
+          "direction": "at_least",
+          "metric": "intent_completion",
+          "target": 0.10740803552156886,
+          "unit": "fraction"
+        }
+      },
+      "actual_outcome": null,
+      "spend_authorized": false,
+      "dependencies": []
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "recommendation_id": "A03-TRACKING-GAP",
+      "revision": 1,
+      "from_status": "PROPOSED",
+      "to_status": "REVIEWED",
+      "actor_label": "Synthetic portfolio reviewer",
+      "evidence_note": "Reviewed synthetic discrepancy; real CRM data and consent not available.",
+      "created_at_utc": "2026-12-29T11:50:26.595748+00:00",
+      "previous_hash": "5e2deb4b7e02f5b6defc2104161b424a1ccc0c240b834f9c0692fc18a20532ab",
+      "event_hash": "5a6092d1f8d2c2d4c3522554723f636076c24b1597cbe3d14c68a69553b0dab3"
+    },
+    {
+      "id": 2,
+      "recommendation_id": "A03-TARGETING-RISK",
+      "revision": 1,
+      "from_status": "PROPOSED",
+      "to_status": "REVIEWED",
+      "actor_label": "Synthetic portfolio reviewer",
+      "evidence_note": "Reviewed simulated booking conversion decline; no customer approval.",
+      "created_at_utc": "2026-12-29T11:50:26.600283+00:00",
+      "previous_hash": "8db8fc6a8f6c910bc0c024d6f547e4468e139da558f4fcabb71f87fbf32ce97f",
+      "event_hash": "51c6fe9c8d3ee625b313b595ceced462b818536e9c5eb568cbd3ec4451b75106"
+    },
+    {
+      "id": 3,
+      "recommendation_id": "A03-TARGETING-RISK",
+      "revision": 2,
+      "from_status": "REVIEWED",
+      "to_status": "PLAN_DRAFTED",
+      "actor_label": "Synthetic portfolio reviewer",
+      "evidence_note": "Drafted serviceability evidence checklist only; measurement gate remains unverified.",
+      "created_at_utc": "2026-12-29T11:50:26.603178+00:00",
+      "previous_hash": "51c6fe9c8d3ee625b313b595ceced462b818536e9c5eb568cbd3ec4451b75106",
+      "event_hash": "4924bc10a067cb83628a64fdf7eb2f8144abce4922f11e4b124ff7e1a1bd6f07"
+    }
+  ],
+  "simulation_only": true,
+  "notes": "REVIEWED/DRAFTED/CHECKED are local planning statuses; no implementation, test execution or client approval asserted. Actor labels are unauthenticated."
+}

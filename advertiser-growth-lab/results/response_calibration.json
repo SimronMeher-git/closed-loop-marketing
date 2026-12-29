@@ -1,0 +1,1198 @@
+[
+  {
+    "campaign_id": "A01-C01",
+    "assumed_prior_curvature": 1.35,
+    "fixture_true_curvature": 1.1954106443669927,
+    "fit_curvature": 1.1880112938070155,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.48735594677555233
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7513910597317907
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.913752518739796
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0561625031755042
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1837271584435407
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.6046116938630928,
+        "predicted_ratio": 0.5956780501679719
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8425715901251793,
+        "predicted_ratio": 0.8483615800827322
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.0918249496736894,
+        "predicted_ratio": 1.1126737018343411
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.1908506162981216,
+        "predicted_ratio": 1.1963949849496656
+      }
+    ],
+    "holdout_mape": 0.011349693682823406,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A01-C02",
+    "assumed_prior_curvature": 0.8,
+    "fixture_true_curvature": 0.8256692361575159,
+    "fit_curvature": 0.8650904884538504,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.45020915645395565
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6847198542477984
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9027237505531887
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.08392251075487
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2048666003927448
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5533728984032312,
+        "predicted_ratio": 0.5569433942407394
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8037916587589348,
+        "predicted_ratio": 0.8244349264821239
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1624292890890575,
+        "predicted_ratio": 1.141420417920286
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2371430706401645,
+        "predicted_ratio": 1.2553367806911075
+      }
+    ],
+    "holdout_mape": 0.016228519840681313,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A01-C03",
+    "assumed_prior_curvature": 0.7,
+    "fixture_true_curvature": 0.7132484935411861,
+    "fit_curvature": 0.6848883362982485,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.44344120486376565
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6637801214293078
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8774329610001925
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.077384901397269
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2466886734904306
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5508750517753996,
+        "predicted_ratio": 0.5348988744419028
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8335648491898616,
+        "predicted_ratio": 0.8101222959375594
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1395098355569433,
+        "predicted_ratio": 1.1599974884649897
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2780088310701547,
+        "predicted_ratio": 1.294816878880024
+      }
+    ],
+    "holdout_mape": 0.02206395165287568,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A01-C04",
+    "assumed_prior_curvature": 0.85,
+    "fixture_true_curvature": 0.9050444989269458,
+    "fit_curvature": 0.97389613877547,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.4524035089409834
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6988029833489018
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9062854923317379
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0925761932752374
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1748388679640251
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5533311159010464,
+        "predicted_ratio": 0.5701200781613446
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8110209021122399,
+        "predicted_ratio": 0.8327471674891177
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1039124266042493,
+        "predicted_ratio": 1.1311094669667943
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2789621292714455,
+        "predicted_ratio": 1.2338861558291394
+      }
+    ],
+    "holdout_mape": 0.02925288544558845,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A01-C05",
+    "assumed_prior_curvature": 0.55,
+    "fixture_true_curvature": 0.577234741588914,
+    "fit_curvature": 0.713084049912954,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.4250422235101569
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6711574379920301
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8858504292300865
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0767259768067887
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2315179550606254
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.534489342571157,
+        "predicted_ratio": 0.5383637356019225
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.7963575118330611,
+        "predicted_ratio": 0.8124059606724914
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1628663915218884,
+        "predicted_ratio": 1.1569628652469042
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.3257768850455638,
+        "predicted_ratio": 1.288296148302369
+      }
+    ],
+    "holdout_mape": 0.015187141626479333,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A01-C06",
+    "assumed_prior_curvature": 0.5,
+    "fixture_true_curvature": 0.41326303999386504,
+    "fit_curvature": 0.4072334375234109,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.39859529167520136
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.653799241438497
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8536409352306291
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1021810887264363
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.3025200109957398
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5137987817801521,
+        "predicted_ratio": 0.5005638769928014
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8032411088049858,
+        "predicted_ratio": 0.7867895348465266
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1697864132355835,
+        "predicted_ratio": 1.1925722518882458
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.3746862933229664,
+        "predicted_ratio": 1.3665040153718815
+      }
+    ],
+    "holdout_mape": 0.017917788058350332,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A02-C01",
+    "assumed_prior_curvature": 1.35,
+    "fixture_true_curvature": 1.6198983041227493,
+    "fit_curvature": 1.5695052135391472,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.5326203292025715
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7720320921123974
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9290956798283436
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0787243130833428
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1131341208400582
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.645882053931185,
+        "predicted_ratio": 0.6396678466651059
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.87639118525358,
+        "predicted_ratio": 0.8736959636425047
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.0682138857474475,
+        "predicted_ratio": 1.0853120477232392
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.1175228045847458,
+        "predicted_ratio": 1.1429360611485264
+      }
+    ],
+    "holdout_mape": 0.012860912684441388,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A02-C02",
+    "assumed_prior_curvature": 0.8,
+    "fixture_true_curvature": 0.8927092660830902,
+    "fit_curvature": 0.8451760020950002,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.44903064789308333
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7167784408777185
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8824514230514503
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1035283151244717
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.219324033398535
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5562737893587362,
+        "predicted_ratio": 0.5545198390016791
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8486206668790344,
+        "predicted_ratio": 0.822886424918978
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1440230031712242,
+        "predicted_ratio": 1.1433798200538319
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2349867742135787,
+        "predicted_ratio": 1.2594509500576438
+      }
+    ],
+    "holdout_mape": 0.013462323902757086,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A02-C03",
+    "assumed_prior_curvature": 0.7,
+    "fixture_true_curvature": 0.5838975538271797,
+    "fit_curvature": 0.582744010444968,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.41273577433661673
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6734048893893446
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8822362745073918
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1063674350493826
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2620725960003376
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5352332432124048,
+        "predicted_ratio": 0.5223072734780159
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.7921733253336676,
+        "predicted_ratio": 0.8017148138919329
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1833108021758099,
+        "predicted_ratio": 1.1714034827998858
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.3457224017228646,
+        "predicted_ratio": 1.319569639296917
+      }
+    ],
+    "holdout_mape": 0.01642289262707566,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A02-C04",
+    "assumed_prior_curvature": 0.85,
+    "fixture_true_curvature": 1.0012013066529661,
+    "fit_curvature": 1.1170151787478668,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.46121655581286247
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7277363083612879
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9258189587032538
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0626799244998797
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1688770161081947
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5614317527716041,
+        "predicted_ratio": 0.587263719111344
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8142396577573128,
+        "predicted_ratio": 0.8432943759833245
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1345075777847349,
+        "predicted_ratio": 1.1185239730546992
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.229021530677407,
+        "predicted_ratio": 1.208169333754556
+      }
+    ],
+    "holdout_mape": 0.02818730311521285,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A02-C05",
+    "assumed_prior_curvature": 0.55,
+    "fixture_true_curvature": 0.6125659600072673,
+    "fit_curvature": 0.594808069145261,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.4176088023906962
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6785673901690732
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8875203008376483
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1265058556155314
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2582620241336469
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5246731406989932,
+        "predicted_ratio": 0.5237973506570633
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8260737286848499,
+        "predicted_ratio": 0.8027186739510682
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1610474169240241,
+        "predicted_ratio": 1.1700221535850848
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.3434468000797604,
+        "predicted_ratio": 1.3165516467137965
+      }
+    ],
+    "holdout_mape": 0.014422737280509782,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A02-C06",
+    "assumed_prior_curvature": 0.9,
+    "fixture_true_curvature": 1.0751017244889367,
+    "fit_curvature": 1.1072030596128966,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.46783856955334685
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7221406215400414
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9214204112020633
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1009608155036152
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.158400036667625
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5831996990681084,
+        "predicted_ratio": 0.5860958894046497
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.861418225482171,
+        "predicted_ratio": 0.8425854204665676
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1534111843771777,
+        "predicted_ratio": 1.1193526067855704
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2271637043036017,
+        "predicted_ratio": 1.2098464148479018
+      }
+    ],
+    "holdout_mape": 0.017617198829327062,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A03-C01",
+    "assumed_prior_curvature": 1.35,
+    "fixture_true_curvature": 1.224802702673407,
+    "fit_curvature": 1.1952582346305307,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.48304536923810937
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7281214815985112
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9356238300887445
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0634026395435394
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1638276432341286
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5951641374013649,
+        "predicted_ratio": 0.5965333281027763
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8625675484815595,
+        "predicted_ratio": 0.8488726268009905
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1016956831496862,
+        "predicted_ratio": 1.1120907099434447
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.1707330678009735,
+        "predicted_ratio": 1.1952280462821128
+      }
+    ],
+    "holdout_mape": 0.012133925483600577,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A03-C02",
+    "assumed_prior_curvature": 0.8,
+    "fixture_true_curvature": 0.6590477788008957,
+    "fit_curvature": 0.6498467582279259,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.4165153648193083
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6739046933786834
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8654023838333617
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1055879174974352
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2352869712066186
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5421567767928603,
+        "predicted_ratio": 0.5305858177302337
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.7921672544989176,
+        "predicted_ratio": 0.807261658126326
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1322534671934246,
+        "predicted_ratio": 1.163836968342597
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.337474253780716,
+        "predicted_ratio": 1.3031063629775603
+      }
+    ],
+    "holdout_mape": 0.023496878370333322,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A03-C03",
+    "assumed_prior_curvature": 0.85,
+    "fixture_true_curvature": 0.7379107189548877,
+    "fit_curvature": 0.8107129227328977,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.43411589112519305
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6802705715120203
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8691090489256528
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0727253895765152
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2038696636602264
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5308741075200044,
+        "predicted_ratio": 0.5503177820860328
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8218974230705368,
+        "predicted_ratio": 0.8201870049517935
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1608723384605872,
+        "predicted_ratio": 1.1468246714576755
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2820549345433006,
+        "predicted_ratio": 1.2667130262613697
+      }
+    ],
+    "holdout_mape": 0.015693611341208658,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A03-C04",
+    "assumed_prior_curvature": 0.55,
+    "fixture_true_curvature": 0.5735355144734119,
+    "fit_curvature": 0.5195989859387308,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.40580482542872603
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6490887759405463
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8651302992519395
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1161284341977216
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2597359788113947
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5274103677329787,
+        "predicted_ratio": 0.5144972214329632
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.7960051174568756,
+        "predicted_ratio": 0.7964136609078385
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1508862895232024,
+        "predicted_ratio": 1.178786157196981
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2971476902871748,
+        "predicted_ratio": 1.335793204662939
+      }
+    ],
+    "holdout_mape": 0.019758014656750648,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A03-C05",
+    "assumed_prior_curvature": 0.9,
+    "fixture_true_curvature": 1.0321628034803283,
+    "fit_curvature": 1.0498258237238514,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.459981273753042
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7356112792871647
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9171655290387908
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1039196221254515
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1796870860463706
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5850230264083751,
+        "predicted_ratio": 0.5792441062531422
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8357520398237547,
+        "predicted_ratio": 0.838397921160095
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.092973097240876,
+        "predicted_ratio": 1.1242978316880656
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2096168058871806,
+        "predicted_ratio": 1.2199027340090345
+      }
+    ],
+    "holdout_mape": 0.01255188770373644,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A04-C01",
+    "assumed_prior_curvature": 1.35,
+    "fixture_true_curvature": 1.4007395924151889,
+    "fit_curvature": 1.3072728981331896,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.5014306691489221
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7459544804041192
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9109631317016299
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0568109615608323
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1501470905536058
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.6306682670311075,
+        "predicted_ratio": 0.6096629723412226
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8665542353021845,
+        "predicted_ratio": 0.8566254113964922
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.0759384707230448,
+        "predicted_ratio": 1.1034038795853391
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.1466348478171564,
+        "predicted_ratio": 1.177980291050193
+      }
+    ],
+    "holdout_mape": 0.02440701584078736,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A04-C02",
+    "assumed_prior_curvature": 0.8,
+    "fixture_true_curvature": 0.7000064594232814,
+    "fit_curvature": 0.6561735385294902,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.43689277091840184
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6966885944807977
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9052106167501766
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1106889760157335
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2693391600355803
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5382518772778991,
+        "predicted_ratio": 0.531365086398808
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8174392093827322,
+        "predicted_ratio": 0.8077799848952276
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1660335625960088,
+        "predicted_ratio": 1.1631381264246938
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.3193919456462635,
+        "predicted_ratio": 1.3015943026915255
+      }
+    ],
+    "holdout_mape": 0.010145901695254998,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A04-C03",
+    "assumed_prior_curvature": 0.85,
+    "fixture_true_curvature": 1.0134009448721508,
+    "fit_curvature": 1.107048408732608,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.4610485773005852
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7244709322274092
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9147685917982751
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0765096162965306
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1610866840302996
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5807824439530088,
+        "predicted_ratio": 0.586077473695803
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8274545156109057,
+        "predicted_ratio": 0.8425742297193269
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1217982228578482,
+        "predicted_ratio": 1.119365706585848
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2502926604507885,
+        "predicted_ratio": 1.209872946177789
+      }
+    ],
+    "holdout_mape": 0.015471558758544323,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A04-C04",
+    "assumed_prior_curvature": 0.55,
+    "fixture_true_curvature": 0.6554260186395874,
+    "fit_curvature": 0.6605578151787057,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.428695917926444
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6581368261399526
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.880671271997282
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.1025351043118392
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.2349956953585914
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5466904379492555,
+        "predicted_ratio": 0.5319049594740276
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.7941273497810029,
+        "predicted_ratio": 0.8081386965885258
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1967050335654053,
+        "predicted_ratio": 1.1626553067392595
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.3264917593441834,
+        "predicted_ratio": 1.3005504859130521
+      }
+    ],
+    "holdout_mape": 0.023174583503467804,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A04-C05",
+    "assumed_prior_curvature": 0.5,
+    "fixture_true_curvature": 0.5215862999441857,
+    "fit_curvature": 0.5521843083136144,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.4200929570500217
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.6415338995992709
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.8862741516397897
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0967005411187767
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.263899554902762
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5295164516179781,
+        "predicted_ratio": 0.5185296696263793
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8158841284817522,
+        "predicted_ratio": 0.7991590398193842
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.159033598003021,
+        "predicted_ratio": 1.1749442365572855
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.3523674418105938,
+        "predicted_ratio": 1.3273309104563153
+      }
+    ],
+    "holdout_mape": 0.018372166963885748,
+    "real_experiment": false
+  },
+  {
+    "campaign_id": "A04-C06",
+    "assumed_prior_curvature": 0.9,
+    "fixture_true_curvature": 1.0232247921653466,
+    "fit_curvature": 1.0798733715248106,
+    "train": [
+      {
+        "multiplier": 0.35,
+        "outcome_ratio": 0.4598159735890364
+      },
+      {
+        "multiplier": 0.6,
+        "outcome_ratio": 0.7038172707819704
+      },
+      {
+        "multiplier": 0.85,
+        "outcome_ratio": 0.9078467202365331
+      },
+      {
+        "multiplier": 1.15,
+        "outcome_ratio": 1.0520590953562303
+      },
+      {
+        "multiplier": 1.4,
+        "outcome_ratio": 1.1610503636465606
+      }
+    ],
+    "holdout": [
+      {
+        "multiplier": 0.45,
+        "outcome_ratio": 0.5681515937589755,
+        "predicted_ratio": 0.5828370681291514
+      },
+      {
+        "multiplier": 0.75,
+        "outcome_ratio": 0.8586854231610068,
+        "predicted_ratio": 0.8405997456145291
+      },
+      {
+        "multiplier": 1.25,
+        "outcome_ratio": 1.1275100865698175,
+        "predicted_ratio": 1.1216867377804858
+      },
+      {
+        "multiplier": 1.5,
+        "outcome_ratio": 1.2325587983762216,
+        "predicted_ratio": 1.214582838911215
+      }
+    ],
+    "holdout_mape": 0.016664727522792584,
+    "real_experiment": false
+  }
+]

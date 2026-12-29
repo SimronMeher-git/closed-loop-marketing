@@ -1,0 +1,104 @@
+{
+  "overall": {
+    "tp": 172,
+    "fp": 0,
+    "fn": 4,
+    "precision": 1.0,
+    "recall": 0.9772727272727273,
+    "f1": 0.9885057471264368
+  },
+  "by_rule": {
+    "brand_cost": {
+      "tp": 8,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8888888888888888
+    },
+    "budget_limited": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "creative_fatigue": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "feed_quality": {
+      "tp": 14,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "mobile_funnel": {
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "targeting_risk": {
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "tracking_gap": {
+      "tp": 12,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "trial_conversion": {
+      "tp": 58,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.9666666666666667,
+      "f1": 0.9830508474576272
+    }
+  },
+  "false_positives": [],
+  "false_negatives": [
+    [
+      "A02-C01",
+      9,
+      "mobile",
+      "brand_cost"
+    ],
+    [
+      "A02-C01",
+      12,
+      "mobile",
+      "brand_cost"
+    ],
+    [
+      "A04-C01",
+      10,
+      "mobile",
+      "trial_conversion"
+    ],
+    [
+      "A04-C01",
+      13,
+      "desktop",
+      "trial_conversion"
+    ]
+  ],
+  "limitation": "Synthetic fixture match, not a real-world accuracy estimate or independent held-out validation; hypotheses require corroboration."
+}

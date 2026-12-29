@@ -1,0 +1,2234 @@
+[
+  {
+    "account_id": "A01",
+    "product": "Search",
+    "state": "FIX_FIRST",
+    "reason": "Mobile conversion deterioration is detected on this product.",
+    "action": "Audit mobile funnel and test recovery; do not scale through degraded landing/checkout experience.",
+    "blockers": [
+      "mobile funnel repair required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A01-C01",
+        "A01-C02"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 2213246.0,
+        "outcomes": 3865.0,
+        "new_customers": 1654.0,
+        "cpa": 572.6380336351875,
+        "cac": 1338.1172914147521,
+        "net_roas": 3.8418684592675194,
+        "contribution_after_ads": 2718494.0,
+        "lost_budget_share": 0.2862962608342794,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "mobile_funnel": 8,
+        "budget_limited": 8
+      },
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Demand capture / conversion",
+    "fit": "Reach users actively looking for a product or service; separate brand and nonbrand intent.",
+    "problem": "Capture commercially valuable existing demand.",
+    "measurement": "Google Ads final conversion with value; match CRM and GA4; segment brand/nonbrand and search terms.",
+    "kpis": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "risks": "Branded attribution may capture existing demand; broad targeting needs query review and reliable bidding signals.",
+    "gates": "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "Shopping",
+    "state": "FIX_FIRST",
+    "reason": "Mobile conversion deterioration is detected on this product.",
+    "action": "Audit mobile funnel and test recovery; do not scale through degraded landing/checkout experience.",
+    "blockers": [
+      "mobile funnel repair required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A01-C03"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 1334827.0,
+        "outcomes": 1942.0,
+        "new_customers": 1304.0,
+        "cpa": 687.3465499485067,
+        "cac": 1023.6403374233129,
+        "net_roas": 3.200714399693743,
+        "contribution_after_ads": 1143165.0,
+        "lost_budget_share": 0.1413547926080953,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "mobile_funnel": 4
+      },
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Product discovery / conversion",
+    "fit": "Product-led ads from Merchant Center catalog; compare Standard Shopping versus feed-backed PMax.",
+    "problem": "Expose eligible retail inventory to high-intent shoppers.",
+    "measurement": "Item-level eligibility and purchase value; reconcile retailer net revenue, returns and marketplace commission.",
+    "kpis": [
+      "feed approval",
+      "net ROAS",
+      "verified CPA",
+      "new customer share"
+    ],
+    "risks": "Disapprovals, inaccurate price/availability, overlapping PMax inventory, GMV mistaken for net revenue.",
+    "gates": "Eligible physical catalog, Merchant Center link and approved item data; feed quality checked before expansion.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/2454022"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "Performance Max",
+    "state": "FIX_FIRST",
+    "reason": "Mobile conversion deterioration is detected on this product.",
+    "action": "Audit mobile funnel and test recovery; do not scale through degraded landing/checkout experience.",
+    "blockers": [
+      "mobile funnel repair required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A01-C04"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 1712199.0,
+        "outcomes": 2271.0,
+        "new_customers": 1460.0,
+        "cpa": 753.9405548216645,
+        "cac": 1172.7390410958903,
+        "net_roas": 2.918001937858859,
+        "contribution_after_ads": 1185597.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "mobile_funnel": 4
+      },
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Cross-inventory conversion / value",
+    "fit": "Goal-based campaign across Google Ads inventory, complementing keyword Search.",
+    "problem": "Find additional profitable conversion opportunities beyond a single campaign type.",
+    "measurement": "Primary final conversion and trustworthy business value; separate new buyers; test incremental effect.",
+    "kpis": [
+      "net ROAS",
+      "verified CPA",
+      "new-customer CAC",
+      "incremental contribution if tested"
+    ],
+    "risks": "Overlapping inventory, brand capture, learning shifts, poor assets or incorrect value signals. Audience signals guide learning rather than narrow targeting.",
+    "gates": "Reliable conversion/value signals, assets, catalog when used, brand controls and approved test plan. No scale on unresolved tracking/feed risk.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/10724817",
+      "https://support.google.com/google-ads/answer/14587068"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "YouTube",
+    "state": "HOLD",
+    "reason": "Recent attributed efficiency or contribution misses at least one account threshold; awareness metrics may also be missing.",
+    "action": "Investigate goal-appropriate KPIs, profitability and attribution; no incremental spend recommendation.",
+    "blockers": [
+      "efficiency or contribution gate not met"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A01-C06"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 360393.0,
+        "outcomes": 177.0,
+        "new_customers": 159.0,
+        "cpa": 2036.1186440677966,
+        "cac": 2266.622641509434,
+        "net_roas": 1.0804871348777585,
+        "contribution_after_ads": -134541.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Awareness / consideration",
+    "fit": "Video campaigns for reach, views and awareness on YouTube and eligible video partners; use goal-appropriate formats.",
+    "problem": "Create demand where search alone cannot expand opportunity.",
+    "measurement": "Reach/frequency, video engagement, planned lift study if eligible; monitor downstream verified CAC without treating views as sales.",
+    "kpis": [
+      "qualified reach",
+      "frequency",
+      "view rate",
+      "brand/search lift if eligible",
+      "incremental conversions if tested"
+    ],
+    "risks": "Creative fatigue, view-through attribution, insufficient lift study eligibility; overlapping PMax/Demand Gen video exposure.",
+    "gates": "Suitable creative, audience and brand-safety review; non-overlapping test design and agreed brand objective.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/6340491",
+      "https://support.google.com/google-ads/answer/16104408"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "Demand Gen",
+    "state": "HOLD",
+    "reason": "Recent attributed efficiency or contribution misses at least one account threshold; awareness metrics may also be missing.",
+    "action": "Investigate goal-appropriate KPIs, profitability and attribution; no incremental spend recommendation.",
+    "blockers": [
+      "efficiency or contribution gate not met"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A01-C05"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 482287.0,
+        "outcomes": 471.0,
+        "new_customers": 400.0,
+        "cpa": 1023.963906581741,
+        "cac": 1205.7175,
+        "net_roas": 2.148513229674447,
+        "contribution_after_ads": 118709.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Consideration / prospecting / action",
+    "fit": "Visual campaigns on eligible YouTube, Discover, Gmail and Google Display Network surfaces; Maps availability may vary.",
+    "problem": "Generate consideration and qualified new demand from visually engaging creative.",
+    "measurement": "Channel controls where available, creative and audience tests, downstream verified customer economics, lift study when eligible.",
+    "kpis": [
+      "new-customer CAC",
+      "verified qualified outcomes",
+      "incremental conversions if tested",
+      "creative engagement"
+    ],
+    "risks": "Inventory overlap with PMax, video and legacy Display; audience eligibility and creative variation; no universal channel availability.",
+    "gates": "Creative readiness, trustworthy outcome tracking, consent/policy where audience data used, bounded experiment.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/13695777",
+      "https://support.google.com/google-ads/answer/17051545"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "Display",
+    "state": "HOLD",
+    "reason": "Legacy Display strategy requires rollout/compatibility review; no new standalone Display launch is assumed.",
+    "action": "Check migration eligibility and controls; if eligible plan a measured migration to GDN on Demand Gen, avoiding duplicate budgets and active lift studies.",
+    "blockers": [
+      "live rollout and migration status unverified",
+      "audience consent and coverage unverified where applicable"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Awareness / re-engagement",
+    "fit": "GDN inventory for visual reach and eligible re-engagement; existing Display campaigns are in phased transition to Demand Gen.",
+    "problem": "Maintain contextual visual presence or re-engage eligible prospects.",
+    "measurement": "Placement, frequency, verified outcomes and controlled lift; reconcile overlapping Demand Gen/PMax inventory.",
+    "kpis": [
+      "qualified reach",
+      "frequency",
+      "verified CPA",
+      "incremental return if tested"
+    ],
+    "risks": "Migration is irreversible via migration tool; feature compatibility, ongoing lift studies and overlapping budgets. New standalone Display availability changes by rollout.",
+    "gates": "Check live migration eligibility, format/content controls and audience consent; do not assume new standalone Display campaign availability.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/15890515"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "Remarketing",
+    "state": "HOLD",
+    "reason": "Customer lifecycle opportunity exists, but consent, audience size and access have not been verified.",
+    "action": "Verify documented permissions, policy, audience eligibility and holdout design before any activation.",
+    "blockers": [
+      "consent unverified",
+      "audience size and policy eligibility unverified"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Re-engagement / retention",
+    "fit": "Audience tactic using eligible first-party data segments or approved Customer Match; not an independent campaign type.",
+    "problem": "Recover consideration or re-engage lapsed customers where repeat value justifies it.",
+    "measurement": "Separate audience and exclusions, consented data, holdout, compare incremental contribution and frequency; no duplicate spend line.",
+    "kpis": [
+      "incremental repeat purchase",
+      "incremental contribution",
+      "frequency",
+      "audience eligibility"
+    ],
+    "risks": "Sensitive categories, consent, data policies, minimum audience size, eligibility and overcrediting customers who would convert anyway.",
+    "gates": "Document policy compliance, permission/consent, eligible audience size and account access; no activation on unknown evidence.",
+    "sources": [
+      "https://support.google.com/adspolicy/answer/6299717",
+      "https://support.google.com/google-ads/answer/2472738",
+      "https://support.google.com/adspolicy/answer/143465"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "GA4 / conversion measurement",
+    "state": "DISCOVERY",
+    "reason": "Ledger baseline exists; actual tag configuration, conversion definitions and consent are unverified.",
+    "action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Measurement foundation",
+    "fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+    "problem": "Reliable conversion measurement for business decisions and bidding.",
+    "measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+    "kpis": [
+      "matched conversion gap",
+      "event completeness",
+      "value reconciliation",
+      "deduplicated business outcomes"
+    ],
+    "risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+    "gates": "Tag QA, policy/consent review, mapping and verified test conversion; remedy serious discrepancies before growth.",
+    "sources": [
+      "https://support.google.com/analytics/answer/9267568",
+      "https://support.google.com/analytics/answer/10632359",
+      "https://support.google.com/google-ads/answer/15713840"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "DV360",
+    "state": "DISCOVERY",
+    "reason": "No evidence of enterprise publisher/deal needs or multi-engine search complexity in this dataset.",
+    "action": "Qualify operational need, platform access, fees and ownership; retain Google Ads unless business case passes.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Enterprise programmatic media management",
+    "fit": "Unified programmatic inventory, line items, creative, audience and reporting when publisher/deal/control needs justify enterprise tooling.",
+    "problem": "Coordinate media planning and programmatic execution across teams and inventory.",
+    "measurement": "Inventory/deal-level reporting, reach and frequency, suitability, agreed measurement and incremental impact; include fees in economics.",
+    "kpis": [
+      "incremental reach",
+      "frequency",
+      "media plus platform cost",
+      "measured lift"
+    ],
+    "risks": "Commercial access, fees, agency capability, brand safety, operational complexity; not a separate duplicate budget channel.",
+    "gates": "Confirmed multi-publisher/deal requirements, commercials and operational owner; no use case proven from current Google-only data.",
+    "sources": [
+      "https://support.google.com/displayvideo/answer/9059464"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "SA360",
+    "state": "DISCOVERY",
+    "reason": "No evidence of enterprise publisher/deal needs or multi-engine search complexity in this dataset.",
+    "action": "Qualify operational need, platform access, fees and ownership; retain Google Ads unless business case passes.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "Enterprise search management",
+    "fit": "Manage supported search engines and campaign portfolios with unified reporting and automation.",
+    "problem": "Reduce cross-engine operational complexity and improve enterprise search coordination.",
+    "measurement": "Cross-engine conversion definitions, reporting and fee-inclusive economics; check feature and tracking support by engine/campaign type.",
+    "kpis": [
+      "cross-engine CPA",
+      "net ROAS",
+      "workflow time",
+      "fee-inclusive contribution"
+    ],
+    "risks": "Access, fees, tracking differences, supported feature limits, double-counting managed media; not an additional acquisition channel.",
+    "gates": "Confirmed multiple-engine or sufficiently complex account structure and financial case; existing single-engine data insufficient.",
+    "sources": [
+      "https://marketingplatform.google.com/about/search-ads-360/",
+      "https://support.google.com/sa360/answer/9158053",
+      "https://support.google.com/sa360/answer/9739075"
+    ]
+  },
+  {
+    "account_id": "A01",
+    "product": "NCA lifecycle goal",
+    "state": "HOLD",
+    "reason": "New-customer growth objective is explicit, but true customer identity, list/tag eligibility and consent remain unverified.",
+    "action": "Calibrate new customer value against contribution CLV; verify tagging and eligible mode before a controlled pilot.",
+    "blockers": [
+      "new customer identity/tag unverified",
+      "customer list/consent and mode eligibility unverified"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Acquire profitable first-time buyers; improve repeat purchase",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "account_cac": 1226.2310628892908,
+      "account_new_share": 0.5703644281457713,
+      "account_net_roas": 3.1455597225736005,
+      "target_cac": 1400.0,
+      "target_cpa": 950.0,
+      "target_net_roas": 2.3
+    },
+    "stage": "New customer acquisition / lifecycle bidding",
+    "fit": "Eligible customer acquisition goals may prioritise or focus on new customers depending on campaign and mode.",
+    "problem": "Avoid optimising acquisition spend entirely toward returning buyers.",
+    "measurement": "First-time buyer definition, eligible customer lists or tag parameter, actual new-customer CAC and horizon-matched contribution CLV.",
+    "kpis": [
+      "new-customer share",
+      "new-customer CAC",
+      "12-month contribution CLV/CAC"
+    ],
+    "risks": "Misclassified customers, consent/list access, overstated future value, mode and objective eligibility.",
+    "gates": "Verify lifecycle goal support, customer-list/tag and consent, attribution and value calibration before activation.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/12849952",
+      "https://support.google.com/google-ads/answer/16090064",
+      "https://support.google.com/google-ads/answer/14007601"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "Search",
+    "state": "FIX_FIRST",
+    "reason": "Branded Search CPC pressure is detected.",
+    "action": "Separate brand and generic budgets, audit query economics, test incrementality before bidding changes.",
+    "blockers": [
+      "brand efficiency review required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A02-C01",
+        "A02-C02"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 4055441.0,
+        "outcomes": 12532.0,
+        "new_customers": 5596.0,
+        "cpa": 323.60684647302907,
+        "cac": 724.7035382416011,
+        "net_roas": 2.6266440567129443,
+        "contribution_after_ads": 3614143.0,
+        "lost_budget_share": 0.12100808326377879,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "brand_cost": 7
+      },
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Demand capture / conversion",
+    "fit": "Reach users actively looking for a product or service; separate brand and nonbrand intent.",
+    "problem": "Capture commercially valuable existing demand.",
+    "measurement": "Google Ads final conversion with value; match CRM and GA4; segment brand/nonbrand and search terms.",
+    "kpis": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "risks": "Branded attribution may capture existing demand; broad targeting needs query review and reliable bidding signals.",
+    "gates": "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "Shopping",
+    "state": "FIX_FIRST",
+    "reason": "Feed degradation is detected in recent Shopping observations.",
+    "action": "Resolve item disapprovals and verify catalog/feed eligibility; recheck CPA and net ROAS before expansion.",
+    "blockers": [
+      "feed repair required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A02-C03"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 2902115.0,
+        "outcomes": 5889.0,
+        "new_customers": 4158.0,
+        "cpa": 492.8026829682459,
+        "cac": 697.9593554593555,
+        "net_roas": 1.7248282717948806,
+        "contribution_after_ads": 701953.0,
+        "lost_budget_share": 0.1444788449901863,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "feed_quality": 8
+      },
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Product discovery / conversion",
+    "fit": "Product-led ads from Merchant Center catalog; compare Standard Shopping versus feed-backed PMax.",
+    "problem": "Expose eligible retail inventory to high-intent shoppers.",
+    "measurement": "Item-level eligibility and purchase value; reconcile retailer net revenue, returns and marketplace commission.",
+    "kpis": [
+      "feed approval",
+      "net ROAS",
+      "verified CPA",
+      "new customer share"
+    ],
+    "risks": "Disapprovals, inaccurate price/availability, overlapping PMax inventory, GMV mistaken for net revenue.",
+    "gates": "Eligible physical catalog, Merchant Center link and approved item data; feed quality checked before expansion.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/2454022"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "Performance Max",
+    "state": "HOLD",
+    "reason": "Retail feed degradation is detected; PMax catalog linkage is unknown and may share affected inventory.",
+    "action": "Verify PMax feed usage and repair relevant inventory before any expansion.",
+    "blockers": [
+      "feed linkage/quality unverified"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A02-C04"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 2940647.0,
+        "outcomes": 7871.0,
+        "new_customers": 5518.0,
+        "cpa": 373.60525981450894,
+        "cac": 532.9189923885466,
+        "net_roas": 2.2751285686449276,
+        "contribution_after_ads": 1876405.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Cross-inventory conversion / value",
+    "fit": "Goal-based campaign across Google Ads inventory, complementing keyword Search.",
+    "problem": "Find additional profitable conversion opportunities beyond a single campaign type.",
+    "measurement": "Primary final conversion and trustworthy business value; separate new buyers; test incremental effect.",
+    "kpis": [
+      "net ROAS",
+      "verified CPA",
+      "new-customer CAC",
+      "incremental contribution if tested"
+    ],
+    "risks": "Overlapping inventory, brand capture, learning shifts, poor assets or incorrect value signals. Audience signals guide learning rather than narrow targeting.",
+    "gates": "Reliable conversion/value signals, assets, catalog when used, brand controls and approved test plan. No scale on unresolved tracking/feed risk.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/10724817",
+      "https://support.google.com/google-ads/answer/14587068"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "YouTube",
+    "state": "DISCOVERY",
+    "reason": "Potential demand-creation use case, but no observed baseline for this product.",
+    "action": "Establish creative inventory and an objective-specific measurement/holdout plan before considering a test.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Awareness / consideration",
+    "fit": "Video campaigns for reach, views and awareness on YouTube and eligible video partners; use goal-appropriate formats.",
+    "problem": "Create demand where search alone cannot expand opportunity.",
+    "measurement": "Reach/frequency, video engagement, planned lift study if eligible; monitor downstream verified CAC without treating views as sales.",
+    "kpis": [
+      "qualified reach",
+      "frequency",
+      "view rate",
+      "brand/search lift if eligible",
+      "incremental conversions if tested"
+    ],
+    "risks": "Creative fatigue, view-through attribution, insufficient lift study eligibility; overlapping PMax/Demand Gen video exposure.",
+    "gates": "Suitable creative, audience and brand-safety review; non-overlapping test design and agreed brand objective.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/6340491",
+      "https://support.google.com/google-ads/answer/16104408"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "Demand Gen",
+    "state": "MAINTAIN",
+    "reason": "Recent aggregate product metrics meet illustrative efficiency targets; marginal returns remain unknown.",
+    "action": "Maintain monitored baseline; design capped test if incremental opportunity is demonstrated.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A02-C05"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 1154738.0,
+        "outcomes": 2612.0,
+        "new_customers": 2283.0,
+        "cpa": 442.0895865237366,
+        "cac": 505.79851073149365,
+        "net_roas": 1.922687224288107,
+        "contribution_after_ads": 443806.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Consideration / prospecting / action",
+    "fit": "Visual campaigns on eligible YouTube, Discover, Gmail and Google Display Network surfaces; Maps availability may vary.",
+    "problem": "Generate consideration and qualified new demand from visually engaging creative.",
+    "measurement": "Channel controls where available, creative and audience tests, downstream verified customer economics, lift study when eligible.",
+    "kpis": [
+      "new-customer CAC",
+      "verified qualified outcomes",
+      "incremental conversions if tested",
+      "creative engagement"
+    ],
+    "risks": "Inventory overlap with PMax, video and legacy Display; audience eligibility and creative variation; no universal channel availability.",
+    "gates": "Creative readiness, trustworthy outcome tracking, consent/policy where audience data used, bounded experiment.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/13695777",
+      "https://support.google.com/google-ads/answer/17051545"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "Display",
+    "state": "HOLD",
+    "reason": "Legacy Display strategy requires rollout/compatibility review; no new standalone Display launch is assumed. Existing synthetic Display activity appears in historical data.",
+    "action": "Check migration eligibility and controls; if eligible plan a measured migration to GDN on Demand Gen, avoiding duplicate budgets and active lift studies.",
+    "blockers": [
+      "live rollout and migration status unverified",
+      "audience consent and coverage unverified where applicable"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A02-C06"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 410029.0,
+        "outcomes": 1720.0,
+        "new_customers": 311.0,
+        "cpa": 238.3889534883721,
+        "cac": 1318.4212218649518,
+        "net_roas": 3.565601457457887,
+        "contribution_after_ads": 642611.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Awareness / re-engagement",
+    "fit": "GDN inventory for visual reach and eligible re-engagement; existing Display campaigns are in phased transition to Demand Gen.",
+    "problem": "Maintain contextual visual presence or re-engage eligible prospects.",
+    "measurement": "Placement, frequency, verified outcomes and controlled lift; reconcile overlapping Demand Gen/PMax inventory.",
+    "kpis": [
+      "qualified reach",
+      "frequency",
+      "verified CPA",
+      "incremental return if tested"
+    ],
+    "risks": "Migration is irreversible via migration tool; feature compatibility, ongoing lift studies and overlapping budgets. New standalone Display availability changes by rollout.",
+    "gates": "Check live migration eligibility, format/content controls and audience consent; do not assume new standalone Display campaign availability.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/15890515"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "Remarketing",
+    "state": "HOLD",
+    "reason": "Customer lifecycle opportunity exists, but consent, audience size and access have not been verified.",
+    "action": "Verify documented permissions, policy, audience eligibility and holdout design before any activation.",
+    "blockers": [
+      "consent unverified",
+      "audience size and policy eligibility unverified"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Re-engagement / retention",
+    "fit": "Audience tactic using eligible first-party data segments or approved Customer Match; not an independent campaign type.",
+    "problem": "Recover consideration or re-engage lapsed customers where repeat value justifies it.",
+    "measurement": "Separate audience and exclusions, consented data, holdout, compare incremental contribution and frequency; no duplicate spend line.",
+    "kpis": [
+      "incremental repeat purchase",
+      "incremental contribution",
+      "frequency",
+      "audience eligibility"
+    ],
+    "risks": "Sensitive categories, consent, data policies, minimum audience size, eligibility and overcrediting customers who would convert anyway.",
+    "gates": "Document policy compliance, permission/consent, eligible audience size and account access; no activation on unknown evidence.",
+    "sources": [
+      "https://support.google.com/adspolicy/answer/6299717",
+      "https://support.google.com/google-ads/answer/2472738",
+      "https://support.google.com/adspolicy/answer/143465"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "GA4 / conversion measurement",
+    "state": "DISCOVERY",
+    "reason": "Ledger baseline exists; actual tag configuration, conversion definitions and consent are unverified.",
+    "action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Measurement foundation",
+    "fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+    "problem": "Reliable conversion measurement for business decisions and bidding.",
+    "measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+    "kpis": [
+      "matched conversion gap",
+      "event completeness",
+      "value reconciliation",
+      "deduplicated business outcomes"
+    ],
+    "risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+    "gates": "Tag QA, policy/consent review, mapping and verified test conversion; remedy serious discrepancies before growth.",
+    "sources": [
+      "https://support.google.com/analytics/answer/9267568",
+      "https://support.google.com/analytics/answer/10632359",
+      "https://support.google.com/google-ads/answer/15713840"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "DV360",
+    "state": "DISCOVERY",
+    "reason": "No evidence of enterprise publisher/deal needs or multi-engine search complexity in this dataset.",
+    "action": "Qualify operational need, platform access, fees and ownership; retain Google Ads unless business case passes.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Enterprise programmatic media management",
+    "fit": "Unified programmatic inventory, line items, creative, audience and reporting when publisher/deal/control needs justify enterprise tooling.",
+    "problem": "Coordinate media planning and programmatic execution across teams and inventory.",
+    "measurement": "Inventory/deal-level reporting, reach and frequency, suitability, agreed measurement and incremental impact; include fees in economics.",
+    "kpis": [
+      "incremental reach",
+      "frequency",
+      "media plus platform cost",
+      "measured lift"
+    ],
+    "risks": "Commercial access, fees, agency capability, brand safety, operational complexity; not a separate duplicate budget channel.",
+    "gates": "Confirmed multi-publisher/deal requirements, commercials and operational owner; no use case proven from current Google-only data.",
+    "sources": [
+      "https://support.google.com/displayvideo/answer/9059464"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "SA360",
+    "state": "DISCOVERY",
+    "reason": "No evidence of enterprise publisher/deal needs or multi-engine search complexity in this dataset.",
+    "action": "Qualify operational need, platform access, fees and ownership; retain Google Ads unless business case passes.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "Enterprise search management",
+    "fit": "Manage supported search engines and campaign portfolios with unified reporting and automation.",
+    "problem": "Reduce cross-engine operational complexity and improve enterprise search coordination.",
+    "measurement": "Cross-engine conversion definitions, reporting and fee-inclusive economics; check feature and tracking support by engine/campaign type.",
+    "kpis": [
+      "cross-engine CPA",
+      "net ROAS",
+      "workflow time",
+      "fee-inclusive contribution"
+    ],
+    "risks": "Access, fees, tracking differences, supported feature limits, double-counting managed media; not an additional acquisition channel.",
+    "gates": "Confirmed multiple-engine or sufficiently complex account structure and financial case; existing single-engine data insufficient.",
+    "sources": [
+      "https://marketingplatform.google.com/about/search-ads-360/",
+      "https://support.google.com/sa360/answer/9158053",
+      "https://support.google.com/sa360/answer/9739075"
+    ]
+  },
+  {
+    "account_id": "A02",
+    "product": "NCA lifecycle goal",
+    "state": "HOLD",
+    "reason": "New-customer growth objective is explicit, but true customer identity, list/tag eligibility and consent remain unverified.",
+    "action": "Calibrate new customer value against contribution CLV; verify tagging and eligible mode before a controlled pilot.",
+    "blockers": [
+      "new customer identity/tag unverified",
+      "customer list/consent and mode eligibility unverified"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Grow new buyers and profitable category demand",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "account_cac": 641.608082391134,
+      "account_new_share": 0.5833986415882968,
+      "account_net_roas": 2.2708251003012307,
+      "target_cac": 850.0,
+      "target_cpa": 550.0,
+      "target_net_roas": 1.45
+    },
+    "stage": "New customer acquisition / lifecycle bidding",
+    "fit": "Eligible customer acquisition goals may prioritise or focus on new customers depending on campaign and mode.",
+    "problem": "Avoid optimising acquisition spend entirely toward returning buyers.",
+    "measurement": "First-time buyer definition, eligible customer lists or tag parameter, actual new-customer CAC and horizon-matched contribution CLV.",
+    "kpis": [
+      "new-customer share",
+      "new-customer CAC",
+      "12-month contribution CLV/CAC"
+    ],
+    "risks": "Misclassified customers, consent/list access, overstated future value, mode and objective eligibility.",
+    "gates": "Verify lifecycle goal support, customer-list/tag and consent, attribution and value calibration before activation.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/12849952",
+      "https://support.google.com/google-ads/answer/16090064",
+      "https://support.google.com/google-ads/answer/14007601"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "Search",
+    "state": "FIX_FIRST",
+    "reason": "Verified paid-booking conversion quality has weakened; targeting/serviceability needs diagnosis.",
+    "action": "Audit search queries, serviceable geographies and CRM booking quality before reallocation.",
+    "blockers": [
+      "targeting investigation required",
+      "account measurement hold: reconcile conversion signals first"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A03-C01",
+        "A03-C02"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 2329395.0,
+        "outcomes": 2402.0,
+        "new_customers": 1439.0,
+        "cpa": 969.7731057452123,
+        "cac": 1618.7595552466992,
+        "net_roas": 2.037590018008968,
+        "contribution_after_ads": 993051.3999999999,
+        "lost_budget_share": 0.13892429469256817,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "targeting_risk": 8
+      },
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Demand capture / conversion",
+    "fit": "Reach users actively looking for a product or service; separate brand and nonbrand intent.",
+    "problem": "Capture commercially valuable existing demand.",
+    "measurement": "Google Ads final conversion with value; match CRM and GA4; segment brand/nonbrand and search terms.",
+    "kpis": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "risks": "Branded attribution may capture existing demand; broad targeting needs query review and reliable bidding signals.",
+    "gates": "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "Shopping",
+    "state": "NOT_FIT",
+    "reason": "Service or subscription outcome is not an eligible physical retail catalog in this scenario.",
+    "action": "Use intent Search or a suitable conversion strategy instead.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Product discovery / conversion",
+    "fit": "Product-led ads from Merchant Center catalog; compare Standard Shopping versus feed-backed PMax.",
+    "problem": "Expose eligible retail inventory to high-intent shoppers.",
+    "measurement": "Item-level eligibility and purchase value; reconcile retailer net revenue, returns and marketplace commission.",
+    "kpis": [
+      "feed approval",
+      "net ROAS",
+      "verified CPA",
+      "new customer share"
+    ],
+    "risks": "Disapprovals, inaccurate price/availability, overlapping PMax inventory, GMV mistaken for net revenue.",
+    "gates": "Eligible physical catalog, Merchant Center link and approved item data; feed quality checked before expansion.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/2454022"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "Performance Max",
+    "state": "FIX_FIRST",
+    "reason": "Account measurement discrepancies can mislead goal-based bidding.",
+    "action": "Repair offline conversion measurement, audit conversion goal and values; hold expansion until confirmed.",
+    "blockers": [
+      "conversion measurement repair required",
+      "account measurement hold: reconcile conversion signals first"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A03-C03"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 1457193.0,
+        "outcomes": 1353.0,
+        "new_customers": 1015.0,
+        "cpa": 1077.0088691796009,
+        "cac": 1435.6581280788178,
+        "net_roas": 1.8347109820044427,
+        "contribution_after_ads": 414276.6000000001,
+        "lost_budget_share": null,
+        "tracking_gap": -0.2402069475240207
+      },
+      "product_issue_instances": {
+        "tracking_gap": 8
+      },
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Cross-inventory conversion / value",
+    "fit": "Goal-based campaign across Google Ads inventory, complementing keyword Search.",
+    "problem": "Find additional profitable conversion opportunities beyond a single campaign type.",
+    "measurement": "Primary final conversion and trustworthy business value; separate new buyers; test incremental effect.",
+    "kpis": [
+      "net ROAS",
+      "verified CPA",
+      "new-customer CAC",
+      "incremental contribution if tested"
+    ],
+    "risks": "Overlapping inventory, brand capture, learning shifts, poor assets or incorrect value signals. Audience signals guide learning rather than narrow targeting.",
+    "gates": "Reliable conversion/value signals, assets, catalog when used, brand controls and approved test plan. No scale on unresolved tracking/feed risk.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/10724817",
+      "https://support.google.com/google-ads/answer/14587068"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "YouTube",
+    "state": "HOLD",
+    "reason": "Potential demand-creation use case, but no observed baseline for this product. Account-wide measurement hold applies.",
+    "action": "Repair/validate account conversion measurement before any new media decision.",
+    "blockers": [
+      "account measurement hold: reconcile conversion signals first"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Awareness / consideration",
+    "fit": "Video campaigns for reach, views and awareness on YouTube and eligible video partners; use goal-appropriate formats.",
+    "problem": "Create demand where search alone cannot expand opportunity.",
+    "measurement": "Reach/frequency, video engagement, planned lift study if eligible; monitor downstream verified CAC without treating views as sales.",
+    "kpis": [
+      "qualified reach",
+      "frequency",
+      "view rate",
+      "brand/search lift if eligible",
+      "incremental conversions if tested"
+    ],
+    "risks": "Creative fatigue, view-through attribution, insufficient lift study eligibility; overlapping PMax/Demand Gen video exposure.",
+    "gates": "Suitable creative, audience and brand-safety review; non-overlapping test design and agreed brand objective.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/6340491",
+      "https://support.google.com/google-ads/answer/16104408"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "Demand Gen",
+    "state": "HOLD",
+    "reason": "Recent attributed efficiency or contribution misses at least one account threshold; awareness metrics may also be missing.",
+    "action": "Investigate goal-appropriate KPIs, profitability and attribution; no incremental spend recommendation.",
+    "blockers": [
+      "efficiency or contribution gate not met",
+      "account measurement hold: reconcile conversion signals first"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A03-C04"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 453372.0,
+        "outcomes": 246.0,
+        "new_customers": 201.0,
+        "cpa": 1842.9756097560976,
+        "cac": 2255.582089552239,
+        "net_roas": 1.0721791376617877,
+        "contribution_after_ads": -113104.79999999999,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Consideration / prospecting / action",
+    "fit": "Visual campaigns on eligible YouTube, Discover, Gmail and Google Display Network surfaces; Maps availability may vary.",
+    "problem": "Generate consideration and qualified new demand from visually engaging creative.",
+    "measurement": "Channel controls where available, creative and audience tests, downstream verified customer economics, lift study when eligible.",
+    "kpis": [
+      "new-customer CAC",
+      "verified qualified outcomes",
+      "incremental conversions if tested",
+      "creative engagement"
+    ],
+    "risks": "Inventory overlap with PMax, video and legacy Display; audience eligibility and creative variation; no universal channel availability.",
+    "gates": "Creative readiness, trustworthy outcome tracking, consent/policy where audience data used, bounded experiment.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/13695777",
+      "https://support.google.com/google-ads/answer/17051545"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "Display",
+    "state": "HOLD",
+    "reason": "Legacy Display strategy requires rollout/compatibility review; no new standalone Display launch is assumed. Existing synthetic Display activity appears in historical data.",
+    "action": "Check migration eligibility and controls; if eligible plan a measured migration to GDN on Demand Gen, avoiding duplicate budgets and active lift studies.",
+    "blockers": [
+      "live rollout and migration status unverified",
+      "audience consent and coverage unverified where applicable",
+      "account measurement hold: reconcile conversion signals first"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A03-C05"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 304597.0,
+        "outcomes": 712.0,
+        "new_customers": 197.0,
+        "cpa": 427.80477528089887,
+        "cac": 1546.1776649746193,
+        "net_roas": 4.618929273761725,
+        "contribution_after_ads": 680241.4,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Awareness / re-engagement",
+    "fit": "GDN inventory for visual reach and eligible re-engagement; existing Display campaigns are in phased transition to Demand Gen.",
+    "problem": "Maintain contextual visual presence or re-engage eligible prospects.",
+    "measurement": "Placement, frequency, verified outcomes and controlled lift; reconcile overlapping Demand Gen/PMax inventory.",
+    "kpis": [
+      "qualified reach",
+      "frequency",
+      "verified CPA",
+      "incremental return if tested"
+    ],
+    "risks": "Migration is irreversible via migration tool; feature compatibility, ongoing lift studies and overlapping budgets. New standalone Display availability changes by rollout.",
+    "gates": "Check live migration eligibility, format/content controls and audience consent; do not assume new standalone Display campaign availability.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/15890515"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "Remarketing",
+    "state": "HOLD",
+    "reason": "Customer lifecycle opportunity exists, but consent, audience size and access have not been verified.",
+    "action": "Verify documented permissions, policy, audience eligibility and holdout design before any activation.",
+    "blockers": [
+      "consent unverified",
+      "audience size and policy eligibility unverified",
+      "account measurement hold: reconcile conversion signals first"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Re-engagement / retention",
+    "fit": "Audience tactic using eligible first-party data segments or approved Customer Match; not an independent campaign type.",
+    "problem": "Recover consideration or re-engage lapsed customers where repeat value justifies it.",
+    "measurement": "Separate audience and exclusions, consented data, holdout, compare incremental contribution and frequency; no duplicate spend line.",
+    "kpis": [
+      "incremental repeat purchase",
+      "incremental contribution",
+      "frequency",
+      "audience eligibility"
+    ],
+    "risks": "Sensitive categories, consent, data policies, minimum audience size, eligibility and overcrediting customers who would convert anyway.",
+    "gates": "Document policy compliance, permission/consent, eligible audience size and account access; no activation on unknown evidence.",
+    "sources": [
+      "https://support.google.com/adspolicy/answer/6299717",
+      "https://support.google.com/google-ads/answer/2472738",
+      "https://support.google.com/adspolicy/answer/143465"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "GA4 / conversion measurement",
+    "state": "FIX_FIRST",
+    "reason": "Reported outcomes materially diverge from business ledger.",
+    "action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Measurement foundation",
+    "fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+    "problem": "Reliable conversion measurement for business decisions and bidding.",
+    "measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+    "kpis": [
+      "matched conversion gap",
+      "event completeness",
+      "value reconciliation",
+      "deduplicated business outcomes"
+    ],
+    "risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+    "gates": "Tag QA, policy/consent review, mapping and verified test conversion; remedy serious discrepancies before growth.",
+    "sources": [
+      "https://support.google.com/analytics/answer/9267568",
+      "https://support.google.com/analytics/answer/10632359",
+      "https://support.google.com/google-ads/answer/15713840"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "DV360",
+    "state": "DISCOVERY",
+    "reason": "No evidence of enterprise publisher/deal needs or multi-engine search complexity in this dataset.",
+    "action": "Qualify operational need, platform access, fees and ownership; retain Google Ads unless business case passes.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Enterprise programmatic media management",
+    "fit": "Unified programmatic inventory, line items, creative, audience and reporting when publisher/deal/control needs justify enterprise tooling.",
+    "problem": "Coordinate media planning and programmatic execution across teams and inventory.",
+    "measurement": "Inventory/deal-level reporting, reach and frequency, suitability, agreed measurement and incremental impact; include fees in economics.",
+    "kpis": [
+      "incremental reach",
+      "frequency",
+      "media plus platform cost",
+      "measured lift"
+    ],
+    "risks": "Commercial access, fees, agency capability, brand safety, operational complexity; not a separate duplicate budget channel.",
+    "gates": "Confirmed multi-publisher/deal requirements, commercials and operational owner; no use case proven from current Google-only data.",
+    "sources": [
+      "https://support.google.com/displayvideo/answer/9059464"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "SA360",
+    "state": "DISCOVERY",
+    "reason": "No evidence of enterprise publisher/deal needs or multi-engine search complexity in this dataset.",
+    "action": "Qualify operational need, platform access, fees and ownership; retain Google Ads unless business case passes.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "Enterprise search management",
+    "fit": "Manage supported search engines and campaign portfolios with unified reporting and automation.",
+    "problem": "Reduce cross-engine operational complexity and improve enterprise search coordination.",
+    "measurement": "Cross-engine conversion definitions, reporting and fee-inclusive economics; check feature and tracking support by engine/campaign type.",
+    "kpis": [
+      "cross-engine CPA",
+      "net ROAS",
+      "workflow time",
+      "fee-inclusive contribution"
+    ],
+    "risks": "Access, fees, tracking differences, supported feature limits, double-counting managed media; not an additional acquisition channel.",
+    "gates": "Confirmed multiple-engine or sufficiently complex account structure and financial case; existing single-engine data insufficient.",
+    "sources": [
+      "https://marketingplatform.google.com/about/search-ads-360/",
+      "https://support.google.com/sa360/answer/9158053",
+      "https://support.google.com/sa360/answer/9739075"
+    ]
+  },
+  {
+    "account_id": "A03",
+    "product": "NCA lifecycle goal",
+    "state": "HOLD",
+    "reason": "New-customer growth objective is explicit, but true customer identity, list/tag eligibility and consent remain unverified.",
+    "action": "Calibrate new customer value against contribution CLV; verify tagging and eligible mode before a controlled pilot.",
+    "blockers": [
+      "new customer identity/tag unverified",
+      "customer list/consent and mode eligibility unverified",
+      "account measurement hold: reconcile conversion signals first"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase qualified demand in serviceable cities",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "account_cac": 1593.4631837307154,
+      "account_new_share": 0.6051347337152557,
+      "account_net_roas": 2.0492400029309787,
+      "target_cac": 1900.0,
+      "target_cpa": 1450.0,
+      "target_net_roas": 1.55
+    },
+    "stage": "New customer acquisition / lifecycle bidding",
+    "fit": "Eligible customer acquisition goals may prioritise or focus on new customers depending on campaign and mode.",
+    "problem": "Avoid optimising acquisition spend entirely toward returning buyers.",
+    "measurement": "First-time buyer definition, eligible customer lists or tag parameter, actual new-customer CAC and horizon-matched contribution CLV.",
+    "kpis": [
+      "new-customer share",
+      "new-customer CAC",
+      "12-month contribution CLV/CAC"
+    ],
+    "risks": "Misclassified customers, consent/list access, overstated future value, mode and objective eligibility.",
+    "gates": "Verify lifecycle goal support, customer-list/tag and consent, attribution and value calibration before activation.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/12849952",
+      "https://support.google.com/google-ads/answer/16090064",
+      "https://support.google.com/google-ads/answer/14007601"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "Search",
+    "state": "FIX_FIRST",
+    "reason": "Trial-to-paid funnel deterioration affects this product.",
+    "action": "Diagnose trial activation and payment friction before expanding acquisition.",
+    "blockers": [
+      "trial funnel repair required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A04-C01",
+        "A04-C02"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 1650566.0,
+        "outcomes": 1328.0,
+        "new_customers": 1328.0,
+        "cpa": 1242.8960843373493,
+        "cac": 1242.8960843373493,
+        "net_roas": 1.9309739810465016,
+        "contribution_after_ads": 771706.0,
+        "lost_budget_share": 0.1322878645175585,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "trial_conversion": 14
+      },
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Demand capture / conversion",
+    "fit": "Reach users actively looking for a product or service; separate brand and nonbrand intent.",
+    "problem": "Capture commercially valuable existing demand.",
+    "measurement": "Google Ads final conversion with value; match CRM and GA4; segment brand/nonbrand and search terms.",
+    "kpis": [
+      "verified CPA",
+      "new-customer CAC",
+      "net ROAS",
+      "eligible Search impression share"
+    ],
+    "risks": "Branded attribution may capture existing demand; broad targeting needs query review and reliable bidding signals.",
+    "gates": "Relevant search intent, serviceability and measurement QA; marginal CPA/ROAS before budget increase.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/9510373",
+      "https://support.google.com/google-ads/answer/2497703"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "Shopping",
+    "state": "NOT_FIT",
+    "reason": "Service or subscription outcome is not an eligible physical retail catalog in this scenario.",
+    "action": "Use intent Search or a suitable conversion strategy instead.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Product discovery / conversion",
+    "fit": "Product-led ads from Merchant Center catalog; compare Standard Shopping versus feed-backed PMax.",
+    "problem": "Expose eligible retail inventory to high-intent shoppers.",
+    "measurement": "Item-level eligibility and purchase value; reconcile retailer net revenue, returns and marketplace commission.",
+    "kpis": [
+      "feed approval",
+      "net ROAS",
+      "verified CPA",
+      "new customer share"
+    ],
+    "risks": "Disapprovals, inaccurate price/availability, overlapping PMax inventory, GMV mistaken for net revenue.",
+    "gates": "Eligible physical catalog, Merchant Center link and approved item data; feed quality checked before expansion.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/2454022"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "Performance Max",
+    "state": "FIX_FIRST",
+    "reason": "Trial-to-paid funnel deterioration affects this product.",
+    "action": "Diagnose trial activation and payment friction before expanding acquisition.",
+    "blockers": [
+      "trial funnel repair required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A04-C03"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 682932.0,
+        "outcomes": 310.0,
+        "new_customers": 310.0,
+        "cpa": 2203.006451612903,
+        "cac": 2203.006451612903,
+        "net_roas": 1.0894203229604118,
+        "contribution_after_ads": -117492.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "trial_conversion": 8
+      },
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Cross-inventory conversion / value",
+    "fit": "Goal-based campaign across Google Ads inventory, complementing keyword Search.",
+    "problem": "Find additional profitable conversion opportunities beyond a single campaign type.",
+    "measurement": "Primary final conversion and trustworthy business value; separate new buyers; test incremental effect.",
+    "kpis": [
+      "net ROAS",
+      "verified CPA",
+      "new-customer CAC",
+      "incremental contribution if tested"
+    ],
+    "risks": "Overlapping inventory, brand capture, learning shifts, poor assets or incorrect value signals. Audience signals guide learning rather than narrow targeting.",
+    "gates": "Reliable conversion/value signals, assets, catalog when used, brand controls and approved test plan. No scale on unresolved tracking/feed risk.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/10724817",
+      "https://support.google.com/google-ads/answer/14587068"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "YouTube",
+    "state": "FIX_FIRST",
+    "reason": "High frequency, reduced CTR and restricted creative coverage indicate potential fatigue.",
+    "action": "Refresh assets and design a controlled creative comparison; hold budget expansion.",
+    "blockers": [
+      "creative repair required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A04-C05"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 1071063.0,
+        "outcomes": 550.0,
+        "new_customers": 550.0,
+        "cpa": 1947.3872727272728,
+        "cac": 1947.3872727272728,
+        "net_roas": 1.2324205018752399,
+        "contribution_after_ads": -67863.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "creative_fatigue": 8,
+        "trial_conversion": 8
+      },
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Awareness / consideration",
+    "fit": "Video campaigns for reach, views and awareness on YouTube and eligible video partners; use goal-appropriate formats.",
+    "problem": "Create demand where search alone cannot expand opportunity.",
+    "measurement": "Reach/frequency, video engagement, planned lift study if eligible; monitor downstream verified CAC without treating views as sales.",
+    "kpis": [
+      "qualified reach",
+      "frequency",
+      "view rate",
+      "brand/search lift if eligible",
+      "incremental conversions if tested"
+    ],
+    "risks": "Creative fatigue, view-through attribution, insufficient lift study eligibility; overlapping PMax/Demand Gen video exposure.",
+    "gates": "Suitable creative, audience and brand-safety review; non-overlapping test design and agreed brand objective.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/6340491",
+      "https://support.google.com/google-ads/answer/16104408"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "Demand Gen",
+    "state": "FIX_FIRST",
+    "reason": "Trial-to-paid funnel deterioration affects this product.",
+    "action": "Diagnose trial activation and payment friction before expanding acquisition.",
+    "blockers": [
+      "trial funnel repair required"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A04-C04"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 983083.0,
+        "outcomes": 569.0,
+        "new_customers": 569.0,
+        "cpa": 1727.738137082601,
+        "cac": 1727.738137082601,
+        "net_roas": 1.3890993944560124,
+        "contribution_after_ads": 54773.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "trial_conversion": 8
+      },
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Consideration / prospecting / action",
+    "fit": "Visual campaigns on eligible YouTube, Discover, Gmail and Google Display Network surfaces; Maps availability may vary.",
+    "problem": "Generate consideration and qualified new demand from visually engaging creative.",
+    "measurement": "Channel controls where available, creative and audience tests, downstream verified customer economics, lift study when eligible.",
+    "kpis": [
+      "new-customer CAC",
+      "verified qualified outcomes",
+      "incremental conversions if tested",
+      "creative engagement"
+    ],
+    "risks": "Inventory overlap with PMax, video and legacy Display; audience eligibility and creative variation; no universal channel availability.",
+    "gates": "Creative readiness, trustworthy outcome tracking, consent/policy where audience data used, bounded experiment.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/13695777",
+      "https://support.google.com/google-ads/answer/17051545"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "Display",
+    "state": "HOLD",
+    "reason": "Legacy Display strategy requires rollout/compatibility review; no new standalone Display launch is assumed. Existing synthetic Display activity appears in historical data.",
+    "action": "Check migration eligibility and controls; if eligible plan a measured migration to GDN on Demand Gen, avoiding duplicate budgets and active lift studies.",
+    "blockers": [
+      "live rollout and migration status unverified",
+      "audience consent and coverage unverified where applicable"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [
+        "A04-C06"
+      ],
+      "campaigns_active": true,
+      "product_metrics": {
+        "spend": 261255.0,
+        "outcomes": 272.0,
+        "new_customers": 272.0,
+        "cpa": 960.4963235294117,
+        "cac": 960.4963235294117,
+        "net_roas": 2.4987081586955275,
+        "contribution_after_ads": 234873.0,
+        "lost_budget_share": null,
+        "tracking_gap": 0.0
+      },
+      "product_issue_instances": {
+        "trial_conversion": 8
+      },
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Awareness / re-engagement",
+    "fit": "GDN inventory for visual reach and eligible re-engagement; existing Display campaigns are in phased transition to Demand Gen.",
+    "problem": "Maintain contextual visual presence or re-engage eligible prospects.",
+    "measurement": "Placement, frequency, verified outcomes and controlled lift; reconcile overlapping Demand Gen/PMax inventory.",
+    "kpis": [
+      "qualified reach",
+      "frequency",
+      "verified CPA",
+      "incremental return if tested"
+    ],
+    "risks": "Migration is irreversible via migration tool; feature compatibility, ongoing lift studies and overlapping budgets. New standalone Display availability changes by rollout.",
+    "gates": "Check live migration eligibility, format/content controls and audience consent; do not assume new standalone Display campaign availability.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/17051545",
+      "https://support.google.com/google-ads/answer/15890515"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "Remarketing",
+    "state": "HOLD",
+    "reason": "Customer lifecycle opportunity exists, but consent, audience size and access have not been verified.",
+    "action": "Verify documented permissions, policy, audience eligibility and holdout design before any activation.",
+    "blockers": [
+      "consent unverified",
+      "audience size and policy eligibility unverified"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Re-engagement / retention",
+    "fit": "Audience tactic using eligible first-party data segments or approved Customer Match; not an independent campaign type.",
+    "problem": "Recover consideration or re-engage lapsed customers where repeat value justifies it.",
+    "measurement": "Separate audience and exclusions, consented data, holdout, compare incremental contribution and frequency; no duplicate spend line.",
+    "kpis": [
+      "incremental repeat purchase",
+      "incremental contribution",
+      "frequency",
+      "audience eligibility"
+    ],
+    "risks": "Sensitive categories, consent, data policies, minimum audience size, eligibility and overcrediting customers who would convert anyway.",
+    "gates": "Document policy compliance, permission/consent, eligible audience size and account access; no activation on unknown evidence.",
+    "sources": [
+      "https://support.google.com/adspolicy/answer/6299717",
+      "https://support.google.com/google-ads/answer/2472738",
+      "https://support.google.com/adspolicy/answer/143465"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "GA4 / conversion measurement",
+    "state": "DISCOVERY",
+    "reason": "Ledger baseline exists; actual tag configuration, conversion definitions and consent are unverified.",
+    "action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Measurement foundation",
+    "fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+    "problem": "Reliable conversion measurement for business decisions and bidding.",
+    "measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+    "kpis": [
+      "matched conversion gap",
+      "event completeness",
+      "value reconciliation",
+      "deduplicated business outcomes"
+    ],
+    "risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+    "gates": "Tag QA, policy/consent review, mapping and verified test conversion; remedy serious discrepancies before growth.",
+    "sources": [
+      "https://support.google.com/analytics/answer/9267568",
+      "https://support.google.com/analytics/answer/10632359",
+      "https://support.google.com/google-ads/answer/15713840"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "DV360",
+    "state": "DISCOVERY",
+    "reason": "No evidence of enterprise publisher/deal needs or multi-engine search complexity in this dataset.",
+    "action": "Qualify operational need, platform access, fees and ownership; retain Google Ads unless business case passes.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Enterprise programmatic media management",
+    "fit": "Unified programmatic inventory, line items, creative, audience and reporting when publisher/deal/control needs justify enterprise tooling.",
+    "problem": "Coordinate media planning and programmatic execution across teams and inventory.",
+    "measurement": "Inventory/deal-level reporting, reach and frequency, suitability, agreed measurement and incremental impact; include fees in economics.",
+    "kpis": [
+      "incremental reach",
+      "frequency",
+      "media plus platform cost",
+      "measured lift"
+    ],
+    "risks": "Commercial access, fees, agency capability, brand safety, operational complexity; not a separate duplicate budget channel.",
+    "gates": "Confirmed multi-publisher/deal requirements, commercials and operational owner; no use case proven from current Google-only data.",
+    "sources": [
+      "https://support.google.com/displayvideo/answer/9059464"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "SA360",
+    "state": "DISCOVERY",
+    "reason": "No evidence of enterprise publisher/deal needs or multi-engine search complexity in this dataset.",
+    "action": "Qualify operational need, platform access, fees and ownership; retain Google Ads unless business case passes.",
+    "blockers": [],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "Enterprise search management",
+    "fit": "Manage supported search engines and campaign portfolios with unified reporting and automation.",
+    "problem": "Reduce cross-engine operational complexity and improve enterprise search coordination.",
+    "measurement": "Cross-engine conversion definitions, reporting and fee-inclusive economics; check feature and tracking support by engine/campaign type.",
+    "kpis": [
+      "cross-engine CPA",
+      "net ROAS",
+      "workflow time",
+      "fee-inclusive contribution"
+    ],
+    "risks": "Access, fees, tracking differences, supported feature limits, double-counting managed media; not an additional acquisition channel.",
+    "gates": "Confirmed multiple-engine or sufficiently complex account structure and financial case; existing single-engine data insufficient.",
+    "sources": [
+      "https://marketingplatform.google.com/about/search-ads-360/",
+      "https://support.google.com/sa360/answer/9158053",
+      "https://support.google.com/sa360/answer/9739075"
+    ]
+  },
+  {
+    "account_id": "A04",
+    "product": "NCA lifecycle goal",
+    "state": "HOLD",
+    "reason": "New-customer growth objective is explicit, but true customer identity, list/tag eligibility and consent remain unverified.",
+    "action": "Calibrate new customer value against contribution CLV; verify tagging and eligible mode before a controlled pilot.",
+    "blockers": [
+      "new customer identity/tag unverified",
+      "customer list/consent and mode eligibility unverified"
+    ],
+    "spend_authorized": false,
+    "commercial_objective": "Increase paid subscribers and diversify acquisition",
+    "evidence": {
+      "period": "weeks 10\u201313",
+      "campaign_ids": [],
+      "campaigns_active": false,
+      "product_metrics": null,
+      "product_issue_instances": {},
+      "account_issue_instances": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "account_cac": 1534.7966325519974,
+      "account_new_share": 1.0,
+      "account_net_roas": 1.563725088456428,
+      "target_cac": 2400.0,
+      "target_cpa": 2400.0,
+      "target_net_roas": 1.2
+    },
+    "stage": "New customer acquisition / lifecycle bidding",
+    "fit": "Eligible customer acquisition goals may prioritise or focus on new customers depending on campaign and mode.",
+    "problem": "Avoid optimising acquisition spend entirely toward returning buyers.",
+    "measurement": "First-time buyer definition, eligible customer lists or tag parameter, actual new-customer CAC and horizon-matched contribution CLV.",
+    "kpis": [
+      "new-customer share",
+      "new-customer CAC",
+      "12-month contribution CLV/CAC"
+    ],
+    "risks": "Misclassified customers, consent/list access, overstated future value, mode and objective eligibility.",
+    "gates": "Verify lifecycle goal support, customer-list/tag and consent, attribution and value calibration before activation.",
+    "sources": [
+      "https://support.google.com/google-ads/answer/12849952",
+      "https://support.google.com/google-ads/answer/16090064",
+      "https://support.google.com/google-ads/answer/14007601"
+    ]
+  }
+]

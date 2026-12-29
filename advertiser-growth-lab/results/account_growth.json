@@ -1,0 +1,3277 @@
+{
+  "simulation": true,
+  "accounts": [
+    {
+      "account_id": "A01",
+      "name": "Luma Leaf (fictional)",
+      "objective": "Acquire profitable first-time buyers; improve repeat purchase",
+      "history": {
+        "ads_spend_inr": 19744807.0,
+        "total_business_net_revenue_inr": 108212863.0,
+        "new_customers": 18656.0
+      },
+      "historical_tracker": {
+        "reference_weekly": {
+          "ads_spend_inr": 1520098.8,
+          "total_business_net_revenue_inr": 8924050.8,
+          "new_customers": 1577.2
+        },
+        "weekly": [
+          {
+            "week": 1,
+            "week_start": "2026-09-28",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1496606.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 8918191.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 1605.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 2,
+            "week_start": "2026-10-05",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1549690.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 9135478.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 1611.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 3,
+            "week_start": "2026-10-12",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1529332.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 9029222.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 1598.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 4,
+            "week_start": "2026-10-19",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1509449.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 8544670.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 1514.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 5,
+            "week_start": "2026-10-26",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1515417.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 8992693.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 1558.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 6,
+            "week_start": "2026-11-02",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1533674.0,
+                "target": 1520098.8,
+                "gap": 13575.199999999953,
+                "attainment": 1.0089304721508892
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 9145375.0,
+                "target": 8924050.8,
+                "gap": 221324.19999999925,
+                "attainment": 1.0248008673370617
+              },
+              "new_customers": {
+                "actual": 1665.0,
+                "target": 1577.2,
+                "gap": 87.79999999999995,
+                "attainment": 1.0556682728886635
+              }
+            }
+          },
+          {
+            "week": 7,
+            "week_start": "2026-11-09",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1530525.0,
+                "target": 1520098.8,
+                "gap": 10426.199999999953,
+                "attainment": 1.006858896277005
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 9239903.0,
+                "target": 8924050.8,
+                "gap": 315852.19999999925,
+                "attainment": 1.0353933664295143
+              },
+              "new_customers": {
+                "actual": 1691.0,
+                "target": 1577.2,
+                "gap": 113.79999999999995,
+                "attainment": 1.0721531828556936
+              }
+            }
+          },
+          {
+            "week": 8,
+            "week_start": "2026-11-16",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1487233.0,
+                "target": 1520098.8,
+                "gap": -32865.80000000005,
+                "attainment": 0.9783791685119414
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 7426975.0,
+                "target": 8924050.8,
+                "gap": -1497075.8000000007,
+                "attainment": 0.8322425730700681
+              },
+              "new_customers": {
+                "actual": 1259.0,
+                "target": 1577.2,
+                "gap": -318.20000000000005,
+                "attainment": 0.7982500634034998
+              }
+            }
+          },
+          {
+            "week": 9,
+            "week_start": "2026-11-23",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1489929.0,
+                "target": 1520098.8,
+                "gap": -30169.800000000047,
+                "attainment": 0.9801527374404874
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 7112221.0,
+                "target": 8924050.8,
+                "gap": -1811829.8000000007,
+                "attainment": 0.7969722673474695
+              },
+              "new_customers": {
+                "actual": 1178.0,
+                "target": 1577.2,
+                "gap": -399.20000000000005,
+                "attainment": 0.7468932285062135
+              }
+            }
+          },
+          {
+            "week": 10,
+            "week_start": "2026-11-30",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1549818.0,
+                "target": 1520098.8,
+                "gap": 29719.199999999953,
+                "attainment": 1.0195508344589181
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 7812564.0,
+                "target": 8924050.8,
+                "gap": -1111486.8000000007,
+                "attainment": 0.8754504176511411
+              },
+              "new_customers": {
+                "actual": 1263.0,
+                "target": 1577.2,
+                "gap": -314.20000000000005,
+                "attainment": 0.8007862033984275
+              }
+            }
+          },
+          {
+            "week": 11,
+            "week_start": "2026-12-07",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1485950.0,
+                "target": 1520098.8,
+                "gap": -34148.80000000005,
+                "attainment": 0.9775351444261385
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 7440801.0,
+                "target": 8924050.8,
+                "gap": -1483249.8000000007,
+                "attainment": 0.8337918694949606
+              },
+              "new_customers": {
+                "actual": 1198.0,
+                "target": 1577.2,
+                "gap": -379.20000000000005,
+                "attainment": 0.7595739284808521
+              }
+            }
+          },
+          {
+            "week": 12,
+            "week_start": "2026-12-14",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1522793.0,
+                "target": 1520098.8,
+                "gap": 2694.1999999999534,
+                "attainment": 1.0017723847949882
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 7766986.0,
+                "target": 8924050.8,
+                "gap": -1157064.8000000007,
+                "attainment": 0.8703430957609519
+              },
+              "new_customers": {
+                "actual": 1246.0,
+                "target": 1577.2,
+                "gap": -331.20000000000005,
+                "attainment": 0.7900076084199847
+              }
+            }
+          },
+          {
+            "week": 13,
+            "week_start": "2026-12-21",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1544391.0,
+                "target": 1520098.8,
+                "gap": 24292.199999999953,
+                "attainment": 1.0159806717826498
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 7647784.0,
+                "target": 8924050.8,
+                "gap": -1276266.8000000007,
+                "attainment": 0.8569857087770051
+              },
+              "new_customers": {
+                "actual": 1270.0,
+                "target": 1577.2,
+                "gap": -307.20000000000005,
+                "attainment": 0.8052244483895511
+              }
+            }
+          }
+        ],
+        "monitoring_8_week": {
+          "ads_spend_inr": {
+            "actual": 12144313.0,
+            "target": 12160790.4,
+            "gap": -16477.400000000373,
+            "attainment": 0.9986450387303772
+          },
+          "total_business_net_revenue_inr": {
+            "actual": 63592609.0,
+            "target": 71392406.4,
+            "gap": -7799797.400000006,
+            "attainment": 0.8907475207335215
+          },
+          "new_customers": {
+            "actual": 10770.0,
+            "target": 12617.6,
+            "gap": -1847.6000000000004,
+            "attainment": 0.8535696170428607
+          }
+        },
+        "reference_type": "synthetic historical run-rate, not approved target"
+      },
+      "next_quarter": {
+        "period": "illustrative 13-week Q1 2027 plan; not actual calendar billing",
+        "targets": {
+          "ads_spend_inr": 22114184.0,
+          "total_business_net_revenue_inr": 121198407.0,
+          "new_customers": 21454.0
+        },
+        "actuals": {
+          "ads_spend_inr": {
+            "actual": null,
+            "target": 22114184.0,
+            "gap": null,
+            "attainment": null
+          },
+          "total_business_net_revenue_inr": {
+            "actual": null,
+            "target": 121198407.0,
+            "gap": null,
+            "attainment": null
+          },
+          "new_customers": {
+            "actual": null,
+            "target": 21454.0,
+            "gap": null,
+            "attainment": null
+          }
+        },
+        "forecast": {
+          "downside": {
+            "spend": 17761098,
+            "remediation_cost": 0,
+            "outcomes": 22361.505032435714,
+            "new_customers": 12775.77778425755,
+            "attributed_net_revenue": 49195311.07135857,
+            "attributed_gross_value": 49195311.07135857,
+            "attributed_contribution": 10772182.42138797,
+            "hypothetical_incremental_outcomes": 10680.654347899528,
+            "hypothetical_incremental_new_customers": 6674.036955360897,
+            "hypothetical_incremental_revenue": 23497439.56537896,
+            "hypothetical_incremental_contribution": -4132583.0520802042,
+            "cpa": 794.271135786131,
+            "cac": 1390.2165723237151,
+            "net_roas": 2.7698350108399024,
+            "gross_roas": 2.7698350108399024,
+            "hypothetical_incremental_roas": 1.322972237717452,
+            "attributed_contribution_margin": 0.21896766555175862,
+            "hypothetical_incremental_contribution_margin": -0.17587376022743928,
+            "other_net_revenue_assumption": 33552484.875,
+            "total_business_net_revenue": 82747795.94635856,
+            "allocation": {
+              "A01-C01": 2090170,
+              "A01-C02": 4324861,
+              "A01-C03": 3874744,
+              "A01-C04": 5008182,
+              "A01-C05": 1408992,
+              "A01-C06": 1054149
+            },
+            "spend_authorized": false,
+            "guardrail_pass": false
+          },
+          "base": {
+            "spend": 19734554.0,
+            "remediation_cost": 0,
+            "outcomes": 28106.740498709038,
+            "new_customers": 16094.781573414759,
+            "attributed_net_revenue": 61834829.097159885,
+            "attributed_gross_value": 61834829.097159885,
+            "attributed_contribution": 16129646.87635273,
+            "hypothetical_incremental_outcomes": 16806.299113679965,
+            "hypothetical_incremental_new_customers": 10517.672714051787,
+            "hypothetical_incremental_revenue": 36973858.05009592,
+            "hypothetical_incremental_contribution": 1710283.6690556323,
+            "cpa": 702.1288719304333,
+            "cac": 1226.146121336458,
+            "net_roas": 3.1333279230511053,
+            "gross_roas": 3.1333279230511053,
+            "hypothetical_incremental_roas": 1.8735593441886715,
+            "attributed_contribution_margin": 0.2608505127588939,
+            "hypothetical_incremental_contribution_margin": 0.046256565023275825,
+            "other_net_revenue_assumption": 37280538.75,
+            "total_business_net_revenue": 99115367.84715989,
+            "allocation": {
+              "A01-C01": 2322411.0,
+              "A01-C02": 4805401.0,
+              "A01-C03": 4305271.0,
+              "A01-C04": 5564647,
+              "A01-C05": 1565547.0,
+              "A01-C06": 1171277
+            },
+            "spend_authorized": false,
+            "guardrail_pass": true
+          },
+          "upside": {
+            "spend": 19744807.0,
+            "remediation_cost": 0,
+            "outcomes": 32331.416117070927,
+            "new_customers": 18514.722635985738,
+            "attributed_net_revenue": 71129115.45755604,
+            "attributed_gross_value": 71129115.45755604,
+            "attributed_contribution": 21510079.9653825,
+            "hypothetical_incremental_outcomes": 22232.841878275605,
+            "hypothetical_incremental_new_customers": 13913.93176483333,
+            "hypothetical_incremental_revenue": 48912252.13220633,
+            "hypothetical_incremental_contribution": 8624299.236679671,
+            "cpa": 610.7003457103377,
+            "cac": 1066.4381739979963,
+            "net_roas": 3.602421409211852,
+            "gross_roas": 3.602421409211852,
+            "hypothetical_incremental_roas": 2.4772210805710246,
+            "attributed_contribution_margin": 0.3024089337680283,
+            "hypothetical_incremental_contribution_margin": 0.17632185926276317,
+            "other_net_revenue_assumption": 41008592.625,
+            "total_business_net_revenue": 112137708.08255604,
+            "allocation": {
+              "A01-C01": 2322411.0,
+              "A01-C02": 4805401.0,
+              "A01-C03": 4305271.0,
+              "A01-C04": 5573587.0,
+              "A01-C05": 1565547.0,
+              "A01-C06": 1172590.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": true
+          }
+        },
+        "forecast_vs_target": {
+          "downside": {
+            "ads_spend_inr": {
+              "forecast": 17761098,
+              "target": 22114184.0,
+              "gap": -4353086.0,
+              "attainment": 0.8031541204504765
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 82747795.94635856,
+              "target": 121198407.0,
+              "gap": -38450611.05364144,
+              "attainment": 0.6827465640398934
+            },
+            "new_customers": {
+              "forecast": 12775.77778425755,
+              "target": 21454.0,
+              "gap": -8678.22221574245,
+              "attainment": 0.5954963076469446
+            }
+          },
+          "base": {
+            "ads_spend_inr": {
+              "forecast": 19734554.0,
+              "target": 22114184.0,
+              "gap": -2379630.0,
+              "attainment": 0.8923934973137603
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 99115367.84715989,
+              "target": 121198407.0,
+              "gap": -22083039.152840108,
+              "attainment": 0.8177943118275465
+            },
+            "new_customers": {
+              "forecast": 16094.781573414759,
+              "target": 21454.0,
+              "gap": -5359.218426585241,
+              "attainment": 0.7501995699363643
+            }
+          },
+          "upside": {
+            "ads_spend_inr": {
+              "forecast": 19744807.0,
+              "target": 22114184.0,
+              "gap": -2369377.0,
+              "attainment": 0.8928571363971648
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 112137708.08255604,
+              "target": 121198407.0,
+              "gap": -9060698.91744396,
+              "attainment": 0.9252407755042196
+            },
+            "new_customers": {
+              "forecast": 18514.722635985738,
+              "target": 21454.0,
+              "gap": -2939.2773640142623,
+              "attainment": 0.8629963007357946
+            }
+          }
+        },
+        "budget_ceiling": 23693768.0,
+        "strict_growth_status": "INFEASIBLE",
+        "rolling_four_quarter_run_rate": {
+          "note": "Four repetitions of Q1 scenario; no seasonality, churn or signed commitments modelled",
+          "targets": {
+            "ads_spend_inr": 88456736.0,
+            "total_business_net_revenue_inr": 484793628.0,
+            "new_customers": 85816.0
+          },
+          "forecasts": {
+            "downside": {
+              "ads_spend_inr": 71044392,
+              "total_business_net_revenue_inr": 330991183.78543425,
+              "new_customers": 51103.1111370302
+            },
+            "base": {
+              "ads_spend_inr": 78938216.0,
+              "total_business_net_revenue_inr": 396461471.38863957,
+              "new_customers": 64379.126293659036
+            },
+            "upside": {
+              "ads_spend_inr": 78979228.0,
+              "total_business_net_revenue_inr": 448550832.33022416,
+              "new_customers": 74058.89054394295
+            }
+          }
+        }
+      },
+      "health": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 1226.2310628892908,
+        "recent_cpa": 699.3985789594316,
+        "recent_net_roas": 3.1455597225736005,
+        "recent_new_weekly": 1244.25,
+        "reference_new_weekly": 1577.2
+      },
+      "active_recent_diagnostic_counts": {
+        "mobile_funnel": 16,
+        "budget_limited": 8
+      },
+      "opportunities": [
+        {
+          "opportunity_id": "A01-R",
+          "account_id": "A01",
+          "title": "Mobile funnel and checkout QA",
+          "type": "retention / repair",
+          "product": "Performance Max",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Ecommerce lead",
+          "next_action": "Mobile funnel and checkout QA",
+          "required_gate": "Confirm baseline and agree test scope",
+          "expected_decision_day": 30,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "illustrative_same_spend_attributed_revenue_change_inr": 14011961.770743042,
+          "illustrative_same_spend_incremental_contribution_change_inr": 4238523.510818468,
+          "assumed_remediation_cost_inr": 600000,
+          "conservative_post_repair_incremental_contribution_inr": -2467849.393783572,
+          "note": "Counterfactual full-repair bundle, not standalone impact of this action; avoid double count."
+        },
+        {
+          "opportunity_id": "A01-M",
+          "account_id": "A01",
+          "title": "Improve adoption depth: Performance Max",
+          "type": "upsell / existing product",
+          "product": "Performance Max",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CMO",
+          "next_action": "Audit mobile funnel and test recovery; do not scale through degraded landing/checkout experience.",
+          "required_gate": "Repair and conservative marginal economics",
+          "expected_decision_day": 45,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A01-X",
+          "account_id": "A01",
+          "title": "Evaluate GA4 / conversion measurement",
+          "type": "cross-sell / adoption",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "DISCOVERY",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Measurement and Search/Shopping specialists",
+          "next_action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+          "required_gate": "Fit, measurement and eligibility; no media assumption",
+          "expected_decision_day": 60,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A01-E",
+          "account_id": "A01",
+          "title": "Conditional account expansion",
+          "type": "incremental media",
+          "product": "Performance Max",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CFO",
+          "next_action": "Revisit budget only after experiment and CFO review",
+          "required_gate": "Strict growth feasibility, downside margin, signed client approval",
+          "expected_decision_day": 90,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "strict_feasible_hypothetical_incremental_media_inr": 0,
+          "unqualified_target_gap_inr": 2379630.0,
+          "note": "Target gap is not opportunity value; excluded from weighted pipeline"
+        }
+      ],
+      "stakeholders": {
+        "sponsor": "CMO",
+        "economic_buyer": "CFO",
+        "operator": "Ecommerce lead",
+        "specialist": "Measurement and Search/Shopping specialists",
+        "agency": "Commerce creative / web agency (role to confirm)",
+        "repair": "Mobile funnel and checkout QA",
+        "measure": "Mobile CVR +15% relative; CPA \u2264 target; no margin decline",
+        "discovery": "Which device/checkout steps and repeat purchase cohorts drive contribution? How are returns netted?",
+        "objection": "We need sales now, not another checkout test.",
+        "response": "Use existing traffic for a bounded test; avoid paying more for the same leakage. Show net conversion and margin before scale.",
+        "media": "Performance Max",
+        "cross_sell": "GA4 / conversion measurement",
+        "cadence": [
+          {
+            "role": "Ecommerce lead",
+            "meeting": "Weekly operational WBR",
+            "ask": "Mobile CVR +15% relative; CPA \u2264 target; no margin decline"
+          },
+          {
+            "role": "CMO",
+            "meeting": "Monthly business review",
+            "ask": "agree growth hypotheses and cross-functional priorities"
+          },
+          {
+            "role": "CFO",
+            "meeting": "Quarterly executive review",
+            "ask": "approve economics and scope; no automatic expansion"
+          },
+          {
+            "role": "Measurement and Search/Shopping specialists",
+            "meeting": "Biweekly specialist working session",
+            "ask": "evidence and implementation gates"
+          }
+        ]
+      },
+      "roadmap_90_day": [
+        {
+          "window": "Days 1\u201330",
+          "owner": "Ecommerce lead",
+          "deliverable": "Mobile funnel and checkout QA",
+          "success": "Mobile CVR +15% relative; CPA \u2264 target; no margin decline",
+          "gate": "Baseline evidence agreed; no scale"
+        },
+        {
+          "window": "Days 31\u201360",
+          "owner": "CMO",
+          "deliverable": "Run proposed controlled repair pilot / product discovery if approved",
+          "success": "Validate primary outcome and guardrails after lag",
+          "gate": "Pilot design, consent, economics, client approval"
+        },
+        {
+          "window": "Days 61\u201390",
+          "owner": "CFO",
+          "deliverable": "Executive review: retain, reduce, reallocate or defer; qualify expansion only if evidence supports",
+          "success": "Positive conservative incremental contribution; CPA/CAC/ROAS within thresholds; target gaps reviewed",
+          "gate": "Experimental and finance approval; no actual spend authorization"
+        }
+      ],
+      "spend_authorized": false,
+      "prioritisation": {
+        "retention_spend_exposure_inr": 1983709.0,
+        "priority_score": 37.51168446467975,
+        "reason": "Risk severity plus relative downside media retention exposure and 30-point critical tracking escalation; relationship evidence unavailable",
+        "rank": 2
+      }
+    },
+    {
+      "account_id": "A02",
+      "name": "ModeLane (fictional)",
+      "objective": "Grow new buyers and profitable category demand",
+      "history": {
+        "ads_spend_inr": 37394979.0,
+        "total_business_net_revenue_inr": 143737879.0,
+        "new_customers": 60595.0
+      },
+      "historical_tracker": {
+        "reference_weekly": {
+          "ads_spend_inr": 2872666.4,
+          "total_business_net_revenue_inr": 11398629.2,
+          "new_customers": 4805.6
+        },
+        "weekly": [
+          {
+            "week": 1,
+            "week_start": "2026-09-28",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2891299.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 11486642.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 4731.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 2,
+            "week_start": "2026-10-05",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2876064.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 11614129.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 4904.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 3,
+            "week_start": "2026-10-12",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2961476.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 11357604.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 4862.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 4,
+            "week_start": "2026-10-19",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2740739.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 10564836.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 4473.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 5,
+            "week_start": "2026-10-26",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2893754.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 11969935.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 5058.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 6,
+            "week_start": "2026-11-02",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2907449.0,
+                "target": 2872666.4,
+                "gap": 34782.60000000009,
+                "attainment": 1.0121081236582152
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 11358103.0,
+                "target": 11398629.2,
+                "gap": -40526.199999999255,
+                "attainment": 0.9964446426593121
+              },
+              "new_customers": {
+                "actual": 5056.0,
+                "target": 4805.6,
+                "gap": 250.39999999999964,
+                "attainment": 1.052105876477443
+              }
+            }
+          },
+          {
+            "week": 7,
+            "week_start": "2026-11-09",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2909149.0,
+                "target": 2872666.4,
+                "gap": 36482.60000000009,
+                "attainment": 1.0126999083499568
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 11068414.0,
+                "target": 11398629.2,
+                "gap": -330215.19999999925,
+                "attainment": 0.9710302709031012
+              },
+              "new_customers": {
+                "actual": 4622.0,
+                "target": 4805.6,
+                "gap": -183.60000000000036,
+                "attainment": 0.9617945729981687
+              }
+            }
+          },
+          {
+            "week": 8,
+            "week_start": "2026-11-16",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2879515.0,
+                "target": 2872666.4,
+                "gap": 6848.600000000093,
+                "attainment": 1.0023840568469768
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 11043428.0,
+                "target": 11398629.2,
+                "gap": -355201.19999999925,
+                "attainment": 0.96883825293659
+              },
+              "new_customers": {
+                "actual": 4537.0,
+                "target": 4805.6,
+                "gap": -268.60000000000036,
+                "attainment": 0.9441068753121358
+              }
+            }
+          },
+          {
+            "week": 9,
+            "week_start": "2026-11-23",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2872564.0,
+                "target": 2872666.4,
+                "gap": -102.39999999990687,
+                "attainment": 0.9999643536750387
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 10594103.0,
+                "target": 11398629.2,
+                "gap": -804526.1999999993,
+                "attainment": 0.9294190392648267
+              },
+              "new_customers": {
+                "actual": 4486.0,
+                "target": 4805.6,
+                "gap": -319.60000000000036,
+                "attainment": 0.933494256700516
+              }
+            }
+          },
+          {
+            "week": 10,
+            "week_start": "2026-11-30",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2864209.0,
+                "target": 2872666.4,
+                "gap": -8457.399999999907,
+                "attainment": 0.9970559059694506
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 10548720.0,
+                "target": 11398629.2,
+                "gap": -849909.1999999993,
+                "attainment": 0.925437595601408
+              },
+              "new_customers": {
+                "actual": 4537.0,
+                "target": 4805.6,
+                "gap": -268.60000000000036,
+                "attainment": 0.9441068753121358
+              }
+            }
+          },
+          {
+            "week": 11,
+            "week_start": "2026-12-07",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2869776.0,
+                "target": 2872666.4,
+                "gap": -2890.399999999907,
+                "attainment": 0.9989938267805827
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 10263609.0,
+                "target": 11398629.2,
+                "gap": -1135020.1999999993,
+                "attainment": 0.9004248510864798
+              },
+              "new_customers": {
+                "actual": 4530.0,
+                "target": 4805.6,
+                "gap": -275.60000000000036,
+                "attainment": 0.9426502413850507
+              }
+            }
+          },
+          {
+            "week": 12,
+            "week_start": "2026-12-14",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2904874.0,
+                "target": 2872666.4,
+                "gap": 32207.600000000093,
+                "attainment": 1.011211743904548
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 11118023.0,
+                "target": 11398629.2,
+                "gap": -280606.19999999925,
+                "attainment": 0.9753824609015267
+              },
+              "new_customers": {
+                "actual": 4504.0,
+                "target": 4805.6,
+                "gap": -301.60000000000036,
+                "attainment": 0.9372398867987347
+              }
+            }
+          },
+          {
+            "week": 13,
+            "week_start": "2026-12-21",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 2824111.0,
+                "target": 2872666.4,
+                "gap": -48555.39999999991,
+                "attainment": 0.983097445634481
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 10750333.0,
+                "target": 11398629.2,
+                "gap": -648296.1999999993,
+                "attainment": 0.94312507332022
+              },
+              "new_customers": {
+                "actual": 4295.0,
+                "target": 4805.6,
+                "gap": -510.60000000000036,
+                "attainment": 0.8937489595471949
+              }
+            }
+          }
+        ],
+        "monitoring_8_week": {
+          "ads_spend_inr": {
+            "actual": 23031647.0,
+            "target": 22981331.2,
+            "gap": 50315.800000000745,
+            "attainment": 1.0021894206024062
+          },
+          "total_business_net_revenue_inr": {
+            "actual": 86744733.0,
+            "target": 91189033.6,
+            "gap": -4444300.599999994,
+            "attainment": 0.9512627733341831
+          },
+          "new_customers": {
+            "actual": 36567.0,
+            "target": 38444.8,
+            "gap": -1877.800000000003,
+            "attainment": 0.9511559430664225
+          }
+        },
+        "reference_type": "synthetic historical run-rate, not approved target"
+      },
+      "next_quarter": {
+        "period": "illustrative 13-week Q1 2027 plan; not actual calendar billing",
+        "targets": {
+          "ads_spend_inr": 41882376.0,
+          "total_business_net_revenue_inr": 160986424.0,
+          "new_customers": 69684.0
+        },
+        "actuals": {
+          "ads_spend_inr": {
+            "actual": null,
+            "target": 41882376.0,
+            "gap": null,
+            "attainment": null
+          },
+          "total_business_net_revenue_inr": {
+            "actual": null,
+            "target": 160986424.0,
+            "gap": null,
+            "attainment": null
+          },
+          "new_customers": {
+            "actual": null,
+            "target": 69684.0,
+            "gap": null,
+            "attainment": null
+          }
+        },
+        "forecast": {
+          "downside": {
+            "spend": 33560045.0,
+            "remediation_cost": 0,
+            "outcomes": 79569.29107254502,
+            "new_customers": 46265.15097320891,
+            "attributed_net_revenue": 67633897.41166326,
+            "attributed_gross_value": 270535589.64665306,
+            "attributed_contribution": 15136361.13639755,
+            "hypothetical_incremental_outcomes": 37157.93992551837,
+            "hypothetical_incremental_new_customers": 23743.741357333467,
+            "hypothetical_incremental_revenue": 31584248.93669061,
+            "hypothetical_incremental_contribution": -10819385.765582763,
+            "cpa": 421.77132091578636,
+            "cac": 725.3849667416811,
+            "net_roas": 2.015310093048542,
+            "gross_roas": 8.061240372194169,
+            "hypothetical_incremental_roas": 0.9411265371274267,
+            "attributed_contribution_margin": 0.22379844598142778,
+            "hypothetical_incremental_contribution_margin": -0.34255637318683113,
+            "other_net_revenue_assumption": 48702083.625,
+            "total_business_net_revenue": 116335981.03666326,
+            "allocation": {
+              "A02-C01": 4935586,
+              "A02-C02": 6879024,
+              "A02-C03": 8488687,
+              "A02-C04": 8601393,
+              "A02-C05": 3377608,
+              "A02-C06": 1277747.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": false
+          },
+          "base": {
+            "spend": 37146967.0,
+            "remediation_cost": 0,
+            "outcomes": 99354.08080153794,
+            "new_customers": 58127.69258005626,
+            "attributed_net_revenue": 84450968.68130726,
+            "attributed_gross_value": 337803874.725229,
+            "attributed_contribution": 23657730.45054122,
+            "hypothetical_incremental_outcomes": 58216.16425236023,
+            "hypothetical_incremental_new_customers": 37358.908210392816,
+            "hypothetical_incremental_revenue": 49483739.61450619,
+            "hypothetical_incremental_contribution": -1518674.4775555423,
+            "cpa": 373.8846628172417,
+            "cac": 639.0580006051231,
+            "net_roas": 2.273428371185924,
+            "gross_roas": 9.093713484743695,
+            "hypothetical_incremental_roas": 1.3321071304288772,
+            "attributed_contribution_margin": 0.2801356908032451,
+            "hypothetical_incremental_contribution_margin": -0.030690374037744345,
+            "other_net_revenue_assumption": 54113426.25,
+            "total_business_net_revenue": 138564394.93130726,
+            "allocation": {
+              "A02-C01": 5483985.0,
+              "A02-C02": 7643360.0,
+              "A02-C03": 9431874,
+              "A02-C04": 9557103,
+              "A02-C05": 3752898,
+              "A02-C06": 1277747.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": false
+          },
+          "upside": {
+            "spend": 37394979.0,
+            "remediation_cost": 0,
+            "outcomes": 114691.06379946086,
+            "new_customers": 67172.29519162711,
+            "attributed_net_revenue": 97487404.22954172,
+            "attributed_gross_value": 389949616.9181669,
+            "attributed_contribution": 32795952.045270033,
+            "hypothetical_incremental_outcomes": 77318.18407541247,
+            "hypothetical_incremental_new_customers": 49652.539005218794,
+            "hypothetical_incremental_revenue": 65720456.4641006,
+            "hypothetical_incremental_contribution": 9923749.65415243,
+            "cpa": 326.04963073135076,
+            "cac": 556.7024156807613,
+            "net_roas": 2.606965074897935,
+            "gross_roas": 10.42786029959174,
+            "hypothetical_incremental_roas": 1.7574673986071927,
+            "attributed_contribution_margin": 0.3364121991395873,
+            "hypothetical_incremental_contribution_margin": 0.15099940243983573,
+            "other_net_revenue_assumption": 59524768.87500001,
+            "total_business_net_revenue": 157012173.10454172,
+            "allocation": {
+              "A02-C01": 5483985.0,
+              "A02-C02": 7643360.0,
+              "A02-C03": 9462074.0,
+              "A02-C04": 9711404.0,
+              "A02-C05": 3816409.0,
+              "A02-C06": 1277747.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": true
+          }
+        },
+        "forecast_vs_target": {
+          "downside": {
+            "ads_spend_inr": {
+              "forecast": 33560045.0,
+              "target": 41882376.0,
+              "gap": -8322331.0,
+              "attainment": 0.8012927681084759
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 116335981.03666326,
+              "target": 160986424.0,
+              "gap": -44650442.963336736,
+              "attainment": 0.7226446686999102
+            },
+            "new_customers": {
+              "forecast": 46265.15097320891,
+              "target": 69684.0,
+              "gap": -23418.84902679109,
+              "attainment": 0.6639278883704854
+            }
+          },
+          "base": {
+            "ads_spend_inr": {
+              "forecast": 37146967.0,
+              "target": 41882376.0,
+              "gap": -4735409.0,
+              "attainment": 0.8869355215186454
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 138564394.93130726,
+              "target": 160986424.0,
+              "gap": -22422029.068692744,
+              "attainment": 0.8607209942827679
+            },
+            "new_customers": {
+              "forecast": 58127.69258005626,
+              "target": 69684.0,
+              "gap": -11556.30741994374,
+              "attainment": 0.8341612505030748
+            }
+          },
+          "upside": {
+            "ads_spend_inr": {
+              "forecast": 37394979.0,
+              "target": 41882376.0,
+              "gap": -4487397.0,
+              "attainment": 0.892857153089882
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 157012173.10454172,
+              "target": 160986424.0,
+              "gap": -3974250.895458281,
+              "attainment": 0.975313130158986
+            },
+            "new_customers": {
+              "forecast": 67172.29519162711,
+              "target": 69684.0,
+              "gap": -2511.704808372888,
+              "attainment": 0.963955788870144
+            }
+          }
+        },
+        "budget_ceiling": 44873975.0,
+        "strict_growth_status": "INFEASIBLE",
+        "rolling_four_quarter_run_rate": {
+          "note": "Four repetitions of Q1 scenario; no seasonality, churn or signed commitments modelled",
+          "targets": {
+            "ads_spend_inr": 167529504.0,
+            "total_business_net_revenue_inr": 643945696.0,
+            "new_customers": 278736.0
+          },
+          "forecasts": {
+            "downside": {
+              "ads_spend_inr": 134240180.0,
+              "total_business_net_revenue_inr": 465343924.14665306,
+              "new_customers": 185060.60389283564
+            },
+            "base": {
+              "ads_spend_inr": 148587868.0,
+              "total_business_net_revenue_inr": 554257579.725229,
+              "new_customers": 232510.77032022504
+            },
+            "upside": {
+              "ads_spend_inr": 149579916.0,
+              "total_business_net_revenue_inr": 628048692.4181669,
+              "new_customers": 268689.18076650845
+            }
+          }
+        }
+      },
+      "health": {
+        "score": 80,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 641.608082391134,
+        "recent_cpa": 374.3132836990596,
+        "recent_net_roas": 2.2708251003012307,
+        "recent_new_weekly": 4466.5,
+        "reference_new_weekly": 4805.6
+      },
+      "active_recent_diagnostic_counts": {
+        "brand_cost": 7,
+        "feed_quality": 8
+      },
+      "opportunities": [
+        {
+          "opportunity_id": "A02-R",
+          "account_id": "A02",
+          "title": "Feed eligibility and brand-cost review",
+          "type": "retention / repair",
+          "product": "Shopping",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Growth lead / catalog lead",
+          "next_action": "Feed eligibility and brand-cost review",
+          "required_gate": "Confirm baseline and agree test scope",
+          "expected_decision_day": 30,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "illustrative_same_spend_attributed_revenue_change_inr": 8939536.842428625,
+          "illustrative_same_spend_incremental_contribution_change_inr": 3140951.8072279794,
+          "assumed_remediation_cost_inr": 140000,
+          "conservative_post_repair_incremental_contribution_inr": -10973696.999951774,
+          "note": "Counterfactual full-repair bundle, not standalone impact of this action; avoid double count."
+        },
+        {
+          "opportunity_id": "A02-M",
+          "account_id": "A02",
+          "title": "Improve adoption depth: Shopping",
+          "type": "upsell / existing product",
+          "product": "Shopping",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CEO",
+          "next_action": "Resolve item disapprovals and verify catalog/feed eligibility; recheck CPA and net ROAS before expansion.",
+          "required_gate": "Repair and conservative marginal economics",
+          "expected_decision_day": 45,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A02-X",
+          "account_id": "A02",
+          "title": "Evaluate YouTube",
+          "type": "cross-sell / adoption",
+          "product": "YouTube",
+          "product_readiness": "DISCOVERY",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Merchant Center and Search specialists",
+          "next_action": "Establish creative inventory and an objective-specific measurement/holdout plan before considering a test.",
+          "required_gate": "Fit, measurement and eligibility; no media assumption",
+          "expected_decision_day": 60,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A02-E",
+          "account_id": "A02",
+          "title": "Conditional account expansion",
+          "type": "incremental media",
+          "product": "Shopping",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CEO / finance lead (validate)",
+          "next_action": "Revisit budget only after experiment and CFO review",
+          "required_gate": "Strict growth feasibility, downside margin, signed client approval",
+          "expected_decision_day": 90,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "strict_feasible_hypothetical_incremental_media_inr": 0,
+          "unqualified_target_gap_inr": 4735409.0,
+          "note": "Target gap is not opportunity value; excluded from weighted pipeline"
+        }
+      ],
+      "stakeholders": {
+        "sponsor": "CEO",
+        "economic_buyer": "CEO / finance lead (validate)",
+        "operator": "Growth lead / catalog lead",
+        "specialist": "Merchant Center and Search specialists",
+        "agency": "Seller-feed operations partner (role to confirm)",
+        "repair": "Feed eligibility and brand-cost review",
+        "measure": "Feed approved \u226595%; brand CPC \u221210% with buyer volume protected",
+        "discovery": "Which categories have reliable stock, seller service levels, take rates and commission margin?",
+        "objection": "Our gross marketplace ROAS already looks excellent.",
+        "response": "Optimise against commission revenue, not GMV. Demonstrate profitable new-buyer acquisition after seller costs.",
+        "media": "Shopping",
+        "cross_sell": "YouTube",
+        "cadence": [
+          {
+            "role": "Growth lead / catalog lead",
+            "meeting": "Weekly operational WBR",
+            "ask": "Feed approved \u226595%; brand CPC \u221210% with buyer volume protected"
+          },
+          {
+            "role": "CEO",
+            "meeting": "Monthly business review",
+            "ask": "agree growth hypotheses and cross-functional priorities"
+          },
+          {
+            "role": "CEO / finance lead (validate)",
+            "meeting": "Quarterly executive review",
+            "ask": "approve economics and scope; no automatic expansion"
+          },
+          {
+            "role": "Merchant Center and Search specialists",
+            "meeting": "Biweekly specialist working session",
+            "ask": "evidence and implementation gates"
+          }
+        ]
+      },
+      "roadmap_90_day": [
+        {
+          "window": "Days 1\u201330",
+          "owner": "Growth lead / catalog lead",
+          "deliverable": "Feed eligibility and brand-cost review",
+          "success": "Feed approved \u226595%; brand CPC \u221210% with buyer volume protected",
+          "gate": "Baseline evidence agreed; no scale"
+        },
+        {
+          "window": "Days 31\u201360",
+          "owner": "CEO",
+          "deliverable": "Run proposed controlled repair pilot / product discovery if approved",
+          "success": "Validate primary outcome and guardrails after lag",
+          "gate": "Pilot design, consent, economics, client approval"
+        },
+        {
+          "window": "Days 61\u201390",
+          "owner": "CEO / finance lead (validate)",
+          "deliverable": "Executive review: retain, reduce, reallocate or defer; qualify expansion only if evidence supports",
+          "success": "Positive conservative incremental contribution; CPA/CAC/ROAS within thresholds; target gaps reviewed",
+          "gate": "Experimental and finance approval; no actual spend authorization"
+        }
+      ],
+      "spend_authorized": false,
+      "prioritisation": {
+        "retention_spend_exposure_inr": 3834934.0,
+        "priority_score": 22.563802750096478,
+        "reason": "Risk severity plus relative downside media retention exposure and 30-point critical tracking escalation; relationship evidence unavailable",
+        "rank": 4
+      }
+    },
+    {
+      "account_id": "A03",
+      "name": "HearthLink (fictional)",
+      "objective": "Increase qualified demand in serviceable cities",
+      "history": {
+        "ads_spend_inr": 14859777.0,
+        "total_business_net_revenue_inr": 51667423.0,
+        "new_customers": 9563.0
+      },
+      "historical_tracker": {
+        "reference_weekly": {
+          "ads_spend_inr": 1149991.0,
+          "total_business_net_revenue_inr": 4133950.0,
+          "new_customers": 786.4
+        },
+        "weekly": [
+          {
+            "week": 1,
+            "week_start": "2026-09-28",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1163781.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4099193.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 826.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 2,
+            "week_start": "2026-10-05",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1170165.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4299822.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 801.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 3,
+            "week_start": "2026-10-12",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1144930.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4008251.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 765.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 4,
+            "week_start": "2026-10-19",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1121117.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4043692.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 750.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 5,
+            "week_start": "2026-10-26",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1149962.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4218792.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 790.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 6,
+            "week_start": "2026-11-02",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1169229.0,
+                "target": 1149991.0,
+                "gap": 19238.0,
+                "attainment": 1.0167288265734253
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3891537.0,
+                "target": 4133950.0,
+                "gap": -242413.0,
+                "attainment": 0.9413604421920924
+              },
+              "new_customers": {
+                "actual": 698.0,
+                "target": 786.4,
+                "gap": -88.39999999999998,
+                "attainment": 0.887589013224822
+              }
+            }
+          },
+          {
+            "week": 7,
+            "week_start": "2026-11-09",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1116100.0,
+                "target": 1149991.0,
+                "gap": -33891.0,
+                "attainment": 0.9705293345774011
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3756067.0,
+                "target": 4133950.0,
+                "gap": -377883.0,
+                "attainment": 0.9085903312812201
+              },
+              "new_customers": {
+                "actual": 660.0,
+                "target": 786.4,
+                "gap": -126.39999999999998,
+                "attainment": 0.8392675483214649
+              }
+            }
+          },
+          {
+            "week": 8,
+            "week_start": "2026-11-16",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1160123.0,
+                "target": 1149991.0,
+                "gap": 10132.0,
+                "attainment": 1.008810503734377
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3965340.0,
+                "target": 4133950.0,
+                "gap": -168610.0,
+                "attainment": 0.9592133431705754
+              },
+              "new_customers": {
+                "actual": 751.0,
+                "target": 786.4,
+                "gap": -35.39999999999998,
+                "attainment": 0.9549847405900306
+              }
+            }
+          },
+          {
+            "week": 9,
+            "week_start": "2026-11-23",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1119813.0,
+                "target": 1149991.0,
+                "gap": -30178.0,
+                "attainment": 0.9737580554978257
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3692305.0,
+                "target": 4133950.0,
+                "gap": -441645.0,
+                "attainment": 0.893166342118313
+              },
+              "new_customers": {
+                "actual": 670.0,
+                "target": 786.4,
+                "gap": -116.39999999999998,
+                "attainment": 0.8519837232960326
+              }
+            }
+          },
+          {
+            "week": 10,
+            "week_start": "2026-11-30",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1145584.0,
+                "target": 1149991.0,
+                "gap": -4407.0,
+                "attainment": 0.9961677960957955
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4058839.0,
+                "target": 4133950.0,
+                "gap": -75111.0,
+                "attainment": 0.98183069461411
+              },
+              "new_customers": {
+                "actual": 739.0,
+                "target": 786.4,
+                "gap": -47.39999999999998,
+                "attainment": 0.9397253306205494
+              }
+            }
+          },
+          {
+            "week": 11,
+            "week_start": "2026-12-07",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1148152.0,
+                "target": 1149991.0,
+                "gap": -1839.0,
+                "attainment": 0.9984008570501857
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3875248.0,
+                "target": 4133950.0,
+                "gap": -258702.0,
+                "attainment": 0.9374201429625418
+              },
+              "new_customers": {
+                "actual": 727.0,
+                "target": 786.4,
+                "gap": -59.39999999999998,
+                "attainment": 0.9244659206510681
+              }
+            }
+          },
+          {
+            "week": 12,
+            "week_start": "2026-12-14",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1110005.0,
+                "target": 1149991.0,
+                "gap": -39986.0,
+                "attainment": 0.9652292930988156
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3828298.0,
+                "target": 4133950.0,
+                "gap": -305652.0,
+                "attainment": 0.9260629664122692
+              },
+              "new_customers": {
+                "actual": 660.0,
+                "target": 786.4,
+                "gap": -126.39999999999998,
+                "attainment": 0.8392675483214649
+              }
+            }
+          },
+          {
+            "week": 13,
+            "week_start": "2026-12-21",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1140816.0,
+                "target": 1149991.0,
+                "gap": -9175.0,
+                "attainment": 0.9920216766913827
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3930039.0,
+                "target": 4133950.0,
+                "gap": -203911.0,
+                "attainment": 0.9506740526614981
+              },
+              "new_customers": {
+                "actual": 726.0,
+                "target": 786.4,
+                "gap": -60.39999999999998,
+                "attainment": 0.9231943031536114
+              }
+            }
+          }
+        ],
+        "monitoring_8_week": {
+          "ads_spend_inr": {
+            "actual": 9109822.0,
+            "target": 9199928.0,
+            "gap": -90106.0,
+            "attainment": 0.9902057929149011
+          },
+          "total_business_net_revenue_inr": {
+            "actual": 30997673.0,
+            "target": 33071600.0,
+            "gap": -2073927.0,
+            "attainment": 0.9372897894265775
+          },
+          "new_customers": {
+            "actual": 5631.0,
+            "target": 6291.2,
+            "gap": -660.1999999999998,
+            "attainment": 0.8950597660223805
+          }
+        },
+        "reference_type": "synthetic historical run-rate, not approved target"
+      },
+      "next_quarter": {
+        "period": "illustrative 13-week Q1 2027 plan; not actual calendar billing",
+        "targets": {
+          "ads_spend_inr": 16642950.0,
+          "total_business_net_revenue_inr": 57867514.0,
+          "new_customers": 10997.0
+        },
+        "actuals": {
+          "ads_spend_inr": {
+            "actual": null,
+            "target": 16642950.0,
+            "gap": null,
+            "attainment": null
+          },
+          "total_business_net_revenue_inr": {
+            "actual": null,
+            "target": 57867514.0,
+            "gap": null,
+            "attainment": null
+          },
+          "new_customers": {
+            "actual": null,
+            "target": 10997.0,
+            "gap": null,
+            "attainment": null
+          }
+        },
+        "forecast": {
+          "downside": {
+            "spend": 14859777.0,
+            "remediation_cost": 0,
+            "outcomes": 13121.124628793908,
+            "new_customers": 7930.782946484868,
+            "attributed_net_revenue": 25927342.266496763,
+            "attributed_gross_value": 68229848.06972833,
+            "attributed_contribution": 3289362.586547733,
+            "hypothetical_incremental_outcomes": 6018.054958437083,
+            "hypothetical_incremental_new_customers": 3983.6119750896605,
+            "hypothetical_incremental_revenue": 11891676.597871674,
+            "hypothetical_incremental_contribution": -6535603.381489828,
+            "cpa": 1132.5078772128018,
+            "cac": 1873.6834812237857,
+            "net_roas": 1.744800225904922,
+            "gross_roas": 4.591579541855058,
+            "hypothetical_incremental_roas": 0.8002594250150372,
+            "attributed_contribution_margin": 0.12686848319190192,
+            "hypothetical_incremental_contribution_margin": -0.5495947798193187,
+            "other_net_revenue_assumption": 18660142.8,
+            "total_business_net_revenue": 44587485.06649676,
+            "allocation": {
+              "A03-C01": 1302123.0,
+              "A03-C02": 6300909.0,
+              "A03-C03": 4789854.0,
+              "A03-C04": 1449655.0,
+              "A03-C05": 1017236.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": false
+          },
+          "base": {
+            "spend": 14859777.0,
+            "remediation_cost": 0,
+            "outcomes": 15436.617210345774,
+            "new_customers": 9330.332878217492,
+            "attributed_net_revenue": 30502755.60764325,
+            "attributed_gross_value": 80270409.49379803,
+            "attributed_contribution": 6492151.925350273,
+            "hypothetical_incremental_outcomes": 8850.080821231004,
+            "hypothetical_incremental_new_customers": 5858.252904543618,
+            "hypothetical_incremental_revenue": 17487759.702752464,
+            "hypothetical_incremental_contribution": -2618345.208073277,
+            "cpa": 962.6316956308815,
+            "cac": 1592.6309590402177,
+            "net_roas": 2.0527061481234377,
+            "gross_roas": 5.401858284535362,
+            "hypothetical_incremental_roas": 1.176852095610349,
+            "attributed_contribution_margin": 0.2128382107131166,
+            "hypothetical_incremental_contribution_margin": -0.14972445027713674,
+            "other_net_revenue_assumption": 20733492.0,
+            "total_business_net_revenue": 51236247.60764325,
+            "allocation": {
+              "A03-C01": 1302123.0,
+              "A03-C02": 6300909.0,
+              "A03-C03": 4789854.0,
+              "A03-C04": 1449655.0,
+              "A03-C05": 1017236.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": false
+          },
+          "upside": {
+            "spend": 14859777.0,
+            "remediation_cost": 0,
+            "outcomes": 17752.10979189764,
+            "new_customers": 10729.882809950115,
+            "attributed_net_revenue": 35078168.94878974,
+            "attributed_gross_value": 92310970.91786772,
+            "attributed_contribution": 9694941.264152814,
+            "hypothetical_incremental_outcomes": 11704.231886078,
+            "hypothetical_incremental_new_customers": 7747.539466258933,
+            "hypothetical_incremental_revenue": 23127562.20689013,
+            "hypothetical_incremental_contribution": 1329516.5448230896,
+            "cpa": 837.0710396790273,
+            "cac": 1384.8964861219285,
+            "net_roas": 2.3606120703419533,
+            "gross_roas": 6.2121370272156655,
+            "hypothetical_incremental_roas": 1.556386896444686,
+            "attributed_contribution_margin": 0.2763810527940144,
+            "hypothetical_incremental_contribution_margin": 0.05748623797569992,
+            "other_net_revenue_assumption": 22806841.200000003,
+            "total_business_net_revenue": 57885010.14878974,
+            "allocation": {
+              "A03-C01": 1302123.0,
+              "A03-C02": 6300909.0,
+              "A03-C03": 4789854.0,
+              "A03-C04": 1449655.0,
+              "A03-C05": 1017236.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": true
+          }
+        },
+        "forecast_vs_target": {
+          "downside": {
+            "ads_spend_inr": {
+              "forecast": 14859777.0,
+              "target": 16642950.0,
+              "gap": -1783173.0,
+              "attainment": 0.8928571557326075
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 44587485.06649676,
+              "target": 57867514.0,
+              "gap": -13280028.93350324,
+              "attainment": 0.7705097728320722
+            },
+            "new_customers": {
+              "forecast": 7930.782946484868,
+              "target": 10997.0,
+              "gap": -3066.2170535151317,
+              "attainment": 0.7211769524856659
+            }
+          },
+          "base": {
+            "ads_spend_inr": {
+              "forecast": 14859777.0,
+              "target": 16642950.0,
+              "gap": -1783173.0,
+              "attainment": 0.8928571557326075
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 51236247.60764325,
+              "target": 57867514.0,
+              "gap": -6631266.392356753,
+              "attainment": 0.885406060603247
+            },
+            "new_customers": {
+              "forecast": 9330.332878217492,
+              "target": 10997.0,
+              "gap": -1666.6671217825078,
+              "attainment": 0.8484434735125481
+            }
+          },
+          "upside": {
+            "ads_spend_inr": {
+              "forecast": 14859777.0,
+              "target": 16642950.0,
+              "gap": -1783173.0,
+              "attainment": 0.8928571557326075
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 57885010.14878974,
+              "target": 57867514.0,
+              "gap": 17496.1487897411,
+              "attainment": 1.000302348374422
+            },
+            "new_customers": {
+              "forecast": 10729.882809950115,
+              "target": 10997.0,
+              "gap": -267.1171900498848,
+              "attainment": 0.9757099945394303
+            }
+          }
+        },
+        "budget_ceiling": 17831732.0,
+        "strict_growth_status": "INFEASIBLE",
+        "rolling_four_quarter_run_rate": {
+          "note": "Four repetitions of Q1 scenario; no seasonality, churn or signed commitments modelled",
+          "targets": {
+            "ads_spend_inr": 66571800.0,
+            "total_business_net_revenue_inr": 231470056.0,
+            "new_customers": 43988.0
+          },
+          "forecasts": {
+            "downside": {
+              "ads_spend_inr": 59439108.0,
+              "total_business_net_revenue_inr": 178349940.26598704,
+              "new_customers": 31723.131785939473
+            },
+            "base": {
+              "ads_spend_inr": 59439108.0,
+              "total_business_net_revenue_inr": 204944990.430573,
+              "new_customers": 37321.33151286997
+            },
+            "upside": {
+              "ads_spend_inr": 59439108.0,
+              "total_business_net_revenue_inr": 231540040.59515896,
+              "new_customers": 42919.53123980046
+            }
+          }
+        }
+      },
+      "health": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "HIGH",
+        "recent_cac": 1593.4631837307154,
+        "recent_cpa": 964.2599193719499,
+        "recent_net_roas": 2.0492400029309787,
+        "recent_new_weekly": 713.0,
+        "reference_new_weekly": 786.4
+      },
+      "active_recent_diagnostic_counts": {
+        "targeting_risk": 8,
+        "tracking_gap": 8
+      },
+      "opportunities": [
+        {
+          "opportunity_id": "A03-R",
+          "account_id": "A03",
+          "title": "Offline paid-booking reconciliation and serviceable geo QA",
+          "type": "retention / repair",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Analytics lead / CRM operations",
+          "next_action": "Offline paid-booking reconciliation and serviceable geo QA",
+          "required_gate": "Confirm baseline and agree test scope",
+          "expected_decision_day": 30,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "illustrative_same_spend_attributed_revenue_change_inr": 2171363.692499753,
+          "illustrative_same_spend_incremental_contribution_change_inr": 914965.9385623708,
+          "assumed_remediation_cost_inr": 225000,
+          "conservative_post_repair_incremental_contribution_inr": -5985426.543267416,
+          "note": "Counterfactual full-repair bundle, not standalone impact of this action; avoid double count."
+        },
+        {
+          "opportunity_id": "A03-M",
+          "account_id": "A03",
+          "title": "Improve adoption depth: Search",
+          "type": "upsell / existing product",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "Marketing head",
+          "next_action": "Audit search queries, serviceable geographies and CRM booking quality before reallocation.",
+          "required_gate": "Repair and conservative marginal economics",
+          "expected_decision_day": 45,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A03-X",
+          "account_id": "A03",
+          "title": "Evaluate GA4 / conversion measurement",
+          "type": "cross-sell / adoption",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Measurement and Search specialists",
+          "next_action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+          "required_gate": "Fit, measurement and eligibility; no media assumption",
+          "expected_decision_day": 60,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A03-E",
+          "account_id": "A03",
+          "title": "Conditional account expansion",
+          "type": "incremental media",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "COO",
+          "next_action": "Revisit budget only after experiment and CFO review",
+          "required_gate": "Strict growth feasibility, downside margin, signed client approval",
+          "expected_decision_day": 90,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "strict_feasible_hypothetical_incremental_media_inr": 0,
+          "unqualified_target_gap_inr": 1783173.0,
+          "note": "Target gap is not opportunity value; excluded from weighted pipeline"
+        }
+      ],
+      "stakeholders": {
+        "sponsor": "Marketing head",
+        "economic_buyer": "COO",
+        "operator": "Analytics lead / CRM operations",
+        "specialist": "Measurement and Search specialists",
+        "agency": "CRM integration partner (role to confirm)",
+        "repair": "Offline paid-booking reconciliation and serviceable geo QA",
+        "measure": "Absolute matched-cohort gap \u22645% after lag; completed-booking CVR +15%",
+        "discovery": "What percentage of leads become completed paid bookings, by serviceable city and capacity?",
+        "objection": "Google reports enough conversions; why pause expansion?",
+        "response": "Reconcile qualified paid bookings with unique IDs and lag. Leads are not paid jobs; keep the plan frozen until measurement is reliable.",
+        "media": "Search",
+        "cross_sell": "GA4 / conversion measurement",
+        "cadence": [
+          {
+            "role": "Analytics lead / CRM operations",
+            "meeting": "Weekly operational WBR",
+            "ask": "Absolute matched-cohort gap \u22645% after lag; completed-booking CVR +15%"
+          },
+          {
+            "role": "Marketing head",
+            "meeting": "Monthly business review",
+            "ask": "agree growth hypotheses and cross-functional priorities"
+          },
+          {
+            "role": "COO",
+            "meeting": "Quarterly executive review",
+            "ask": "approve economics and scope; no automatic expansion"
+          },
+          {
+            "role": "Measurement and Search specialists",
+            "meeting": "Biweekly specialist working session",
+            "ask": "evidence and implementation gates"
+          }
+        ]
+      },
+      "roadmap_90_day": [
+        {
+          "window": "Days 1\u201330",
+          "owner": "Analytics lead / CRM operations",
+          "deliverable": "Offline paid-booking reconciliation and serviceable geo QA",
+          "success": "Absolute matched-cohort gap \u22645% after lag; completed-booking CVR +15%",
+          "gate": "Baseline evidence agreed; no scale"
+        },
+        {
+          "window": "Days 31\u201360",
+          "owner": "Marketing head",
+          "deliverable": "Run proposed controlled repair pilot / product discovery if approved",
+          "success": "Validate primary outcome and guardrails after lag",
+          "gate": "Pilot design, consent, economics, client approval"
+        },
+        {
+          "window": "Days 61\u201390",
+          "owner": "COO",
+          "deliverable": "Executive review: retain, reduce, reallocate or defer; qualify expansion only if evidence supports",
+          "success": "Positive conservative incremental contribution; CPA/CAC/ROAS within thresholds; target gaps reviewed",
+          "gate": "Experimental and finance approval; no actual spend authorization"
+        }
+      ],
+      "spend_authorized": false,
+      "prioritisation": {
+        "retention_spend_exposure_inr": 0,
+        "priority_score": 65.0,
+        "reason": "Risk severity plus relative downside media retention exposure and 30-point critical tracking escalation; relationship evidence unavailable",
+        "rank": 1
+      }
+    },
+    {
+      "account_id": "A04",
+      "name": "BrightCourse (fictional)",
+      "objective": "Increase paid subscribers and diversify acquisition",
+      "history": {
+        "ads_spend_inr": 15038070.0,
+        "total_business_net_revenue_inr": 56264125.0,
+        "new_customers": 11556.0
+      },
+      "historical_tracker": {
+        "reference_weekly": {
+          "ads_spend_inr": 1158257.2,
+          "total_business_net_revenue_inr": 4514844.8,
+          "new_customers": 957.4
+        },
+        "weekly": [
+          {
+            "week": 1,
+            "week_start": "2026-09-28",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1171784.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4658090.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 969.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 2,
+            "week_start": "2026-10-05",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1154126.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4457571.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 933.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 3,
+            "week_start": "2026-10-12",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1154603.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4601179.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 928.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 4,
+            "week_start": "2026-10-19",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1125408.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4369260.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 959.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 5,
+            "week_start": "2026-10-26",
+            "period": "reference",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1185365.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4488124.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              },
+              "new_customers": {
+                "actual": 998.0,
+                "target": null,
+                "gap": null,
+                "attainment": null
+              }
+            }
+          },
+          {
+            "week": 6,
+            "week_start": "2026-11-02",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1138749.0,
+                "target": 1158257.2,
+                "gap": -19508.199999999953,
+                "attainment": 0.9831572814742702
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4457179.0,
+                "target": 4514844.8,
+                "gap": -57665.799999999814,
+                "attainment": 0.9872275122281059
+              },
+              "new_customers": {
+                "actual": 996.0,
+                "target": 957.4,
+                "gap": 38.60000000000002,
+                "attainment": 1.0403175266346354
+              }
+            }
+          },
+          {
+            "week": 7,
+            "week_start": "2026-11-09",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1148199.0,
+                "target": 1158257.2,
+                "gap": -10058.199999999953,
+                "attainment": 0.991316091106535
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4588154.0,
+                "target": 4514844.8,
+                "gap": 73309.20000000019,
+                "attainment": 1.0162373687795425
+              },
+              "new_customers": {
+                "actual": 950.0,
+                "target": 957.4,
+                "gap": -7.399999999999977,
+                "attainment": 0.9922707332358471
+              }
+            }
+          },
+          {
+            "week": 8,
+            "week_start": "2026-11-16",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1157729.0,
+                "target": 1158257.2,
+                "gap": -528.1999999999534,
+                "attainment": 0.9995439700266918
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4647326.0,
+                "target": 4514844.8,
+                "gap": 132481.2000000002,
+                "attainment": 1.0293434671331338
+              },
+              "new_customers": {
+                "actual": 1016.0,
+                "target": 957.4,
+                "gap": 58.60000000000002,
+                "attainment": 1.0612074368080218
+              }
+            }
+          },
+          {
+            "week": 9,
+            "week_start": "2026-11-23",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1153208.0,
+                "target": 1158257.2,
+                "gap": -5049.199999999953,
+                "attainment": 0.9956406918946846
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4118584.0,
+                "target": 4514844.8,
+                "gap": -396260.7999999998,
+                "attainment": 0.9122315788130746
+              },
+              "new_customers": {
+                "actual": 778.0,
+                "target": 957.4,
+                "gap": -179.39999999999998,
+                "attainment": 0.8126175057447254
+              }
+            }
+          },
+          {
+            "week": 10,
+            "week_start": "2026-11-30",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1155359.0,
+                "target": 1158257.2,
+                "gap": -2898.1999999999534,
+                "attainment": 0.9974977923728858
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4016102.0,
+                "target": 4514844.8,
+                "gap": -498742.7999999998,
+                "attainment": 0.8895326811676894
+              },
+              "new_customers": {
+                "actual": 762.0,
+                "target": 957.4,
+                "gap": -195.39999999999998,
+                "attainment": 0.7959055776060163
+              }
+            }
+          },
+          {
+            "week": 11,
+            "week_start": "2026-12-07",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1159970.0,
+                "target": 1158257.2,
+                "gap": 1712.8000000000466,
+                "attainment": 1.0014787734537718
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3880996.0,
+                "target": 4514844.8,
+                "gap": -633848.7999999998,
+                "attainment": 0.8596078429982799
+              },
+              "new_customers": {
+                "actual": 770.0,
+                "target": 957.4,
+                "gap": -187.39999999999998,
+                "attainment": 0.8042615416753708
+              }
+            }
+          },
+          {
+            "week": 12,
+            "week_start": "2026-12-14",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1161147.0,
+                "target": 1158257.2,
+                "gap": 2889.8000000000466,
+                "attainment": 1.0024949553518856
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 4030415.0,
+                "target": 4514844.8,
+                "gap": -484429.7999999998,
+                "attainment": 0.8927028898091912
+              },
+              "new_customers": {
+                "actual": 732.0,
+                "target": 957.4,
+                "gap": -225.39999999999998,
+                "attainment": 0.7645707123459369
+              }
+            }
+          },
+          {
+            "week": 13,
+            "week_start": "2026-12-21",
+            "period": "monitoring",
+            "metrics": {
+              "ads_spend_inr": {
+                "actual": 1172423.0,
+                "target": 1158257.2,
+                "gap": 14165.800000000047,
+                "attainment": 1.0122302714802895
+              },
+              "total_business_net_revenue_inr": {
+                "actual": 3951145.0,
+                "target": 4514844.8,
+                "gap": -563699.7999999998,
+                "attainment": 0.8751452541624466
+              },
+              "new_customers": {
+                "actual": 765.0,
+                "target": 957.4,
+                "gap": -192.39999999999998,
+                "attainment": 0.7990390641320243
+              }
+            }
+          }
+        ],
+        "monitoring_8_week": {
+          "ads_spend_inr": {
+            "actual": 9246784.0,
+            "target": 9266057.6,
+            "gap": -19273.599999999627,
+            "attainment": 0.9979199783951268
+          },
+          "total_business_net_revenue_inr": {
+            "actual": 33689901.0,
+            "target": 36118758.4,
+            "gap": -2428857.3999999985,
+            "attainment": 0.932753574386433
+          },
+          "new_customers": {
+            "actual": 6769.0,
+            "target": 7659.2,
+            "gap": -890.1999999999998,
+            "attainment": 0.8837737622728222
+          }
+        },
+        "reference_type": "synthetic historical run-rate, not approved target"
+      },
+      "next_quarter": {
+        "period": "illustrative 13-week Q1 2027 plan; not actual calendar billing",
+        "targets": {
+          "ads_spend_inr": 16842638.0,
+          "total_business_net_revenue_inr": 63015820.0,
+          "new_customers": 13289.0
+        },
+        "actuals": {
+          "ads_spend_inr": {
+            "actual": null,
+            "target": 16842638.0,
+            "gap": null,
+            "attainment": null
+          },
+          "total_business_net_revenue_inr": {
+            "actual": null,
+            "target": 63015820.0,
+            "gap": null,
+            "attainment": null
+          },
+          "new_customers": {
+            "actual": null,
+            "target": 13289.0,
+            "gap": null,
+            "attainment": null
+          }
+        },
+        "forecast": {
+          "downside": {
+            "spend": 13528539.0,
+            "remediation_cost": 0,
+            "outcomes": 7824.527442156244,
+            "new_customers": 7824.527442156244,
+            "attributed_net_revenue": 18778865.86117499,
+            "attributed_gross_value": 18778865.86117499,
+            "attributed_contribution": 743399.054492991,
+            "hypothetical_incremental_outcomes": 3640.904879684217,
+            "hypothetical_incremental_new_customers": 3640.904879684217,
+            "hypothetical_incremental_revenue": 8738171.71124212,
+            "hypothetical_incremental_contribution": -6887528.4994559875,
+            "cpa": 1728.99118828726,
+            "cac": 1728.99118828726,
+            "net_roas": 1.38809267291723,
+            "gross_roas": 1.38809267291723,
+            "hypothetical_incremental_roas": 0.6459065322014536,
+            "attributed_contribution_margin": 0.03958700488030839,
+            "hypothetical_incremental_contribution_margin": -0.7882116221857735,
+            "other_net_revenue_assumption": 25181494.650000002,
+            "total_business_net_revenue": 43960360.51117499,
+            "allocation": {
+              "A04-C01": 1073662,
+              "A04-C02": 3754244,
+              "A04-C03": 1953800,
+              "A04-C04": 2875518,
+              "A04-C05": 3037825,
+              "A04-C06": 833490.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": false
+          },
+          "base": {
+            "spend": 14939100.0,
+            "remediation_cost": 0,
+            "outcomes": 9803.244634136396,
+            "new_customers": 9803.244634136396,
+            "attributed_net_revenue": 23527787.12192735,
+            "attributed_gross_value": 23527787.12192735,
+            "attributed_contribution": 2942018.212664786,
+            "hypothetical_incremental_outcomes": 5726.185051565974,
+            "hypothetical_incremental_new_customers": 5726.185051565974,
+            "hypothetical_incremental_revenue": 13742844.123758338,
+            "hypothetical_incremental_contribution": -4494538.465943663,
+            "cpa": 1523.8934207537545,
+            "cac": 1523.8934207537545,
+            "net_roas": 1.5749132894168558,
+            "gross_roas": 1.5749132894168558,
+            "hypothetical_incremental_roas": 0.9199245017275698,
+            "attributed_contribution_margin": 0.12504440801926897,
+            "hypothetical_incremental_contribution_margin": -0.327045728341894,
+            "other_net_revenue_assumption": 27979438.5,
+            "total_business_net_revenue": 51507225.62192735,
+            "allocation": {
+              "A04-C01": 1192958,
+              "A04-C02": 4171382,
+              "A04-C03": 2170889.0,
+              "A04-C04": 3195020,
+              "A04-C05": 3375361.0,
+              "A04-C06": 833490.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": false
+          },
+          "upside": {
+            "spend": 15038070.0,
+            "remediation_cost": 0,
+            "outcomes": 11346.66190940741,
+            "new_customers": 11346.66190940741,
+            "attributed_net_revenue": 27231988.582577787,
+            "attributed_gross_value": 27231988.582577787,
+            "attributed_contribution": 5658241.322759117,
+            "hypothetical_incremental_outcomes": 7611.595955492713,
+            "hypothetical_incremental_new_customers": 7611.595955492713,
+            "hypothetical_incremental_revenue": 18267830.29318251,
+            "hypothetical_incremental_contribution": -1154518.9771812926,
+            "cpa": 1325.329874113203,
+            "cac": 1325.329874113203,
+            "net_roas": 1.8108699176541796,
+            "gross_roas": 1.8108699176541796,
+            "hypothetical_incremental_roas": 1.2147722608807188,
+            "attributed_contribution_margin": 0.2077792191194987,
+            "hypothetical_incremental_contribution_margin": -0.06319956769097833,
+            "other_net_revenue_assumption": 30777382.35,
+            "total_business_net_revenue": 58009370.93257779,
+            "allocation": {
+              "A04-C01": 1236280.0,
+              "A04-C02": 4191734.0,
+              "A04-C03": 2170889.0,
+              "A04-C04": 3230316.0,
+              "A04-C05": 3375361.0,
+              "A04-C06": 833490.0
+            },
+            "spend_authorized": false,
+            "guardrail_pass": false
+          }
+        },
+        "forecast_vs_target": {
+          "downside": {
+            "ads_spend_inr": {
+              "forecast": 13528539.0,
+              "target": 16842638.0,
+              "gap": -3314099.0,
+              "attainment": 0.803231595905582
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 43960360.51117499,
+              "target": 63015820.0,
+              "gap": -19055459.48882501,
+              "attainment": 0.6976083229762778
+            },
+            "new_customers": {
+              "forecast": 7824.527442156244,
+              "target": 13289.0,
+              "gap": -5464.472557843756,
+              "attainment": 0.5887973092148577
+            }
+          },
+          "base": {
+            "ads_spend_inr": {
+              "forecast": 14939100.0,
+              "target": 16842638.0,
+              "gap": -1903538.0,
+              "attainment": 0.8869810061820482
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 51507225.62192735,
+              "target": 63015820.0,
+              "gap": -11508594.37807265,
+              "attainment": 0.8173697592434305
+            },
+            "new_customers": {
+              "forecast": 9803.244634136396,
+              "target": 13289.0,
+              "gap": -3485.7553658636043,
+              "attainment": 0.7376961873832791
+            }
+          },
+          "upside": {
+            "ads_spend_inr": {
+              "forecast": 15038070.0,
+              "target": 16842638.0,
+              "gap": -1804568.0,
+              "attainment": 0.8928571640618292
+            },
+            "total_business_net_revenue_inr": {
+              "forecast": 58009370.93257779,
+              "target": 63015820.0,
+              "gap": -5006449.067422211,
+              "attainment": 0.920552504634198
+            },
+            "new_customers": {
+              "forecast": 11346.66190940741,
+              "target": 13289.0,
+              "gap": -1942.3380905925897,
+              "attainment": 0.8538386567392137
+            }
+          }
+        },
+        "budget_ceiling": 18045684.0,
+        "strict_growth_status": "INFEASIBLE",
+        "rolling_four_quarter_run_rate": {
+          "note": "Four repetitions of Q1 scenario; no seasonality, churn or signed commitments modelled",
+          "targets": {
+            "ads_spend_inr": 67370552.0,
+            "total_business_net_revenue_inr": 252063280.0,
+            "new_customers": 53156.0
+          },
+          "forecasts": {
+            "downside": {
+              "ads_spend_inr": 54114156.0,
+              "total_business_net_revenue_inr": 175841442.04469997,
+              "new_customers": 31298.109768624978
+            },
+            "base": {
+              "ads_spend_inr": 59756400.0,
+              "total_business_net_revenue_inr": 206028902.4877094,
+              "new_customers": 39212.97853654558
+            },
+            "upside": {
+              "ads_spend_inr": 60152280.0,
+              "total_business_net_revenue_inr": 232037483.73031116,
+              "new_customers": 45386.64763762964
+            }
+          }
+        }
+      },
+      "health": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 1534.7966325519974,
+        "recent_cpa": 1534.7966325519974,
+        "recent_net_roas": 1.563725088456428,
+        "recent_new_weekly": 757.25,
+        "reference_new_weekly": 957.4
+      },
+      "active_recent_diagnostic_counts": {
+        "trial_conversion": 46,
+        "creative_fatigue": 8
+      },
+      "opportunities": [
+        {
+          "opportunity_id": "A04-R",
+          "account_id": "A04",
+          "title": "Trial-to-paid activation and creative fatigue review",
+          "type": "retention / repair",
+          "product": "Demand Gen",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Product / trial activation lead",
+          "next_action": "Trial-to-paid activation and creative fatigue review",
+          "required_gate": "Confirm baseline and agree test scope",
+          "expected_decision_day": 30,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "illustrative_same_spend_attributed_revenue_change_inr": 5141769.192055363,
+          "illustrative_same_spend_incremental_contribution_change_inr": 1495286.1254957942,
+          "assumed_remediation_cost_inr": 875000,
+          "conservative_post_repair_incremental_contribution_inr": -7162663.188525452,
+          "note": "Counterfactual full-repair bundle, not standalone impact of this action; avoid double count."
+        },
+        {
+          "opportunity_id": "A04-M",
+          "account_id": "A04",
+          "title": "Improve adoption depth: Demand Gen",
+          "type": "upsell / existing product",
+          "product": "Demand Gen",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CEO",
+          "next_action": "Diagnose trial activation and payment friction before expanding acquisition.",
+          "required_gate": "Repair and conservative marginal economics",
+          "expected_decision_day": 45,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A04-X",
+          "account_id": "A04",
+          "title": "Evaluate GA4 / conversion measurement",
+          "type": "cross-sell / adoption",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "DISCOVERY",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "YouTube, Demand Gen and measurement specialists",
+          "next_action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+          "required_gate": "Fit, measurement and eligibility; no media assumption",
+          "expected_decision_day": 60,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A04-E",
+          "account_id": "A04",
+          "title": "Conditional account expansion",
+          "type": "incremental media",
+          "product": "Demand Gen",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "Finance lead",
+          "next_action": "Revisit budget only after experiment and CFO review",
+          "required_gate": "Strict growth feasibility, downside margin, signed client approval",
+          "expected_decision_day": 90,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "strict_feasible_hypothetical_incremental_media_inr": 0,
+          "unqualified_target_gap_inr": 1903538.0,
+          "note": "Target gap is not opportunity value; excluded from weighted pipeline"
+        }
+      ],
+      "stakeholders": {
+        "sponsor": "CEO",
+        "economic_buyer": "Finance lead",
+        "operator": "Product / trial activation lead",
+        "specialist": "YouTube, Demand Gen and measurement specialists",
+        "agency": "Creative production partner (role to confirm)",
+        "repair": "Trial-to-paid activation and creative fatigue review",
+        "measure": "Trial-to-paid +15% relative; refund/churn stable; CAC \u2264 target",
+        "discovery": "Where do trials fail to activate or renew? What is acceptable subscription payback?",
+        "objection": "More video reach should fix low paid subscriptions.",
+        "response": "Separate brand reach from paid conversion. Fix activation and rotate creative within current media before requesting experimental spend.",
+        "media": "Demand Gen",
+        "cross_sell": "GA4 / conversion measurement",
+        "cadence": [
+          {
+            "role": "Product / trial activation lead",
+            "meeting": "Weekly operational WBR",
+            "ask": "Trial-to-paid +15% relative; refund/churn stable; CAC \u2264 target"
+          },
+          {
+            "role": "CEO",
+            "meeting": "Monthly business review",
+            "ask": "agree growth hypotheses and cross-functional priorities"
+          },
+          {
+            "role": "Finance lead",
+            "meeting": "Quarterly executive review",
+            "ask": "approve economics and scope; no automatic expansion"
+          },
+          {
+            "role": "YouTube, Demand Gen and measurement specialists",
+            "meeting": "Biweekly specialist working session",
+            "ask": "evidence and implementation gates"
+          }
+        ]
+      },
+      "roadmap_90_day": [
+        {
+          "window": "Days 1\u201330",
+          "owner": "Product / trial activation lead",
+          "deliverable": "Trial-to-paid activation and creative fatigue review",
+          "success": "Trial-to-paid +15% relative; refund/churn stable; CAC \u2264 target",
+          "gate": "Baseline evidence agreed; no scale"
+        },
+        {
+          "window": "Days 31\u201360",
+          "owner": "CEO",
+          "deliverable": "Run proposed controlled repair pilot / product discovery if approved",
+          "success": "Validate primary outcome and guardrails after lag",
+          "gate": "Pilot design, consent, economics, client approval"
+        },
+        {
+          "window": "Days 61\u201390",
+          "owner": "Finance lead",
+          "deliverable": "Executive review: retain, reduce, reallocate or defer; qualify expansion only if evidence supports",
+          "success": "Positive conservative incremental contribution; CPA/CAC/ROAS within thresholds; target gaps reviewed",
+          "gate": "Experimental and finance approval; no actual spend authorization"
+        }
+      ],
+      "spend_authorized": false,
+      "prioritisation": {
+        "retention_spend_exposure_inr": 1509531.0,
+        "priority_score": 37.509515848775806,
+        "reason": "Risk severity plus relative downside media retention exposure and 30-point critical tracking escalation; relationship evidence unavailable",
+        "rank": 3
+      }
+    }
+  ],
+  "portfolio": {
+    "targets": {
+      "ads_spend_inr": 97482148.0,
+      "total_business_net_revenue_inr": 403068165.0,
+      "new_customers": 115424.0
+    },
+    "actuals": {
+      "ads_spend_inr": null,
+      "total_business_net_revenue_inr": null,
+      "new_customers": null
+    },
+    "forecast": {
+      "downside": {
+        "ads_spend_inr": 79709459.0,
+        "total_business_net_revenue_inr": 287631622.56069356,
+        "new_customers": 74796.23914610757
+      },
+      "base": {
+        "ads_spend_inr": 86680398.0,
+        "total_business_net_revenue_inr": 340423236.00803775,
+        "new_customers": 93356.05166582491
+      },
+      "upside": {
+        "ads_spend_inr": 87037633.0,
+        "total_business_net_revenue_inr": 385044262.2684653,
+        "new_customers": 107763.56254697038
+      }
+    },
+    "scenario_vs_target": {
+      "downside": {
+        "ads_spend_inr": {
+          "forecast": 79709459.0,
+          "target": 97482148.0,
+          "gap": -17772689.0,
+          "attainment": 0.8176826284131531
+        },
+        "total_business_net_revenue_inr": {
+          "forecast": 287631622.56069356,
+          "target": 403068165.0,
+          "gap": -115436542.43930644,
+          "attainment": 0.7136054085558793
+        },
+        "new_customers": {
+          "forecast": 74796.23914610757,
+          "target": 115424.0,
+          "gap": -40627.760853892425,
+          "attainment": 0.6480128842017915
+        }
+      },
+      "base": {
+        "ads_spend_inr": {
+          "forecast": 86680398.0,
+          "target": 97482148.0,
+          "gap": -10801750.0,
+          "attainment": 0.8891925319495422
+        },
+        "total_business_net_revenue_inr": {
+          "forecast": 340423236.00803775,
+          "target": 403068165.0,
+          "gap": -62644928.991962254,
+          "attainment": 0.8445798144540583
+        },
+        "new_customers": {
+          "forecast": 93356.05166582491,
+          "target": 115424.0,
+          "gap": -22067.94833417509,
+          "attainment": 0.80880970739036
+        }
+      },
+      "upside": {
+        "ads_spend_inr": {
+          "forecast": 87037633.0,
+          "target": 97482148.0,
+          "gap": -10444515.0,
+          "attainment": 0.8928571516499616
+        },
+        "total_business_net_revenue_inr": {
+          "forecast": 385044262.2684653,
+          "target": 403068165.0,
+          "gap": -18023902.73153472,
+          "attainment": 0.9552832391723749
+        },
+        "new_customers": {
+          "forecast": 107763.56254697038,
+          "target": 115424.0,
+          "gap": -7660.437453029619,
+          "attainment": 0.9336321956176391
+        }
+      }
+    },
+    "pipeline": {
+      "count": 16,
+      "by_stage": {
+        "DISCOVERY": 8,
+        "BLOCKED": 8
+      },
+      "qualified_incremental_media_inr": 0,
+      "weighted_incremental_media_inr": 0,
+      "booked_revenue_inr": 0
+    },
+    "historical_media_spend_inr": 87037633.0,
+    "portfolio_downside_retention_exposure_inr": 7328174.0,
+    "note": "Media spend is a simulation proxy for gross advertising billings, not Google recognized revenue; no commitments. Forecast is exposure not a recommended plan."
+  },
+  "sql_reconciliation": {
+    "forecast": [
+      {
+        "scenario": "base",
+        "accounts": 4,
+        "media": 86680398.0,
+        "business_net": 340423236.00803775,
+        "customers": 93356.05166582491,
+        "media_target": 97482148.0,
+        "business_target": 403068165.0,
+        "customer_target": 115424.0,
+        "media_gap": -10801750.0,
+        "business_gap": -62644928.991962254,
+        "customer_gap": -22067.94833417509
+      },
+      {
+        "scenario": "downside",
+        "accounts": 4,
+        "media": 79709459.0,
+        "business_net": 287631622.56069356,
+        "customers": 74796.23914610757,
+        "media_target": 97482148.0,
+        "business_target": 403068165.0,
+        "customer_target": 115424.0,
+        "media_gap": -17772689.0,
+        "business_gap": -115436542.43930644,
+        "customer_gap": -40627.760853892425
+      },
+      {
+        "scenario": "upside",
+        "accounts": 4,
+        "media": 87037633.0,
+        "business_net": 385044262.2684653,
+        "customers": 107763.56254697038,
+        "media_target": 97482148.0,
+        "business_target": 403068165.0,
+        "customer_target": 115424.0,
+        "media_gap": -10444515.0,
+        "business_gap": -18023902.73153472,
+        "customer_gap": -7660.437453029619
+      }
+    ],
+    "pipeline": [
+      {
+        "opportunities": 16,
+        "gross_incremental_media": 0.0,
+        "weighted_incremental_media": 0.0,
+        "booked_revenue": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "budget_limited": {
+    "situation": "Budget-limited campaigns",
+    "hypothesis": "Budget suppresses eligible demand; profitability of the next unit of spend is unproven.",
+    "evidence": "Eligible impression share and lost budget share; confirm campaign-level Google Ads status and marginal response.",
+    "action": "Check marginal CPA and net ROAS, then propose a capped budget test only if profitability gates pass.",
+    "success": "Lost budget share falls by \u226510 percentage points while CPA and net ROAS stay within targets.",
+    "priority": 2
+  },
+  "mobile_funnel": {
+    "situation": "Rising CPA / weak conversion funnel",
+    "hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+    "evidence": "Compare mobile/desktop CVR, checkout event errors, device funnel and landing-page performance.",
+    "action": "Localize funnel loss; test the affected stage only after reviewing event quality and matched device traffic.",
+    "success": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+    "priority": 2
+  },
+  "feed_quality": {
+    "situation": "Poor product-feed quality",
+    "hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+    "evidence": "Merchant Center item diagnostics, disapproval reasons, price and availability match.",
+    "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget.",
+    "success": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+    "priority": 1
+  },
+  "brand_cost": {
+    "situation": "Rising CPA / keyword cost pressure",
+    "hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+    "evidence": "Search terms, auction insights, brand incrementality holdout and CPC trend.",
+    "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation.",
+    "success": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+    "priority": 2
+  },
+  "targeting_risk": {
+    "situation": "Falling conversion volume",
+    "hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+    "evidence": "CRM booking outcomes, search terms, geo coverage, booking completion and service capacity.",
+    "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic.",
+    "success": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+    "priority": 2
+  },
+  "tracking_gap": {
+    "situation": "Conversion tracking discrepancies",
+    "hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+    "evidence": "Conversion action settings, transaction IDs, timestamps, offline imports and matching failure logs.",
+    "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion.",
+    "success": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+    "priority": 1
+  },
+  "creative_fatigue": {
+    "situation": "Creative fatigue",
+    "hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+    "evidence": "Creative-level reach, frequency, asset age, CTR and audience mix.",
+    "action": "Refresh distinct creative assets and run an audience-balanced creative test.",
+    "success": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+    "priority": 2
+  },
+  "trial_conversion": {
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+    "evidence": "Trial cohort activation, subscription events, source mix and payment failures.",
+    "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions.",
+    "success": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+    "priority": 2
+  },
+  "rising_cpa": {
+    "situation": "Rising CPA",
+    "hypothesis": "Cost per outcome rose versus the reference window.",
+    "evidence": "CPC, conversion rate, traffic mix and tracking reconciliation.",
+    "action": "Decompose cost and conversion effects; validate root cause before changing bidding.",
+    "success": "Verified CPA returns to target or improves \u226510% without volume loss.",
+    "priority": 3
+  },
+  "declining_roas": {
+    "situation": "Declining ROAS",
+    "hypothesis": "Net revenue per media rupee fell; check outcome value and efficiency.",
+    "evidence": "Net order value, returns, commission, conversion volume and spend.",
+    "action": "Prioritise value-based fixes and remove budget expansion until margin and ROAS recover.",
+    "success": "Net ROAS reaches account target or improves \u226510%, with positive contribution.",
+    "priority": 3
+  },
+  "falling_volume": {
+    "situation": "Falling conversion volume",
+    "hypothesis": "Average weekly completed outcomes declined.",
+    "evidence": "Spend, impressions, click-through rate, conversion rate and seasonality.",
+    "action": "Check demand versus operational bottlenecks; validate with matched periods.",
+    "success": "Weekly verified outcomes recover \u226510% with acceptable CPA.",
+    "priority": 3
+  },
+  "declining_acquisition": {
+    "situation": "Declining customer acquisition",
+    "hypothesis": "Average weekly verified new customers fell.",
+    "evidence": "First-time buyer tagging, segment mix, audience saturation and CAC.",
+    "action": "Validate new customer identification, then test prospecting against retention trade-offs.",
+    "success": "New-customer volume grows \u226510% with CAC within account target.",
+    "priority": 3
+  }
+}

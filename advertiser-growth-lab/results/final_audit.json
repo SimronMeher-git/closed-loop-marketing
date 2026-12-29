@@ -1,0 +1,768 @@
+{
+  "source": "Packaged synthetic CSV + browser snapshot",
+  "checks": [
+    {
+      "check": "ALL spend",
+      "actual": 87037633.0,
+      "expected": 87037633.0,
+      "pass_": true
+    },
+    {
+      "check": "ALL ctr",
+      "actual": 0.021982602839588722,
+      "expected": 0.021982602839588722,
+      "pass_": true
+    },
+    {
+      "check": "ALL cpc",
+      "actual": 19.63272741052757,
+      "expected": 19.63272741052757,
+      "pass_": true
+    },
+    {
+      "check": "ALL cpm",
+      "actual": 431.5784493235347,
+      "expected": 431.5784493235347,
+      "pass_": true
+    },
+    {
+      "check": "ALL cvr",
+      "actual": 0.03705935971297183,
+      "expected": 0.03705935971297183,
+      "pass_": true
+    },
+    {
+      "check": "ALL cpa",
+      "actual": 529.7643446239995,
+      "expected": 529.7643446239995,
+      "pass_": true
+    },
+    {
+      "check": "ALL cac",
+      "actual": 867.1678091063067,
+      "expected": 867.1678091063067,
+      "pass_": true
+    },
+    {
+      "check": "ALL net_roas",
+      "actual": 2.509128964938649,
+      "expected": 2.509128964938649,
+      "pass_": true
+    },
+    {
+      "check": "ALL new_customers",
+      "actual": 100370.0,
+      "expected": 100370.0,
+      "pass_": true
+    },
+    {
+      "check": "ALL contribution_after_ads",
+      "actual": 60818950.19999999,
+      "expected": 60818950.19999999,
+      "pass_": true
+    },
+    {
+      "check": "ALL business revenue",
+      "actual": 359882290.0,
+      "expected": 359882290.0,
+      "pass_": true
+    },
+    {
+      "check": "ALL weekly spend reconciliation",
+      "actual": 87037633.0,
+      "expected": 87037633.0,
+      "pass_": true
+    },
+    {
+      "check": "A01 spend",
+      "actual": 19744807.0,
+      "expected": 19744807.0,
+      "pass_": true
+    },
+    {
+      "check": "A01 ctr",
+      "actual": 0.025046253625795403,
+      "expected": 0.025046253625795403,
+      "pass_": true
+    },
+    {
+      "check": "A01 cpc",
+      "actual": 22.550314131401834,
+      "expected": 22.550314131401834,
+      "pass_": true
+    },
+    {
+      "check": "A01 cpm",
+      "actual": 564.8008870764485,
+      "expected": 564.8008870764485,
+      "pass_": true
+    },
+    {
+      "check": "A01 cvr",
+      "actual": 0.03662563143209885,
+      "expected": 0.03662563143209885,
+      "pass_": true
+    },
+    {
+      "check": "A01 cpa",
+      "actual": 615.6976207552465,
+      "expected": 615.6976207552465,
+      "pass_": true
+    },
+    {
+      "check": "A01 cac",
+      "actual": 1058.3622963121784,
+      "expected": 1058.3622963121784,
+      "pass_": true
+    },
+    {
+      "check": "A01 net_roas",
+      "actual": 3.5731825588368626,
+      "expected": 3.5731825588368626,
+      "pass_": true
+    },
+    {
+      "check": "A01 new_customers",
+      "actual": 18656.0,
+      "expected": 18656.0,
+      "pass_": true
+    },
+    {
+      "check": "A01 contribution_after_ads",
+      "actual": 21175237.0,
+      "expected": 21175237.0,
+      "pass_": true
+    },
+    {
+      "check": "A01 business revenue",
+      "actual": 108212863.0,
+      "expected": 108212863.0,
+      "pass_": true
+    },
+    {
+      "check": "A01 weekly spend reconciliation",
+      "actual": 19744807.0,
+      "expected": 19744807.0,
+      "pass_": true
+    },
+    {
+      "check": "A02 spend",
+      "actual": 37394979.0,
+      "expected": 37394979.0,
+      "pass_": true
+    },
+    {
+      "check": "A02 ctr",
+      "actual": 0.028842247896987687,
+      "expected": 0.028842247896987687,
+      "pass_": true
+    },
+    {
+      "check": "A02 cpc",
+      "actual": 17.26922128444841,
+      "expected": 17.26922128444841,
+      "pass_": true
+    },
+    {
+      "check": "A02 cpm",
+      "actual": 498.0831612739971,
+      "expected": 498.0831612739971,
+      "pass_": true
+    },
+    {
+      "check": "A02 cvr",
+      "actual": 0.04853533646252999,
+      "expected": 0.04853533646252999,
+      "pass_": true
+    },
+    {
+      "check": "A02 cpa",
+      "actual": 355.80718180001713,
+      "expected": 355.80718180001713,
+      "pass_": true
+    },
+    {
+      "check": "A02 cac",
+      "actual": 617.1297796847924,
+      "expected": 617.1297796847924,
+      "pass_": true
+    },
+    {
+      "check": "A02 net_roas",
+      "actual": 2.3889343539944226,
+      "expected": 2.3889343539944226,
+      "pass_": true
+    },
+    {
+      "check": "A02 new_customers",
+      "actual": 60595.0,
+      "expected": 60595.0,
+      "pass_": true
+    },
+    {
+      "check": "A02 contribution_after_ads",
+      "actual": 26925609.0,
+      "expected": 26925609.0,
+      "pass_": true
+    },
+    {
+      "check": "A02 business revenue",
+      "actual": 143737879.0,
+      "expected": 143737879.0,
+      "pass_": true
+    },
+    {
+      "check": "A02 weekly spend reconciliation",
+      "actual": 37394979.0,
+      "expected": 37394979.0,
+      "pass_": true
+    },
+    {
+      "check": "A03 spend",
+      "actual": 14859777.0,
+      "expected": 14859777.0,
+      "pass_": true
+    },
+    {
+      "check": "A03 ctr",
+      "actual": 0.0232866895330918,
+      "expected": 0.0232866895330918,
+      "pass_": true
+    },
+    {
+      "check": "A03 cpc",
+      "actual": 29.668168731756598,
+      "expected": 29.668168731756598,
+      "pass_": true
+    },
+    {
+      "check": "A03 cpm",
+      "actual": 690.8734342717978,
+      "expected": 690.8734342717978,
+      "pass_": true
+    },
+    {
+      "check": "A03 cvr",
+      "actual": 0.03108815531499443,
+      "expected": 0.03108815531499443,
+      "pass_": true
+    },
+    {
+      "check": "A03 cpa",
+      "actual": 954.32387129921,
+      "expected": 954.32387129921,
+      "pass_": true
+    },
+    {
+      "check": "A03 cac",
+      "actual": 1553.882359092335,
+      "expected": 1553.882359092335,
+      "pass_": true
+    },
+    {
+      "check": "A03 net_roas",
+      "actual": 2.0705758908764245,
+      "expected": 2.0705758908764245,
+      "pass_": true
+    },
+    {
+      "check": "A03 new_customers",
+      "actual": 9563.0,
+      "expected": 9563.0,
+      "pass_": true
+    },
+    {
+      "check": "A03 contribution_after_ads",
+      "actual": 6678030.199999999,
+      "expected": 6678030.199999999,
+      "pass_": true
+    },
+    {
+      "check": "A03 business revenue",
+      "actual": 51667423.0,
+      "expected": 51667423.0,
+      "pass_": true
+    },
+    {
+      "check": "A03 weekly spend reconciliation",
+      "actual": 14859777.0,
+      "expected": 14859777.0,
+      "pass_": true
+    },
+    {
+      "check": "A04 spend",
+      "actual": 15038070.0,
+      "expected": 15038070.0,
+      "pass_": true
+    },
+    {
+      "check": "A04 ctr",
+      "actual": 0.01271151274681989,
+      "expected": 0.01271151274681989,
+      "pass_": true
+    },
+    {
+      "check": "A04 cpc",
+      "actual": 16.869678470226358,
+      "expected": 16.869678470226358,
+      "pass_": true
+    },
+    {
+      "check": "A04 cpm",
+      "actual": 214.4391329090354,
+      "expected": 214.4391329090354,
+      "pass_": true
+    },
+    {
+      "check": "A04 cvr",
+      "actual": 0.01296349893317,
+      "expected": 0.01296349893317,
+      "pass_": true
+    },
+    {
+      "check": "A04 cpa",
+      "actual": 1301.321391484943,
+      "expected": 1301.321391484943,
+      "pass_": true
+    },
+    {
+      "check": "A04 cac",
+      "actual": 1301.321391484943,
+      "expected": 1301.321391484943,
+      "pass_": true
+    },
+    {
+      "check": "A04 net_roas",
+      "actual": 1.8442792193413118,
+      "expected": 1.8442792193413118,
+      "pass_": true
+    },
+    {
+      "check": "A04 new_customers",
+      "actual": 11556.0,
+      "expected": 11556.0,
+      "pass_": true
+    },
+    {
+      "check": "A04 contribution_after_ads",
+      "actual": 6040074.0,
+      "expected": 6040074.0,
+      "pass_": true
+    },
+    {
+      "check": "A04 business revenue",
+      "actual": 56264125.0,
+      "expected": 56264125.0,
+      "pass_": true
+    },
+    {
+      "check": "A04 weekly spend reconciliation",
+      "actual": 15038070.0,
+      "expected": 15038070.0,
+      "pass_": true
+    },
+    {
+      "check": "36 distinct budget-gate-account cases",
+      "actual": 36,
+      "expected": 36,
+      "pass_": true
+    },
+    {
+      "check": "A01 unverified cap=18955014.400000002 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A01 hypothetical_repair_pilot cap=18955014.400000002 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A01 selective_pilot cap=18955014.400000002 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 unverified cap=35899180.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 hypothetical_repair_pilot cap=35899180.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 selective_pilot cap=35899180.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 unverified cap=14265385.600000001 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 hypothetical_repair_pilot cap=14265385.600000001 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 selective_pilot cap=14265385.600000001 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 unverified cap=14436547.200000001 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 hypothetical_repair_pilot cap=14436547.200000001 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 selective_pilot cap=14436547.200000001 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A01 unverified cap=21324391.2 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A01 hypothetical_repair_pilot cap=21324391.2 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A01 selective_pilot cap=21324391.2 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 unverified cap=40386577.5 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 hypothetical_repair_pilot cap=40386577.5 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 selective_pilot cap=40386577.5 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 unverified cap=16048558.8 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 hypothetical_repair_pilot cap=16048558.8 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 selective_pilot cap=16048558.8 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 unverified cap=16241115.6 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 hypothetical_repair_pilot cap=16241115.6 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 selective_pilot cap=16241115.6 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A01 unverified cap=23693768.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A01 hypothetical_repair_pilot cap=23693768.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A01 selective_pilot cap=23693768.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 unverified cap=44873975.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 hypothetical_repair_pilot cap=44873975.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A02 selective_pilot cap=44873975.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 unverified cap=17831732.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 hypothetical_repair_pilot cap=17831732.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A03 selective_pilot cap=17831732.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 unverified cap=18045684.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 hypothetical_repair_pilot cap=18045684.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "A04 selective_pilot cap=18045684.0 authorization",
+      "actual": false,
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "check": "strict feasible count",
+      "actual": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "actual experiment count",
+      "actual": 0,
+      "expected": 0,
+      "pass_": true
+    },
+    {
+      "check": "A01 annual hurdle ads_spend_inr",
+      "actual": 88456736.0,
+      "expected": 88456736.0,
+      "pass_": true
+    },
+    {
+      "check": "A01 annual hurdle total_business_net_revenue_inr",
+      "actual": 484793628.0,
+      "expected": 484793628.0,
+      "pass_": true
+    },
+    {
+      "check": "A01 annual hurdle new_customers",
+      "actual": 85816.0,
+      "expected": 85816.0,
+      "pass_": true
+    },
+    {
+      "check": "A02 annual hurdle ads_spend_inr",
+      "actual": 167529504.0,
+      "expected": 167529504.0,
+      "pass_": true
+    },
+    {
+      "check": "A02 annual hurdle total_business_net_revenue_inr",
+      "actual": 643945696.0,
+      "expected": 643945696.0,
+      "pass_": true
+    },
+    {
+      "check": "A02 annual hurdle new_customers",
+      "actual": 278736.0,
+      "expected": 278736.0,
+      "pass_": true
+    },
+    {
+      "check": "A03 annual hurdle ads_spend_inr",
+      "actual": 66571800.0,
+      "expected": 66571800.0,
+      "pass_": true
+    },
+    {
+      "check": "A03 annual hurdle total_business_net_revenue_inr",
+      "actual": 231470056.0,
+      "expected": 231470056.0,
+      "pass_": true
+    },
+    {
+      "check": "A03 annual hurdle new_customers",
+      "actual": 43988.0,
+      "expected": 43988.0,
+      "pass_": true
+    },
+    {
+      "check": "A04 annual hurdle ads_spend_inr",
+      "actual": 67370552.0,
+      "expected": 67370552.0,
+      "pass_": true
+    },
+    {
+      "check": "A04 annual hurdle total_business_net_revenue_inr",
+      "actual": 252063280.0,
+      "expected": 252063280.0,
+      "pass_": true
+    },
+    {
+      "check": "A04 annual hurdle new_customers",
+      "actual": 53156.0,
+      "expected": 53156.0,
+      "pass_": true
+    }
+  ],
+  "pass_count": 111,
+  "check_count": 111,
+  "annual_hurdles": [
+    {
+      "account_id": "A01",
+      "name": "Luma Leaf (fictional)",
+      "spend_authorized": false,
+      "ads_spend_inr": {
+        "annual_target_assumption": 88456736.0,
+        "q1_base_exposure": 19734554.0,
+        "q2_q4_average_required": 22907394.0,
+        "required_change_vs_q1_base": 0.16077586551994028
+      },
+      "total_business_net_revenue_inr": {
+        "annual_target_assumption": 484793628.0,
+        "q1_base_exposure": 99115367.84715989,
+        "q2_q4_average_required": 128559420.05094671,
+        "required_change_vs_q1_base": 0.2970684853754546
+      },
+      "new_customers": {
+        "annual_target_assumption": 85816.0,
+        "q1_base_exposure": 16094.781573414759,
+        "q2_q4_average_required": 23240.40614219508,
+        "required_change_vs_q1_base": 0.4439715156236361
+      }
+    },
+    {
+      "account_id": "A02",
+      "name": "ModeLane (fictional)",
+      "spend_authorized": false,
+      "ads_spend_inr": {
+        "annual_target_assumption": 167529504.0,
+        "q1_base_exposure": 37146967.0,
+        "q2_q4_average_required": 43460845.666666664,
+        "required_change_vs_q1_base": 0.1699702338192688
+      },
+      "total_business_net_revenue_inr": {
+        "annual_target_assumption": 643945696.0,
+        "q1_base_exposure": 138564394.93130726,
+        "q2_q4_average_required": 168460433.68956426,
+        "required_change_vs_q1_base": 0.2157555609655557
+      },
+      "new_customers": {
+        "annual_target_assumption": 278736.0,
+        "q1_base_exposure": 58127.69258005626,
+        "q2_q4_average_required": 73536.10247331458,
+        "required_change_vs_q1_base": 0.26507864340283427
+      }
+    },
+    {
+      "account_id": "A03",
+      "name": "HearthLink (fictional)",
+      "spend_authorized": false,
+      "ads_spend_inr": {
+        "annual_target_assumption": 66571800.0,
+        "q1_base_exposure": 14859777.0,
+        "q2_q4_average_required": 17237341.0,
+        "required_change_vs_q1_base": 0.15999997846535652
+      },
+      "total_business_net_revenue_inr": {
+        "annual_target_assumption": 231470056.0,
+        "q1_base_exposure": 51236247.60764325,
+        "q2_q4_average_required": 60077936.130785584,
+        "required_change_vs_q1_base": 0.17256705820555385
+      },
+      "new_customers": {
+        "annual_target_assumption": 43988.0,
+        "q1_base_exposure": 9330.332878217492,
+        "q2_q4_average_required": 11552.555707260835,
+        "required_change_vs_q1_base": 0.23817186996954032
+      }
+    },
+    {
+      "account_id": "A04",
+      "name": "BrightCourse (fictional)",
+      "spend_authorized": false,
+      "ads_spend_inr": {
+        "annual_target_assumption": 67370552.0,
+        "q1_base_exposure": 14939100.0,
+        "q2_q4_average_required": 17477150.666666668,
+        "required_change_vs_q1_base": 0.16989314394218313
+      },
+      "total_business_net_revenue_inr": {
+        "annual_target_assumption": 252063280.0,
+        "q1_base_exposure": 51507225.62192735,
+        "q2_q4_average_required": 66852018.12602422,
+        "required_change_vs_q1_base": 0.2979153374854726
+      },
+      "new_customers": {
+        "annual_target_assumption": 53156.0,
+        "q1_base_exposure": 9803.244634136396,
+        "q2_q4_average_required": 14450.918455287867,
+        "required_change_vs_q1_base": 0.4740954647778104
+      }
+    }
+  ],
+  "annual_note": "Annual target is four times quarterly target, not actual annual commitment or seasonal forecast. Q1 forecast is not actual. Required average is a conditional hurdle, not an authorized budget."
+}

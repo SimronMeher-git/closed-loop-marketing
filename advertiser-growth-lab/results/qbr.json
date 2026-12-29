@@ -1,0 +1,4235 @@
+{
+  "simulation": true,
+  "advisor_snapshot": "9a62235370adbacf5975e7dd5331d3db72e2fd8aef561224c10bedd798ba68f2",
+  "accounts": [
+    {
+      "account_id": "A03",
+      "name": "HearthLink (fictional)",
+      "vertical": "Home services platform",
+      "objective": "Increase qualified demand in serviceable cities",
+      "historical_period": {
+        "start": "2026-09-28",
+        "end": "2026-12-27"
+      },
+      "forecast_period": "Illustrative next 13-week quarter (Q1 2027 planning)",
+      "priority": 1,
+      "health": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "HIGH",
+        "recent_cac": 1593.4631837307154,
+        "recent_cpa": 964.2599193719499,
+        "recent_net_roas": 2.0492400029309787,
+        "recent_new_weekly": 713.0,
+        "reference_new_weekly": 786.4
+      },
+      "objective_scorecard": {
+        "ads_spend_inr": {
+          "label": "Media spend",
+          "historical": 14859777.0,
+          "forecast": 14859777.0,
+          "target": 16642950.0,
+          "gap": -1783173.0,
+          "attainment": 0.8928571557326075
+        },
+        "total_business_net_revenue_inr": {
+          "label": "Business net revenue",
+          "historical": 51667423.0,
+          "forecast": 51236247.60764325,
+          "target": 57867514.0,
+          "gap": -6631266.392356753,
+          "attainment": 0.885406060603247
+        },
+        "new_customers": {
+          "label": "New customers",
+          "historical": 9563.0,
+          "forecast": 9330.332878217492,
+          "target": 10997.0,
+          "gap": -1666.6671217825078,
+          "attainment": 0.8484434735125481
+        }
+      },
+      "historical_metrics": {
+        "impressions": 21508682.0,
+        "clicks": 500866.0,
+        "ctr": 0.0232866895330918,
+        "cpc": 29.668168731756598,
+        "outcomes": 15571.0,
+        "cvr": 0.03108815531499443,
+        "cpa": 954.32387129921,
+        "cac": 1553.882359092335,
+        "net_roas": 2.0705758908764245,
+        "net_revenue": 30768296.0,
+        "new_customers": 9563.0,
+        "contribution_after_ads": 6678030.199999999
+      },
+      "recent_metrics": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "HIGH",
+        "recent_cac": 1593.4631837307154,
+        "recent_cpa": 964.2599193719499,
+        "recent_net_roas": 2.0492400029309787,
+        "recent_new_weekly": 713.0,
+        "reference_new_weekly": 786.4
+      },
+      "target_efficiency": {
+        "target_cpa": 1450.0,
+        "target_cac": 1900.0,
+        "target_net_roas": 1.55
+      },
+      "scenarios": {
+        "downside": {
+          "spend": 14859777.0,
+          "remediation_cost": 0,
+          "outcomes": 13121.124628793908,
+          "new_customers": 7930.782946484868,
+          "attributed_net_revenue": 25927342.266496763,
+          "attributed_gross_value": 68229848.06972833,
+          "attributed_contribution": 3289362.586547733,
+          "hypothetical_incremental_outcomes": 6018.054958437083,
+          "hypothetical_incremental_new_customers": 3983.6119750896605,
+          "hypothetical_incremental_revenue": 11891676.597871674,
+          "hypothetical_incremental_contribution": -6535603.381489828,
+          "cpa": 1132.5078772128018,
+          "cac": 1873.6834812237857,
+          "net_roas": 1.744800225904922,
+          "gross_roas": 4.591579541855058,
+          "hypothetical_incremental_roas": 0.8002594250150372,
+          "attributed_contribution_margin": 0.12686848319190192,
+          "hypothetical_incremental_contribution_margin": -0.5495947798193187,
+          "other_net_revenue_assumption": 18660142.8,
+          "total_business_net_revenue": 44587485.06649676,
+          "allocation": {
+            "A03-C01": 1302123.0,
+            "A03-C02": 6300909.0,
+            "A03-C03": 4789854.0,
+            "A03-C04": 1449655.0,
+            "A03-C05": 1017236.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": false
+        },
+        "base": {
+          "spend": 14859777.0,
+          "remediation_cost": 0,
+          "outcomes": 15436.617210345774,
+          "new_customers": 9330.332878217492,
+          "attributed_net_revenue": 30502755.60764325,
+          "attributed_gross_value": 80270409.49379803,
+          "attributed_contribution": 6492151.925350273,
+          "hypothetical_incremental_outcomes": 8850.080821231004,
+          "hypothetical_incremental_new_customers": 5858.252904543618,
+          "hypothetical_incremental_revenue": 17487759.702752464,
+          "hypothetical_incremental_contribution": -2618345.208073277,
+          "cpa": 962.6316956308815,
+          "cac": 1592.6309590402177,
+          "net_roas": 2.0527061481234377,
+          "gross_roas": 5.401858284535362,
+          "hypothetical_incremental_roas": 1.176852095610349,
+          "attributed_contribution_margin": 0.2128382107131166,
+          "hypothetical_incremental_contribution_margin": -0.14972445027713674,
+          "other_net_revenue_assumption": 20733492.0,
+          "total_business_net_revenue": 51236247.60764325,
+          "allocation": {
+            "A03-C01": 1302123.0,
+            "A03-C02": 6300909.0,
+            "A03-C03": 4789854.0,
+            "A03-C04": 1449655.0,
+            "A03-C05": 1017236.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": false
+        },
+        "upside": {
+          "spend": 14859777.0,
+          "remediation_cost": 0,
+          "outcomes": 17752.10979189764,
+          "new_customers": 10729.882809950115,
+          "attributed_net_revenue": 35078168.94878974,
+          "attributed_gross_value": 92310970.91786772,
+          "attributed_contribution": 9694941.264152814,
+          "hypothetical_incremental_outcomes": 11704.231886078,
+          "hypothetical_incremental_new_customers": 7747.539466258933,
+          "hypothetical_incremental_revenue": 23127562.20689013,
+          "hypothetical_incremental_contribution": 1329516.5448230896,
+          "cpa": 837.0710396790273,
+          "cac": 1384.8964861219285,
+          "net_roas": 2.3606120703419533,
+          "gross_roas": 6.2121370272156655,
+          "hypothetical_incremental_roas": 1.556386896444686,
+          "attributed_contribution_margin": 0.2763810527940144,
+          "hypothetical_incremental_contribution_margin": 0.05748623797569992,
+          "other_net_revenue_assumption": 22806841.200000003,
+          "total_business_net_revenue": 57885010.14878974,
+          "allocation": {
+            "A03-C01": 1302123.0,
+            "A03-C02": 6300909.0,
+            "A03-C03": 4789854.0,
+            "A03-C04": 1449655.0,
+            "A03-C05": 1017236.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": true
+        }
+      },
+      "budget_ceiling": 17831732.0,
+      "strict_growth_status": "INFEASIBLE",
+      "decision": "HOLD_INCREMENTAL_MEDIA",
+      "break_even_incremental_share": 0.6899391782093769,
+      "repairs": [
+        {
+          "recommendation_id": "A03-TRACKING-GAP",
+          "account_id": "A03",
+          "title": "Conversion tracking discrepancies",
+          "tier": 0,
+          "kind": "REPAIR",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Reported conversions materially diverge from verified synthetic booking records.",
+          "root_cause_hypothesis": "Reported conversions materially diverge from verified synthetic booking records.",
+          "action": "Reconcile IDs and import status; prevent scaling on unreliable signals; validate a test conversion. Confirm the symptom before testing; preserve existing spend controls.",
+          "evidence": [
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "account": "A03",
+                "rule": "tracking_gap",
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "flag_count",
+              "value": 8
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A03-C03",
+                "week": 13,
+                "device": "desktop",
+                "rule": "tracking_gap"
+              },
+              "metric": "signals",
+              "value": {
+                "relative_gap": -0.23655913978494625,
+                "verified": 93.0,
+                "reported": 71.0
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A03-C03",
+                "week": 13,
+                "device": "mobile",
+                "rule": "tracking_gap"
+              },
+              "metric": "signals",
+              "value": {
+                "relative_gap": -0.24,
+                "verified": 225.0,
+                "reported": 171.0
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A03-C03",
+                "week": 12,
+                "device": "desktop",
+                "rule": "tracking_gap"
+              },
+              "metric": "signals",
+              "value": {
+                "relative_gap": -0.24324324324324326,
+                "verified": 111.0,
+                "reported": 84.0
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A03-C03",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 1077.0088691796009,
+                "recent_cvr": 0.03462040377677132,
+                "reference_cvr": 0.033766817058979645,
+                "trend_ratios": {
+                  "cpa": 0.9656952660598279,
+                  "net_roas": 1.0355233531175316,
+                  "cvr": 1.0252788622718196,
+                  "cpc": 0.9901069436871025,
+                  "outcomes": 1.022521160822249,
+                  "new_customers": 1.0133785942492013
+                },
+                "trend_alerts": []
+              }
+            },
+            {
+              "file": "results/measurement.json",
+              "selector": "A03",
+              "metric": "reported_vs_verified_gap",
+              "value": -0.06895820072140887
+            },
+            {
+              "file": "data/campaign_week_device.csv",
+              "selector": {
+                "campaign_ids": [
+                  "A03-C03"
+                ],
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "computed_repair_kpi",
+              "value": {
+                "metric": "Absolute reported vs verified conversion gap in affected campaigns",
+                "current": 0.2402069475240207,
+                "target": 0.05,
+                "direction": "at_most",
+                "unit": "fraction"
+              }
+            }
+          ],
+          "expected_outcome": {
+            "metric": "Conversion tracking discrepancies",
+            "criterion": "Absolute reported-to-verified gap \u22645% in matched cohort after attribution lag.",
+            "numeric_acceptance_target": {
+              "metric": "Absolute reported vs verified conversion gap in affected campaigns",
+              "current": 0.2402069475240207,
+              "target": 0.05,
+              "direction": "at_most",
+              "unit": "fraction"
+            },
+            "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+            "forecast": null,
+            "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+            "experiment_id": null,
+            "experiment_link_status": "Separate diagnostic or proposed test required"
+          },
+          "owner": "Measurement and Search specialists",
+          "due_day": 7,
+          "dependencies": [],
+          "campaign_ids": [
+            "A03-C03"
+          ],
+          "affected_products": [
+            "Performance Max"
+          ],
+          "product_fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+          "product_sources": [
+            "https://support.google.com/analytics/answer/9267568",
+            "https://support.google.com/analytics/answer/10632359",
+            "https://support.google.com/google-ads/answer/15713840"
+          ],
+          "product_risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+          "product_blockers": [],
+          "product_measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+          "product_stage": "Measurement foundation",
+          "ranking": {
+            "score": 23.6194,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 9.619373241440254,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 1457193.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0.0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 1,
+          "account_rank": 1
+        },
+        {
+          "recommendation_id": "A03-TARGETING-RISK",
+          "account_id": "A03",
+          "title": "Falling conversion volume",
+          "tier": 1,
+          "kind": "REPAIR",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+          "root_cause_hypothesis": "Lower click-to-booking quality may reflect targeting, serviceability, landing page or demand shift.",
+          "action": "Investigate serviceable locations and query relevance; exclude only evidenced poor traffic. Confirm the symptom before testing; preserve existing spend controls.",
+          "evidence": [
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "account": "A03",
+                "rule": "targeting_risk",
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "flag_count",
+              "value": 8
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A03-C02",
+                "week": 13,
+                "device": "desktop",
+                "rule": "targeting_risk"
+              },
+              "metric": "signals",
+              "value": {
+                "cvr_ratio": 0.6914276131089414
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A03-C02",
+                "week": 13,
+                "device": "mobile",
+                "rule": "targeting_risk"
+              },
+              "metric": "signals",
+              "value": {
+                "cvr_ratio": 0.7932297011351012
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A03-C02",
+                "week": 12,
+                "device": "desktop",
+                "rule": "targeting_risk"
+              },
+              "metric": "signals",
+              "value": {
+                "cvr_ratio": 0.6916896857152219
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A03-C02",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 1433.4996282527882,
+                "recent_cvr": 0.030814699413489736,
+                "reference_cvr": 0.04171273306474281,
+                "trend_ratios": {
+                  "cpa": 1.306338224194751,
+                  "net_roas": 0.7654985374223564,
+                  "cvr": 0.7387360441153997,
+                  "cpc": 0.9650391320183663,
+                  "outcomes": 0.7552785265049416,
+                  "new_customers": 0.7546216060080878
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "data/campaign_week_device.csv",
+              "selector": {
+                "campaign_ids": [
+                  "A03-C02"
+                ],
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "computed_repair_kpi",
+              "value": {
+                "metric": "cvr",
+                "current": 0.030814699413489736,
+                "target": 0.03543690432551319,
+                "direction": "at_least",
+                "unit": "fraction"
+              }
+            }
+          ],
+          "expected_outcome": {
+            "metric": "Falling conversion volume",
+            "criterion": "Verified booking CVR improves \u226515% and cost per completed booking remains within target.",
+            "numeric_acceptance_target": {
+              "metric": "cvr",
+              "current": 0.030814699413489736,
+              "target": 0.03543690432551319,
+              "direction": "at_least",
+              "unit": "fraction"
+            },
+            "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+            "forecast": null,
+            "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+            "experiment_id": "A03-R",
+            "experiment_link_status": "Linked proposal only; not executed"
+          },
+          "owner": "Analytics lead / CRM operations",
+          "due_day": 30,
+          "dependencies": [
+            "A03-TRACKING-GAP"
+          ],
+          "campaign_ids": [
+            "A03-C02"
+          ],
+          "affected_products": [
+            "Search"
+          ],
+          "product_fit": "Reach users actively looking for a product or service; separate brand and nonbrand intent.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/9510373",
+            "https://support.google.com/google-ads/answer/2497703"
+          ],
+          "product_risks": "Branded attribution may capture existing demand; broad targeting needs query review and reliable bidding signals.",
+          "product_blockers": [
+            "targeting investigation required",
+            "account measurement hold: reconcile conversion signals first"
+          ],
+          "product_measurement": "Google Ads final conversion with value; match CRM and GA4; segment brand/nonbrand and search terms.",
+          "product_stage": "Demand capture / conversion",
+          "ranking": {
+            "score": 29.7556,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 12.727689409550809,
+            "cvr_sensitivity_points": 3.0278803309993636,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 1928057.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 939943.68,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 8,
+          "account_rank": 3
+        }
+      ],
+      "products": [
+        {
+          "recommendation_id": "A03-ADOPTION-M",
+          "account_id": "A03",
+          "title": "Improve adoption depth: Search",
+          "tier": 2,
+          "kind": "PRODUCT_DISCOVERY",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Verified paid-booking conversion quality has weakened; targeting/serviceability needs diagnosis.",
+          "root_cause_hypothesis": null,
+          "action": "Audit search queries, serviceable geographies and CRM booking quality before reallocation. Discovery/implementation planning only; do not activate media.",
+          "evidence": [
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A03",
+                "product": "Search"
+              },
+              "metric": "decision_state",
+              "value": "FIX_FIRST"
+            },
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A03",
+                "product": "Search"
+              },
+              "metric": "product_evidence",
+              "value": {
+                "period": "weeks 10\u201313",
+                "campaign_ids": [
+                  "A03-C01",
+                  "A03-C02"
+                ],
+                "campaigns_active": true,
+                "product_metrics": {
+                  "spend": 2329395.0,
+                  "outcomes": 2402.0,
+                  "new_customers": 1439.0,
+                  "cpa": 969.7731057452123,
+                  "cac": 1618.7595552466992,
+                  "net_roas": 2.037590018008968,
+                  "contribution_after_ads": 993051.3999999999,
+                  "lost_budget_share": 0.13892429469256817,
+                  "tracking_gap": 0.0
+                },
+                "product_issue_instances": {
+                  "targeting_risk": 8
+                },
+                "account_issue_instances": {
+                  "targeting_risk": 8,
+                  "tracking_gap": 8
+                },
+                "account_cac": 1593.4631837307154,
+                "account_new_share": 0.6051347337152557,
+                "account_net_roas": 2.0492400029309787,
+                "target_cac": 1900.0,
+                "target_cpa": 1450.0,
+                "target_net_roas": 1.55
+              }
+            },
+            {
+              "file": "results/account_growth.json",
+              "selector": "A03-M",
+              "metric": "pipeline_stage",
+              "value": "BLOCKED"
+            }
+          ],
+          "expected_outcome": {
+            "metric": [
+              "verified CPA",
+              "new-customer CAC",
+              "net ROAS",
+              "eligible Search impression share"
+            ],
+            "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+            "baseline": {
+              "spend": 2329395.0,
+              "outcomes": 2402.0,
+              "new_customers": 1439.0,
+              "cpa": 969.7731057452123,
+              "cac": 1618.7595552466992,
+              "net_roas": 2.037590018008968,
+              "contribution_after_ads": 993051.3999999999,
+              "lost_budget_share": 0.13892429469256817,
+              "tracking_gap": 0.0
+            },
+            "forecast": null
+          },
+          "owner": "Marketing head",
+          "due_day": 45,
+          "dependencies": [
+            "A03-BUDGET-DECISION",
+            "A03-TRACKING-GAP",
+            "A03-TARGETING-RISK"
+          ],
+          "campaign_ids": [
+            "A03-C01",
+            "A03-C02"
+          ],
+          "affected_products": [
+            "Search"
+          ],
+          "product_fit": "Reach users actively looking for a product or service; separate brand and nonbrand intent.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/9510373",
+            "https://support.google.com/google-ads/answer/2497703"
+          ],
+          "product_risks": "Branded attribution may capture existing demand; broad targeting needs query review and reliable bidding signals.",
+          "product_blockers": [
+            "targeting investigation required",
+            "account measurement hold: reconcile conversion signals first"
+          ],
+          "product_measurement": "Google Ads final conversion with value; match CRM and GA4; segment brand/nonbrand and search terms.",
+          "product_stage": "Demand capture / conversion",
+          "ranking": {
+            "score": 29.377,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 15.377043350980085,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 2329395.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 12,
+          "account_rank": 4
+        },
+        {
+          "recommendation_id": "A03-ADOPTION-X",
+          "account_id": "A03",
+          "title": "Evaluate GA4 / conversion measurement",
+          "tier": 2,
+          "kind": "PRODUCT_DISCOVERY",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Reported outcomes materially diverge from business ledger.",
+          "root_cause_hypothesis": null,
+          "action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion. Discovery/implementation planning only; do not activate media.",
+          "evidence": [
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A03",
+                "product": "GA4 / conversion measurement"
+              },
+              "metric": "decision_state",
+              "value": "FIX_FIRST"
+            },
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A03",
+                "product": "GA4 / conversion measurement"
+              },
+              "metric": "product_evidence",
+              "value": {
+                "period": "weeks 10\u201313",
+                "campaign_ids": [],
+                "campaigns_active": false,
+                "product_metrics": null,
+                "product_issue_instances": {},
+                "account_issue_instances": {
+                  "targeting_risk": 8,
+                  "tracking_gap": 8
+                },
+                "account_cac": 1593.4631837307154,
+                "account_new_share": 0.6051347337152557,
+                "account_net_roas": 2.0492400029309787,
+                "target_cac": 1900.0,
+                "target_cpa": 1450.0,
+                "target_net_roas": 1.55
+              }
+            },
+            {
+              "file": "results/account_growth.json",
+              "selector": "A03-X",
+              "metric": "pipeline_stage",
+              "value": "DISCOVERY"
+            }
+          ],
+          "expected_outcome": {
+            "metric": [
+              "matched conversion gap",
+              "event completeness",
+              "value reconciliation",
+              "deduplicated business outcomes"
+            ],
+            "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+            "baseline": null,
+            "forecast": null
+          },
+          "owner": "Measurement and Search specialists",
+          "due_day": 60,
+          "dependencies": [
+            "A03-BUDGET-DECISION",
+            "A03-TRACKING-GAP",
+            "A03-TARGETING-RISK"
+          ],
+          "campaign_ids": [],
+          "affected_products": [],
+          "product_fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+          "product_sources": [
+            "https://support.google.com/analytics/answer/9267568",
+            "https://support.google.com/analytics/answer/10632359",
+            "https://support.google.com/google-ads/answer/15713840"
+          ],
+          "product_risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+          "product_blockers": [],
+          "product_measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+          "product_stage": "Measurement foundation",
+          "ranking": {
+            "score": 14.0,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 0.0,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 18,
+          "account_rank": 5
+        }
+      ],
+      "experiments": [
+        {
+          "experiment_id": "A03-R",
+          "account_id": "A03",
+          "type": "repair experiment",
+          "title": "Serviceability targeting repair",
+          "hypothesis": "Treatment improves Completed paid booking per assigned eligible unit by at least 15% relative without harming commercial guardrails.",
+          "randomization": "After CRM measurement QA, randomly assign eligible independent traffic/users only where feasible; otherwise matched geo clusters",
+          "control": "Current eligible search settings",
+          "treatment": "Serviceable geographic/query restrictions with equivalent other settings",
+          "primary": "Completed paid booking per assigned eligible unit",
+          "guardrails": "Absolute matched tracking gap \u22645%; service availability and booking quality; cluster inference if geo",
+          "control_rate_proxy": 0.030520262656875317,
+          "relative_mde": 0.15,
+          "absolute_mde": 0.004578039398531297,
+          "alpha": 0.0125,
+          "power": 0.8,
+          "independent_unit_n_per_arm": 33766,
+          "illustrative_independent_unit_reference_n_per_arm": 33766,
+          "required_eligible_units_per_week_if_4_weeks": 16883,
+          "sample_status": "Planning proxy, not confirmed eligible user volume",
+          "cluster_design_sensitivity": null,
+          "statistical_analysis": "ITT two-sided difference in proportions; Newcombe CI; SRM QA; adjusted alpha; Welch interval for unit-level profit",
+          "prelaunch": "Consent, assignment audit, outcome deduplication, approved scope, baseline eligible-user rate and volume, no overlapping test",
+          "planned_enrolment_weeks": 4,
+          "conversion_lag_days": 21,
+          "status": "PROPOSED_NOT_EXECUTED",
+          "source": "https://support.google.com/google-ads/answer/16856494"
+        },
+        {
+          "experiment_id": "A03-L",
+          "account_id": "A03",
+          "type": "incrementality / holdout",
+          "title": "Incremental new customer lift from candidate media",
+          "hypothesis": "Ad eligibility produces a positive incremental new-customer effect and contribution after incremental media cost; 20% relative MDE for planning.",
+          "randomization": "Eligible user-based randomized holdout if platform/account eligibility verified; otherwise prepowered matched geo cluster design, no user-level inference",
+          "control": "Not eligible for candidate media exposure; other media and promotions held constant",
+          "treatment": "Eligible for candidate media; exposure not guaranteed; analyse randomized assignment",
+          "primary": "Verified first-time completed business outcome per assigned eligible unit",
+          "guardrails": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+          "control_rate_proxy": 0.018468871015787907,
+          "relative_mde": 0.2,
+          "absolute_mde": 0.0036937742031575814,
+          "alpha": 0.05,
+          "power": 0.8,
+          "independent_unit_n_per_arm": 22898,
+          "illustrative_independent_unit_reference_n_per_arm": 22898,
+          "required_eligible_units_per_week_if_4_weeks": 11449,
+          "sample_status": "Click-derived proxy only; holdout population may have very different rate. Separate prospective protocol; correct multiplicity if joint tests.",
+          "statistical_analysis": "ITT user-level lift if randomized users, otherwise cluster randomization or matched-geo analysis; no causal claim from attribution",
+          "prelaunch": "Verify Conversion Lift availability with Google account team; power with eligible unit count, approve study, no parallel overlap, verify assignment and conversion lag",
+          "planned_enrolment_weeks": 4,
+          "conversion_lag_days": 21,
+          "status": "PROPOSED_NOT_EXECUTED",
+          "source": "https://support.google.com/google-ads/answer/12005564"
+        }
+      ],
+      "stakeholders": {
+        "sponsor": "Marketing head",
+        "economic_buyer": "COO",
+        "operator": "Analytics lead / CRM operations",
+        "specialist": "Measurement and Search specialists",
+        "agency": "CRM integration partner (role to confirm)",
+        "repair": "Offline paid-booking reconciliation and serviceable geo QA",
+        "measure": "Absolute matched-cohort gap \u22645% after lag; completed-booking CVR +15%",
+        "discovery": "What percentage of leads become completed paid bookings, by serviceable city and capacity?",
+        "objection": "Google reports enough conversions; why pause expansion?",
+        "response": "Reconcile qualified paid bookings with unique IDs and lag. Leads are not paid jobs; keep the plan frozen until measurement is reliable.",
+        "media": "Search",
+        "cross_sell": "GA4 / conversion measurement",
+        "cadence": [
+          {
+            "role": "Analytics lead / CRM operations",
+            "meeting": "Weekly operational WBR",
+            "ask": "Absolute matched-cohort gap \u22645% after lag; completed-booking CVR +15%"
+          },
+          {
+            "role": "Marketing head",
+            "meeting": "Monthly business review",
+            "ask": "agree growth hypotheses and cross-functional priorities"
+          },
+          {
+            "role": "COO",
+            "meeting": "Quarterly executive review",
+            "ask": "approve economics and scope; no automatic expansion"
+          },
+          {
+            "role": "Measurement and Search specialists",
+            "meeting": "Biweekly specialist working session",
+            "ask": "evidence and implementation gates"
+          }
+        ]
+      },
+      "roadmap": [
+        {
+          "window": "Days 1\u201330",
+          "owner": "Analytics lead / CRM operations",
+          "deliverable": "Offline paid-booking reconciliation and serviceable geo QA",
+          "success": "Absolute matched-cohort gap \u22645% after lag; completed-booking CVR +15%",
+          "gate": "Baseline evidence agreed; no scale"
+        },
+        {
+          "window": "Days 31\u201360",
+          "owner": "Marketing head",
+          "deliverable": "Run proposed controlled repair pilot / product discovery if approved",
+          "success": "Validate primary outcome and guardrails after lag",
+          "gate": "Pilot design, consent, economics, client approval"
+        },
+        {
+          "window": "Days 61\u201390",
+          "owner": "COO",
+          "deliverable": "Executive review: retain, reduce, reallocate or defer; qualify expansion only if evidence supports",
+          "success": "Positive conservative incremental contribution; CPA/CAC/ROAS within thresholds; target gaps reviewed",
+          "gate": "Experimental and finance approval; no actual spend authorization"
+        }
+      ],
+      "pipeline": [
+        {
+          "opportunity_id": "A03-R",
+          "account_id": "A03",
+          "title": "Offline paid-booking reconciliation and serviceable geo QA",
+          "type": "retention / repair",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Analytics lead / CRM operations",
+          "next_action": "Offline paid-booking reconciliation and serviceable geo QA",
+          "required_gate": "Confirm baseline and agree test scope",
+          "expected_decision_day": 30,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "illustrative_same_spend_attributed_revenue_change_inr": 2171363.692499753,
+          "illustrative_same_spend_incremental_contribution_change_inr": 914965.9385623708,
+          "assumed_remediation_cost_inr": 225000,
+          "conservative_post_repair_incremental_contribution_inr": -5985426.543267416,
+          "note": "Counterfactual full-repair bundle, not standalone impact of this action; avoid double count."
+        },
+        {
+          "opportunity_id": "A03-M",
+          "account_id": "A03",
+          "title": "Improve adoption depth: Search",
+          "type": "upsell / existing product",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "Marketing head",
+          "next_action": "Audit search queries, serviceable geographies and CRM booking quality before reallocation.",
+          "required_gate": "Repair and conservative marginal economics",
+          "expected_decision_day": 45,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A03-X",
+          "account_id": "A03",
+          "title": "Evaluate GA4 / conversion measurement",
+          "type": "cross-sell / adoption",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Measurement and Search specialists",
+          "next_action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+          "required_gate": "Fit, measurement and eligibility; no media assumption",
+          "expected_decision_day": 60,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A03-E",
+          "account_id": "A03",
+          "title": "Conditional account expansion",
+          "type": "incremental media",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "COO",
+          "next_action": "Revisit budget only after experiment and CFO review",
+          "required_gate": "Strict growth feasibility, downside margin, signed client approval",
+          "expected_decision_day": 90,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "strict_feasible_hypothetical_incremental_media_inr": 0,
+          "unqualified_target_gap_inr": 1783173.0,
+          "note": "Target gap is not opportunity value; excluded from weighted pipeline"
+        }
+      ],
+      "incremental_media_requested_inr": 0,
+      "spend_authorized": false,
+      "forecast_note": "Unverified allocation scenarios, not recommended or committed spend. Other revenue extrapolated from recent four weeks. Causal incrementality unknown."
+    },
+    {
+      "account_id": "A01",
+      "name": "Luma Leaf (fictional)",
+      "vertical": "D2C beauty",
+      "objective": "Acquire profitable first-time buyers; improve repeat purchase",
+      "historical_period": {
+        "start": "2026-09-28",
+        "end": "2026-12-27"
+      },
+      "forecast_period": "Illustrative next 13-week quarter (Q1 2027 planning)",
+      "priority": 2,
+      "health": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 1226.2310628892908,
+        "recent_cpa": 699.3985789594316,
+        "recent_net_roas": 3.1455597225736005,
+        "recent_new_weekly": 1244.25,
+        "reference_new_weekly": 1577.2
+      },
+      "objective_scorecard": {
+        "ads_spend_inr": {
+          "label": "Media spend",
+          "historical": 19744807.0,
+          "forecast": 19734554.0,
+          "target": 22114184.0,
+          "gap": -2379630.0,
+          "attainment": 0.8923934973137603
+        },
+        "total_business_net_revenue_inr": {
+          "label": "Business net revenue",
+          "historical": 108212863.0,
+          "forecast": 99115367.84715989,
+          "target": 121198407.0,
+          "gap": -22083039.152840108,
+          "attainment": 0.8177943118275465
+        },
+        "new_customers": {
+          "label": "New customers",
+          "historical": 18656.0,
+          "forecast": 16094.781573414759,
+          "target": 21454.0,
+          "gap": -5359.218426585241,
+          "attainment": 0.7501995699363643
+        }
+      },
+      "historical_metrics": {
+        "impressions": 34958881.0,
+        "clicks": 875589.0,
+        "ctr": 0.025046253625795403,
+        "cpc": 22.550314131401834,
+        "outcomes": 32069.0,
+        "cvr": 0.03662563143209885,
+        "cpa": 615.6976207552465,
+        "cac": 1058.3622963121784,
+        "net_roas": 3.5731825588368626,
+        "net_revenue": 70551800.0,
+        "new_customers": 18656.0,
+        "contribution_after_ads": 21175237.0
+      },
+      "recent_metrics": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 1226.2310628892908,
+        "recent_cpa": 699.3985789594316,
+        "recent_net_roas": 3.1455597225736005,
+        "recent_new_weekly": 1244.25,
+        "reference_new_weekly": 1577.2
+      },
+      "target_efficiency": {
+        "target_cpa": 950.0,
+        "target_cac": 1400.0,
+        "target_net_roas": 2.3
+      },
+      "scenarios": {
+        "downside": {
+          "spend": 17761098,
+          "remediation_cost": 0,
+          "outcomes": 22361.505032435714,
+          "new_customers": 12775.77778425755,
+          "attributed_net_revenue": 49195311.07135857,
+          "attributed_gross_value": 49195311.07135857,
+          "attributed_contribution": 10772182.42138797,
+          "hypothetical_incremental_outcomes": 10680.654347899528,
+          "hypothetical_incremental_new_customers": 6674.036955360897,
+          "hypothetical_incremental_revenue": 23497439.56537896,
+          "hypothetical_incremental_contribution": -4132583.0520802042,
+          "cpa": 794.271135786131,
+          "cac": 1390.2165723237151,
+          "net_roas": 2.7698350108399024,
+          "gross_roas": 2.7698350108399024,
+          "hypothetical_incremental_roas": 1.322972237717452,
+          "attributed_contribution_margin": 0.21896766555175862,
+          "hypothetical_incremental_contribution_margin": -0.17587376022743928,
+          "other_net_revenue_assumption": 33552484.875,
+          "total_business_net_revenue": 82747795.94635856,
+          "allocation": {
+            "A01-C01": 2090170,
+            "A01-C02": 4324861,
+            "A01-C03": 3874744,
+            "A01-C04": 5008182,
+            "A01-C05": 1408992,
+            "A01-C06": 1054149
+          },
+          "spend_authorized": false,
+          "guardrail_pass": false
+        },
+        "base": {
+          "spend": 19734554.0,
+          "remediation_cost": 0,
+          "outcomes": 28106.740498709038,
+          "new_customers": 16094.781573414759,
+          "attributed_net_revenue": 61834829.097159885,
+          "attributed_gross_value": 61834829.097159885,
+          "attributed_contribution": 16129646.87635273,
+          "hypothetical_incremental_outcomes": 16806.299113679965,
+          "hypothetical_incremental_new_customers": 10517.672714051787,
+          "hypothetical_incremental_revenue": 36973858.05009592,
+          "hypothetical_incremental_contribution": 1710283.6690556323,
+          "cpa": 702.1288719304333,
+          "cac": 1226.146121336458,
+          "net_roas": 3.1333279230511053,
+          "gross_roas": 3.1333279230511053,
+          "hypothetical_incremental_roas": 1.8735593441886715,
+          "attributed_contribution_margin": 0.2608505127588939,
+          "hypothetical_incremental_contribution_margin": 0.046256565023275825,
+          "other_net_revenue_assumption": 37280538.75,
+          "total_business_net_revenue": 99115367.84715989,
+          "allocation": {
+            "A01-C01": 2322411.0,
+            "A01-C02": 4805401.0,
+            "A01-C03": 4305271.0,
+            "A01-C04": 5564647,
+            "A01-C05": 1565547.0,
+            "A01-C06": 1171277
+          },
+          "spend_authorized": false,
+          "guardrail_pass": true
+        },
+        "upside": {
+          "spend": 19744807.0,
+          "remediation_cost": 0,
+          "outcomes": 32331.416117070927,
+          "new_customers": 18514.722635985738,
+          "attributed_net_revenue": 71129115.45755604,
+          "attributed_gross_value": 71129115.45755604,
+          "attributed_contribution": 21510079.9653825,
+          "hypothetical_incremental_outcomes": 22232.841878275605,
+          "hypothetical_incremental_new_customers": 13913.93176483333,
+          "hypothetical_incremental_revenue": 48912252.13220633,
+          "hypothetical_incremental_contribution": 8624299.236679671,
+          "cpa": 610.7003457103377,
+          "cac": 1066.4381739979963,
+          "net_roas": 3.602421409211852,
+          "gross_roas": 3.602421409211852,
+          "hypothetical_incremental_roas": 2.4772210805710246,
+          "attributed_contribution_margin": 0.3024089337680283,
+          "hypothetical_incremental_contribution_margin": 0.17632185926276317,
+          "other_net_revenue_assumption": 41008592.625,
+          "total_business_net_revenue": 112137708.08255604,
+          "allocation": {
+            "A01-C01": 2322411.0,
+            "A01-C02": 4805401.0,
+            "A01-C03": 4305271.0,
+            "A01-C04": 5573587.0,
+            "A01-C05": 1565547.0,
+            "A01-C06": 1172590.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": true
+        }
+      },
+      "budget_ceiling": 23693768.0,
+      "strict_growth_status": "INFEASIBLE",
+      "decision": "HOLD_INCREMENTAL_MEDIA",
+      "break_even_incremental_share": 0.48252164635991107,
+      "repairs": [
+        {
+          "recommendation_id": "A01-MOBILE-FUNNEL",
+          "account_id": "A01",
+          "title": "Rising CPA / weak conversion funnel",
+          "tier": 1,
+          "kind": "REPAIR",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "DISCOVERY",
+          "commercial_problem": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+          "root_cause_hypothesis": "Mobile conversion deterioration is observed; traffic quality, landing experience, intent or checkout may explain it.",
+          "action": "Localize funnel loss; test the affected stage only after reviewing event quality and matched device traffic. Confirm the symptom before testing; preserve existing spend controls.",
+          "evidence": [
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "account": "A01",
+                "rule": "mobile_funnel",
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "flag_count",
+              "value": 16
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A01-C01",
+                "week": 13,
+                "device": "mobile",
+                "rule": "mobile_funnel"
+              },
+              "metric": "signals",
+              "value": {
+                "mobile_cvr_ratio": 0.6439533640362807,
+                "desktop_cvr_ratio": 1.166882222813126,
+                "intent_rate_ratio": 0.6436051550749975,
+                "intent_completion_ratio": 0.9456093815440457
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A01-C02",
+                "week": 13,
+                "device": "mobile",
+                "rule": "mobile_funnel"
+              },
+              "metric": "signals",
+              "value": {
+                "mobile_cvr_ratio": 0.63099876943952,
+                "desktop_cvr_ratio": 1.119059901409152,
+                "intent_rate_ratio": 0.8179059069506992,
+                "intent_completion_ratio": 0.7396972117383801
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A01-C03",
+                "week": 13,
+                "device": "mobile",
+                "rule": "mobile_funnel"
+              },
+              "metric": "signals",
+              "value": {
+                "mobile_cvr_ratio": 0.6347709910369717,
+                "desktop_cvr_ratio": 0.9975477602498266,
+                "intent_rate_ratio": 0.7585401640251294,
+                "intent_completion_ratio": 0.8218164205066083
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A01-C01",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 305.5445462114904,
+                "recent_cvr": 0.057532934131736525,
+                "reference_cvr": 0.07254245348445519,
+                "trend_ratios": {
+                  "cpa": 1.238093143417175,
+                  "net_roas": 0.8076936741931785,
+                  "cvr": 0.7930933042410127,
+                  "cpc": 0.9819233820708693,
+                  "outcomes": 0.8201311117181097,
+                  "new_customers": 0.8024515393386544
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A01-C02",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 1011.1606288448394,
+                "recent_cvr": 0.03133433283358321,
+                "reference_cvr": 0.040991867658302636,
+                "trend_ratios": {
+                  "cpa": 1.2847247692364323,
+                  "net_roas": 0.778376835214552,
+                  "cvr": 0.7644036396384258,
+                  "cpc": 0.9820482895379655,
+                  "outcomes": 0.7752225519287833,
+                  "new_customers": 0.7722253680634202
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A01-C03",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 687.3465499485067,
+                "recent_cvr": 0.03448827008115932,
+                "reference_cvr": 0.04409494111592141,
+                "trend_ratios": {
+                  "cpa": 1.243168208022501,
+                  "net_roas": 0.80439637496095,
+                  "cvr": 0.782136662582062,
+                  "cpc": 0.9723274332508416,
+                  "outcomes": 0.8333333333333333,
+                  "new_customers": 0.8190954773869347
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A01-C04",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 753.9405548216645,
+                "recent_cvr": 0.03641407176987461,
+                "reference_cvr": 0.04720605858443596,
+                "trend_ratios": {
+                  "cpa": 1.323997564146987,
+                  "net_roas": 0.755288398618974,
+                  "cvr": 0.7713855564692386,
+                  "cpc": 1.0213125977834399,
+                  "outcomes": 0.7429337869667626,
+                  "new_customers": 0.7207740916271722
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "data/campaign_week_device.csv",
+              "selector": {
+                "campaign_ids": [
+                  "A01-C01",
+                  "A01-C02",
+                  "A01-C03",
+                  "A01-C04"
+                ],
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "computed_repair_kpi",
+              "value": {
+                "metric": "cvr",
+                "current": 0.030741609737759745,
+                "target": 0.035352851198423706,
+                "direction": "at_least",
+                "unit": "fraction"
+              }
+            }
+          ],
+          "expected_outcome": {
+            "metric": "Rising CPA / weak conversion funnel",
+            "criterion": "Mobile conversion rate increases \u226515% relative to pre-test baseline with no desktop or margin deterioration.",
+            "numeric_acceptance_target": {
+              "metric": "cvr",
+              "current": 0.030741609737759745,
+              "target": 0.035352851198423706,
+              "direction": "at_least",
+              "unit": "fraction"
+            },
+            "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+            "forecast": null,
+            "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+            "experiment_id": "A01-R",
+            "experiment_link_status": "Linked proposal only; not executed"
+          },
+          "owner": "Ecommerce lead",
+          "due_day": 30,
+          "dependencies": [],
+          "campaign_ids": [
+            "A01-C01",
+            "A01-C02",
+            "A01-C03",
+            "A01-C04"
+          ],
+          "affected_products": [
+            "Performance Max",
+            "Search",
+            "Shopping"
+          ],
+          "product_fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+          "product_sources": [
+            "https://support.google.com/analytics/answer/9267568",
+            "https://support.google.com/analytics/answer/10632359",
+            "https://support.google.com/google-ads/answer/15713840"
+          ],
+          "product_risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+          "product_blockers": [],
+          "product_measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+          "product_stage": "Measurement foundation",
+          "ranking": {
+            "score": 47.736,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 25.857676743975702,
+            "cvr_sensitivity_points": 7.878352051340821,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 5260272.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 5041410.0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 7,
+          "account_rank": 2
+        }
+      ],
+      "products": [
+        {
+          "recommendation_id": "A01-ADOPTION-M",
+          "account_id": "A01",
+          "title": "Improve adoption depth: Performance Max",
+          "tier": 2,
+          "kind": "PRODUCT_DISCOVERY",
+          "product": "Performance Max",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Mobile conversion deterioration is detected on this product.",
+          "root_cause_hypothesis": null,
+          "action": "Audit mobile funnel and test recovery; do not scale through degraded landing/checkout experience. Discovery/implementation planning only; do not activate media.",
+          "evidence": [
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A01",
+                "product": "Performance Max"
+              },
+              "metric": "decision_state",
+              "value": "FIX_FIRST"
+            },
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A01",
+                "product": "Performance Max"
+              },
+              "metric": "product_evidence",
+              "value": {
+                "period": "weeks 10\u201313",
+                "campaign_ids": [
+                  "A01-C04"
+                ],
+                "campaigns_active": true,
+                "product_metrics": {
+                  "spend": 1712199.0,
+                  "outcomes": 2271.0,
+                  "new_customers": 1460.0,
+                  "cpa": 753.9405548216645,
+                  "cac": 1172.7390410958903,
+                  "net_roas": 2.918001937858859,
+                  "contribution_after_ads": 1185597.0,
+                  "lost_budget_share": null,
+                  "tracking_gap": 0.0
+                },
+                "product_issue_instances": {
+                  "mobile_funnel": 4
+                },
+                "account_issue_instances": {
+                  "mobile_funnel": 16,
+                  "budget_limited": 8
+                },
+                "account_cac": 1226.2310628892908,
+                "account_new_share": 0.5703644281457713,
+                "account_net_roas": 3.1455597225736005,
+                "target_cac": 1400.0,
+                "target_cpa": 950.0,
+                "target_net_roas": 2.3
+              }
+            },
+            {
+              "file": "results/account_growth.json",
+              "selector": "A01-M",
+              "metric": "pipeline_stage",
+              "value": "BLOCKED"
+            }
+          ],
+          "expected_outcome": {
+            "metric": [
+              "net ROAS",
+              "verified CPA",
+              "new-customer CAC",
+              "incremental contribution if tested"
+            ],
+            "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+            "baseline": {
+              "spend": 1712199.0,
+              "outcomes": 2271.0,
+              "new_customers": 1460.0,
+              "cpa": 753.9405548216645,
+              "cac": 1172.7390410958903,
+              "net_roas": 2.918001937858859,
+              "contribution_after_ads": 1185597.0,
+              "lost_budget_share": null,
+              "tracking_gap": 0.0
+            },
+            "forecast": null
+          },
+          "owner": "CMO",
+          "due_day": 45,
+          "dependencies": [
+            "A01-BUDGET-DECISION",
+            "A01-MOBILE-FUNNEL"
+          ],
+          "campaign_ids": [
+            "A01-C04"
+          ],
+          "affected_products": [
+            "Performance Max"
+          ],
+          "product_fit": "Goal-based campaign across Google Ads inventory, complementing keyword Search.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/10724817",
+            "https://support.google.com/google-ads/answer/14587068"
+          ],
+          "product_risks": "Overlapping inventory, brand capture, learning shifts, poor assets or incorrect value signals. Audience signals guide learning rather than narrow targeting.",
+          "product_blockers": [
+            "mobile funnel repair required"
+          ],
+          "product_measurement": "Primary final conversion and trustworthy business value; separate new buyers; test incremental effect.",
+          "product_stage": "Cross-inventory conversion / value",
+          "ranking": {
+            "score": 22.4166,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 8.41657774794886,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 1712199.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 13,
+          "account_rank": 3
+        },
+        {
+          "recommendation_id": "A01-ADOPTION-X",
+          "account_id": "A01",
+          "title": "Evaluate GA4 / conversion measurement",
+          "tier": 2,
+          "kind": "PRODUCT_DISCOVERY",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "DISCOVERY",
+          "commercial_problem": "Ledger baseline exists; actual tag configuration, conversion definitions and consent are unverified.",
+          "root_cause_hypothesis": null,
+          "action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion. Discovery/implementation planning only; do not activate media.",
+          "evidence": [
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A01",
+                "product": "GA4 / conversion measurement"
+              },
+              "metric": "decision_state",
+              "value": "DISCOVERY"
+            },
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A01",
+                "product": "GA4 / conversion measurement"
+              },
+              "metric": "product_evidence",
+              "value": {
+                "period": "weeks 10\u201313",
+                "campaign_ids": [],
+                "campaigns_active": false,
+                "product_metrics": null,
+                "product_issue_instances": {},
+                "account_issue_instances": {
+                  "mobile_funnel": 16,
+                  "budget_limited": 8
+                },
+                "account_cac": 1226.2310628892908,
+                "account_new_share": 0.5703644281457713,
+                "account_net_roas": 3.1455597225736005,
+                "target_cac": 1400.0,
+                "target_cpa": 950.0,
+                "target_net_roas": 2.3
+              }
+            },
+            {
+              "file": "results/account_growth.json",
+              "selector": "A01-X",
+              "metric": "pipeline_stage",
+              "value": "DISCOVERY"
+            }
+          ],
+          "expected_outcome": {
+            "metric": [
+              "matched conversion gap",
+              "event completeness",
+              "value reconciliation",
+              "deduplicated business outcomes"
+            ],
+            "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+            "baseline": null,
+            "forecast": null
+          },
+          "owner": "Measurement and Search/Shopping specialists",
+          "due_day": 60,
+          "dependencies": [
+            "A01-BUDGET-DECISION",
+            "A01-MOBILE-FUNNEL"
+          ],
+          "campaign_ids": [],
+          "affected_products": [],
+          "product_fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+          "product_sources": [
+            "https://support.google.com/analytics/answer/9267568",
+            "https://support.google.com/analytics/answer/10632359",
+            "https://support.google.com/google-ads/answer/15713840"
+          ],
+          "product_risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+          "product_blockers": [],
+          "product_measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+          "product_stage": "Measurement foundation",
+          "ranking": {
+            "score": 14.0,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 0.0,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 17,
+          "account_rank": 5
+        }
+      ],
+      "experiments": [
+        {
+          "experiment_id": "A01-R",
+          "account_id": "A01",
+          "type": "repair experiment",
+          "title": "Mobile checkout improvement",
+          "hypothesis": "Treatment improves Mobile completed order per assigned visitor by at least 15% relative without harming commercial guardrails.",
+          "randomization": "Eligible mobile visitors randomized once; hold ad acquisition mix and pricing fixed",
+          "control": "Existing mobile checkout",
+          "treatment": "Fewer validated checkout steps and error fixes",
+          "primary": "Mobile completed order per assigned visitor",
+          "guardrails": "Protect mobile checkout error rate, refund rate and desktop spillover; incremental contribution after implementation cost",
+          "control_rate_proxy": 0.025690828101851623,
+          "relative_mde": 0.15,
+          "absolute_mde": 0.00385362421527774,
+          "alpha": 0.0125,
+          "power": 0.8,
+          "independent_unit_n_per_arm": 40330,
+          "illustrative_independent_unit_reference_n_per_arm": 40330,
+          "required_eligible_units_per_week_if_4_weeks": 20165,
+          "sample_status": "Planning proxy, not confirmed eligible user volume",
+          "cluster_design_sensitivity": null,
+          "statistical_analysis": "ITT two-sided difference in proportions; Newcombe CI; SRM QA; adjusted alpha; Welch interval for unit-level profit",
+          "prelaunch": "Consent, assignment audit, outcome deduplication, approved scope, baseline eligible-user rate and volume, no overlapping test",
+          "planned_enrolment_weeks": 4,
+          "conversion_lag_days": 14,
+          "status": "PROPOSED_NOT_EXECUTED",
+          "source": "https://support.google.com/google-ads/answer/16856494"
+        },
+        {
+          "experiment_id": "A01-L",
+          "account_id": "A01",
+          "type": "incrementality / holdout",
+          "title": "Incremental new customer lift from candidate media",
+          "hypothesis": "Ad eligibility produces a positive incremental new-customer effect and contribution after incremental media cost; 20% relative MDE for planning.",
+          "randomization": "Eligible user-based randomized holdout if platform/account eligibility verified; otherwise prepowered matched geo cluster design, no user-level inference",
+          "control": "Not eligible for candidate media exposure; other media and promotions held constant",
+          "treatment": "Eligible for candidate media; exposure not guaranteed; analyse randomized assignment",
+          "primary": "Verified first-time completed business outcome per assigned eligible unit",
+          "guardrails": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+          "control_rate_proxy": 0.018341827991464804,
+          "relative_mde": 0.2,
+          "absolute_mde": 0.00366836559829296,
+          "alpha": 0.05,
+          "power": 0.8,
+          "independent_unit_n_per_arm": 23060,
+          "illustrative_independent_unit_reference_n_per_arm": 23060,
+          "required_eligible_units_per_week_if_4_weeks": 11530,
+          "sample_status": "Click-derived proxy only; holdout population may have very different rate. Separate prospective protocol; correct multiplicity if joint tests.",
+          "statistical_analysis": "ITT user-level lift if randomized users, otherwise cluster randomization or matched-geo analysis; no causal claim from attribution",
+          "prelaunch": "Verify Conversion Lift availability with Google account team; power with eligible unit count, approve study, no parallel overlap, verify assignment and conversion lag",
+          "planned_enrolment_weeks": 4,
+          "conversion_lag_days": 14,
+          "status": "PROPOSED_NOT_EXECUTED",
+          "source": "https://support.google.com/google-ads/answer/12005564"
+        }
+      ],
+      "stakeholders": {
+        "sponsor": "CMO",
+        "economic_buyer": "CFO",
+        "operator": "Ecommerce lead",
+        "specialist": "Measurement and Search/Shopping specialists",
+        "agency": "Commerce creative / web agency (role to confirm)",
+        "repair": "Mobile funnel and checkout QA",
+        "measure": "Mobile CVR +15% relative; CPA \u2264 target; no margin decline",
+        "discovery": "Which device/checkout steps and repeat purchase cohorts drive contribution? How are returns netted?",
+        "objection": "We need sales now, not another checkout test.",
+        "response": "Use existing traffic for a bounded test; avoid paying more for the same leakage. Show net conversion and margin before scale.",
+        "media": "Performance Max",
+        "cross_sell": "GA4 / conversion measurement",
+        "cadence": [
+          {
+            "role": "Ecommerce lead",
+            "meeting": "Weekly operational WBR",
+            "ask": "Mobile CVR +15% relative; CPA \u2264 target; no margin decline"
+          },
+          {
+            "role": "CMO",
+            "meeting": "Monthly business review",
+            "ask": "agree growth hypotheses and cross-functional priorities"
+          },
+          {
+            "role": "CFO",
+            "meeting": "Quarterly executive review",
+            "ask": "approve economics and scope; no automatic expansion"
+          },
+          {
+            "role": "Measurement and Search/Shopping specialists",
+            "meeting": "Biweekly specialist working session",
+            "ask": "evidence and implementation gates"
+          }
+        ]
+      },
+      "roadmap": [
+        {
+          "window": "Days 1\u201330",
+          "owner": "Ecommerce lead",
+          "deliverable": "Mobile funnel and checkout QA",
+          "success": "Mobile CVR +15% relative; CPA \u2264 target; no margin decline",
+          "gate": "Baseline evidence agreed; no scale"
+        },
+        {
+          "window": "Days 31\u201360",
+          "owner": "CMO",
+          "deliverable": "Run proposed controlled repair pilot / product discovery if approved",
+          "success": "Validate primary outcome and guardrails after lag",
+          "gate": "Pilot design, consent, economics, client approval"
+        },
+        {
+          "window": "Days 61\u201390",
+          "owner": "CFO",
+          "deliverable": "Executive review: retain, reduce, reallocate or defer; qualify expansion only if evidence supports",
+          "success": "Positive conservative incremental contribution; CPA/CAC/ROAS within thresholds; target gaps reviewed",
+          "gate": "Experimental and finance approval; no actual spend authorization"
+        }
+      ],
+      "pipeline": [
+        {
+          "opportunity_id": "A01-R",
+          "account_id": "A01",
+          "title": "Mobile funnel and checkout QA",
+          "type": "retention / repair",
+          "product": "Performance Max",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Ecommerce lead",
+          "next_action": "Mobile funnel and checkout QA",
+          "required_gate": "Confirm baseline and agree test scope",
+          "expected_decision_day": 30,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "illustrative_same_spend_attributed_revenue_change_inr": 14011961.770743042,
+          "illustrative_same_spend_incremental_contribution_change_inr": 4238523.510818468,
+          "assumed_remediation_cost_inr": 600000,
+          "conservative_post_repair_incremental_contribution_inr": -2467849.393783572,
+          "note": "Counterfactual full-repair bundle, not standalone impact of this action; avoid double count."
+        },
+        {
+          "opportunity_id": "A01-M",
+          "account_id": "A01",
+          "title": "Improve adoption depth: Performance Max",
+          "type": "upsell / existing product",
+          "product": "Performance Max",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CMO",
+          "next_action": "Audit mobile funnel and test recovery; do not scale through degraded landing/checkout experience.",
+          "required_gate": "Repair and conservative marginal economics",
+          "expected_decision_day": 45,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A01-X",
+          "account_id": "A01",
+          "title": "Evaluate GA4 / conversion measurement",
+          "type": "cross-sell / adoption",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "DISCOVERY",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Measurement and Search/Shopping specialists",
+          "next_action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+          "required_gate": "Fit, measurement and eligibility; no media assumption",
+          "expected_decision_day": 60,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A01-E",
+          "account_id": "A01",
+          "title": "Conditional account expansion",
+          "type": "incremental media",
+          "product": "Performance Max",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CFO",
+          "next_action": "Revisit budget only after experiment and CFO review",
+          "required_gate": "Strict growth feasibility, downside margin, signed client approval",
+          "expected_decision_day": 90,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "strict_feasible_hypothetical_incremental_media_inr": 0,
+          "unqualified_target_gap_inr": 2379630.0,
+          "note": "Target gap is not opportunity value; excluded from weighted pipeline"
+        }
+      ],
+      "incremental_media_requested_inr": 0,
+      "spend_authorized": false,
+      "forecast_note": "Unverified allocation scenarios, not recommended or committed spend. Other revenue extrapolated from recent four weeks. Causal incrementality unknown."
+    },
+    {
+      "account_id": "A04",
+      "name": "BrightCourse (fictional)",
+      "vertical": "Digital learning platform",
+      "objective": "Increase paid subscribers and diversify acquisition",
+      "historical_period": {
+        "start": "2026-09-28",
+        "end": "2026-12-27"
+      },
+      "forecast_period": "Illustrative next 13-week quarter (Q1 2027 planning)",
+      "priority": 3,
+      "health": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 1534.7966325519974,
+        "recent_cpa": 1534.7966325519974,
+        "recent_net_roas": 1.563725088456428,
+        "recent_new_weekly": 757.25,
+        "reference_new_weekly": 957.4
+      },
+      "objective_scorecard": {
+        "ads_spend_inr": {
+          "label": "Media spend",
+          "historical": 15038070.0,
+          "forecast": 14939100.0,
+          "target": 16842638.0,
+          "gap": -1903538.0,
+          "attainment": 0.8869810061820482
+        },
+        "total_business_net_revenue_inr": {
+          "label": "Business net revenue",
+          "historical": 56264125.0,
+          "forecast": 51507225.62192735,
+          "target": 63015820.0,
+          "gap": -11508594.37807265,
+          "attainment": 0.8173697592434305
+        },
+        "new_customers": {
+          "label": "New customers",
+          "historical": 11556.0,
+          "forecast": 9803.244634136396,
+          "target": 13289.0,
+          "gap": -3485.7553658636043,
+          "attainment": 0.7376961873832791
+        }
+      },
+      "historical_metrics": {
+        "impressions": 70127452.0,
+        "clicks": 891426.0,
+        "ctr": 0.01271151274681989,
+        "cpc": 16.869678470226358,
+        "outcomes": 11556.0,
+        "cvr": 0.01296349893317,
+        "cpa": 1301.321391484943,
+        "cac": 1301.321391484943,
+        "net_roas": 1.8442792193413118,
+        "net_revenue": 27734400.0,
+        "new_customers": 11556.0,
+        "contribution_after_ads": 6040074.0
+      },
+      "recent_metrics": {
+        "score": 65,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": false
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 1534.7966325519974,
+        "recent_cpa": 1534.7966325519974,
+        "recent_net_roas": 1.563725088456428,
+        "recent_new_weekly": 757.25,
+        "reference_new_weekly": 957.4
+      },
+      "target_efficiency": {
+        "target_cpa": 2400.0,
+        "target_cac": 2400.0,
+        "target_net_roas": 1.2
+      },
+      "scenarios": {
+        "downside": {
+          "spend": 13528539.0,
+          "remediation_cost": 0,
+          "outcomes": 7824.527442156244,
+          "new_customers": 7824.527442156244,
+          "attributed_net_revenue": 18778865.86117499,
+          "attributed_gross_value": 18778865.86117499,
+          "attributed_contribution": 743399.054492991,
+          "hypothetical_incremental_outcomes": 3640.904879684217,
+          "hypothetical_incremental_new_customers": 3640.904879684217,
+          "hypothetical_incremental_revenue": 8738171.71124212,
+          "hypothetical_incremental_contribution": -6887528.4994559875,
+          "cpa": 1728.99118828726,
+          "cac": 1728.99118828726,
+          "net_roas": 1.38809267291723,
+          "gross_roas": 1.38809267291723,
+          "hypothetical_incremental_roas": 0.6459065322014536,
+          "attributed_contribution_margin": 0.03958700488030839,
+          "hypothetical_incremental_contribution_margin": -0.7882116221857735,
+          "other_net_revenue_assumption": 25181494.650000002,
+          "total_business_net_revenue": 43960360.51117499,
+          "allocation": {
+            "A04-C01": 1073662,
+            "A04-C02": 3754244,
+            "A04-C03": 1953800,
+            "A04-C04": 2875518,
+            "A04-C05": 3037825,
+            "A04-C06": 833490.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": false
+        },
+        "base": {
+          "spend": 14939100.0,
+          "remediation_cost": 0,
+          "outcomes": 9803.244634136396,
+          "new_customers": 9803.244634136396,
+          "attributed_net_revenue": 23527787.12192735,
+          "attributed_gross_value": 23527787.12192735,
+          "attributed_contribution": 2942018.212664786,
+          "hypothetical_incremental_outcomes": 5726.185051565974,
+          "hypothetical_incremental_new_customers": 5726.185051565974,
+          "hypothetical_incremental_revenue": 13742844.123758338,
+          "hypothetical_incremental_contribution": -4494538.465943663,
+          "cpa": 1523.8934207537545,
+          "cac": 1523.8934207537545,
+          "net_roas": 1.5749132894168558,
+          "gross_roas": 1.5749132894168558,
+          "hypothetical_incremental_roas": 0.9199245017275698,
+          "attributed_contribution_margin": 0.12504440801926897,
+          "hypothetical_incremental_contribution_margin": -0.327045728341894,
+          "other_net_revenue_assumption": 27979438.5,
+          "total_business_net_revenue": 51507225.62192735,
+          "allocation": {
+            "A04-C01": 1192958,
+            "A04-C02": 4171382,
+            "A04-C03": 2170889.0,
+            "A04-C04": 3195020,
+            "A04-C05": 3375361.0,
+            "A04-C06": 833490.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": false
+        },
+        "upside": {
+          "spend": 15038070.0,
+          "remediation_cost": 0,
+          "outcomes": 11346.66190940741,
+          "new_customers": 11346.66190940741,
+          "attributed_net_revenue": 27231988.582577787,
+          "attributed_gross_value": 27231988.582577787,
+          "attributed_contribution": 5658241.322759117,
+          "hypothetical_incremental_outcomes": 7611.595955492713,
+          "hypothetical_incremental_new_customers": 7611.595955492713,
+          "hypothetical_incremental_revenue": 18267830.29318251,
+          "hypothetical_incremental_contribution": -1154518.9771812926,
+          "cpa": 1325.329874113203,
+          "cac": 1325.329874113203,
+          "net_roas": 1.8108699176541796,
+          "gross_roas": 1.8108699176541796,
+          "hypothetical_incremental_roas": 1.2147722608807188,
+          "attributed_contribution_margin": 0.2077792191194987,
+          "hypothetical_incremental_contribution_margin": -0.06319956769097833,
+          "other_net_revenue_assumption": 30777382.35,
+          "total_business_net_revenue": 58009370.93257779,
+          "allocation": {
+            "A04-C01": 1236280.0,
+            "A04-C02": 4191734.0,
+            "A04-C03": 2170889.0,
+            "A04-C04": 3230316.0,
+            "A04-C05": 3375361.0,
+            "A04-C06": 833490.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": false
+        }
+      },
+      "budget_ceiling": 18045684.0,
+      "strict_growth_status": "INFEASIBLE",
+      "decision": "HOLD_INCREMENTAL_MEDIA",
+      "break_even_incremental_share": 0.7134437453316573,
+      "repairs": [
+        {
+          "recommendation_id": "A04-TRIAL-CONVERSION",
+          "account_id": "A04",
+          "title": "Declining customer acquisition",
+          "tier": 1,
+          "kind": "REPAIR",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "DISCOVERY",
+          "commercial_problem": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+          "root_cause_hypothesis": "Intent-to-paid progression has weakened; trial onboarding, fit or pricing may be responsible.",
+          "action": "Audit trial-to-paid journey; test onboarding with a holdout and retain capture of paid conversions. Confirm the symptom before testing; preserve existing spend controls.",
+          "evidence": [
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "account": "A04",
+                "rule": "trial_conversion",
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "flag_count",
+              "value": 46
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A04-C01",
+                "week": 13,
+                "device": "mobile",
+                "rule": "trial_conversion"
+              },
+              "metric": "signals",
+              "value": {
+                "intent_completion_ratio": 0.8187350661004392,
+                "cvr_ratio": 0.862205358509002
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A04-C02",
+                "week": 13,
+                "device": "desktop",
+                "rule": "trial_conversion"
+              },
+              "metric": "signals",
+              "value": {
+                "intent_completion_ratio": 0.5657850686307332,
+                "cvr_ratio": 0.790346178593237
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A04-C02",
+                "week": 13,
+                "device": "mobile",
+                "rule": "trial_conversion"
+              },
+              "metric": "signals",
+              "value": {
+                "intent_completion_ratio": 0.6113459921871136,
+                "cvr_ratio": 0.761548175027159
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A04-C01",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 510.5201668984701,
+                "recent_cvr": 0.037387551349383805,
+                "reference_cvr": 0.046646525679758306,
+                "trend_ratios": {
+                  "cpa": 1.2234126476922262,
+                  "net_roas": 0.8173856972022819,
+                  "cvr": 0.8015077394200802,
+                  "cpc": 0.9805747056297316,
+                  "outcomes": 0.7761226252158895,
+                  "new_customers": 0.7761226252158895
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A04-C02",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 2107.5566502463053,
+                "recent_cvr": 0.01707317073170732,
+                "reference_cvr": 0.02196465457883865,
+                "trend_ratios": {
+                  "cpa": 1.2611104114133507,
+                  "net_roas": 0.792951981800928,
+                  "cvr": 0.7773020363432475,
+                  "cpc": 0.9802636908452681,
+                  "outcomes": 0.7954545454545454,
+                  "new_customers": 0.7954545454545454
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A04-C03",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 2203.006451612903,
+                "recent_cvr": 0.013354010510898595,
+                "reference_cvr": 0.017918332381496288,
+                "trend_ratios": {
+                  "cpa": 1.3326632178982891,
+                  "net_roas": 0.7503771294724226,
+                  "cvr": 0.7452708336122212,
+                  "cpc": 0.9931950273274033,
+                  "outcomes": 0.7719123505976095,
+                  "new_customers": 0.7719123505976095
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A04-C04",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 1727.738137082601,
+                "recent_cvr": 0.0076630932500134676,
+                "reference_cvr": 0.0097637566027534,
+                "trend_ratios": {
+                  "cpa": 1.2849706434338009,
+                  "net_roas": 0.7782278957966856,
+                  "cvr": 0.7848509095210812,
+                  "cpc": 1.0085103782069074,
+                  "outcomes": 0.757454739084132,
+                  "new_customers": 0.757454739084132
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A04-C05",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 1947.3872727272728,
+                "recent_cvr": 0.005515609173962314,
+                "reference_cvr": 0.006948347212997497,
+                "trend_ratios": {
+                  "cpa": 1.2252289318569438,
+                  "net_roas": 0.8161740014451101,
+                  "cvr": 0.7938016056026791,
+                  "cpc": 0.9725886933388975,
+                  "outcomes": 0.8425245098039216,
+                  "new_customers": 0.8425245098039216
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A04-C06",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 960.4963235294117,
+                "recent_cvr": 0.010309278350515464,
+                "reference_cvr": 0.013162485330965144,
+                "trend_ratios": {
+                  "cpa": 1.248093052192133,
+                  "net_roas": 0.8012223113041246,
+                  "cvr": 0.7832318966588001,
+                  "cpc": 0.9775462884751152,
+                  "outcomes": 0.8192771084337349,
+                  "new_customers": 0.8192771084337349
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "data/campaign_week_device.csv",
+              "selector": {
+                "campaign_ids": [
+                  "A04-C01",
+                  "A04-C02",
+                  "A04-C03",
+                  "A04-C04",
+                  "A04-C05",
+                  "A04-C06"
+                ],
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "computed_repair_kpi",
+              "value": {
+                "metric": "intent_completion",
+                "current": 0.09339829175788597,
+                "target": 0.10740803552156886,
+                "direction": "at_least",
+                "unit": "fraction"
+              }
+            }
+          ],
+          "expected_outcome": {
+            "metric": "Declining customer acquisition",
+            "criterion": "Trial-to-paid rate improves \u226515% with no material refund or churn deterioration.",
+            "numeric_acceptance_target": {
+              "metric": "intent_completion",
+              "current": 0.09339829175788597,
+              "target": 0.10740803552156886,
+              "direction": "at_least",
+              "unit": "fraction"
+            },
+            "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+            "forecast": null,
+            "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+            "experiment_id": "A04-R",
+            "experiment_link_status": "Linked proposal only; not executed"
+          },
+          "owner": "Product / trial activation lead",
+          "due_day": 30,
+          "dependencies": [],
+          "campaign_ids": [
+            "A04-C01",
+            "A04-C02",
+            "A04-C03",
+            "A04-C04",
+            "A04-C05",
+            "A04-C06"
+          ],
+          "affected_products": [
+            "Demand Gen",
+            "Display",
+            "Performance Max",
+            "Search",
+            "YouTube"
+          ],
+          "product_fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+          "product_sources": [
+            "https://support.google.com/analytics/answer/9267568",
+            "https://support.google.com/analytics/answer/10632359",
+            "https://support.google.com/google-ads/answer/15713840"
+          ],
+          "product_risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+          "product_blockers": [],
+          "product_measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+          "product_stage": "Measurement foundation",
+          "ranking": {
+            "score": 52.2466,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 30,
+            "cvr_sensitivity_points": 8.246583030703203,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 4648899.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 1998312.0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 6,
+          "account_rank": 2
+        },
+        {
+          "recommendation_id": "A04-CREATIVE-FATIGUE",
+          "account_id": "A04",
+          "title": "Creative fatigue",
+          "tier": 1,
+          "kind": "REPAIR",
+          "product": "YouTube",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+          "root_cause_hypothesis": "Higher frequency plus declining CTR and coverage may signal creative wear-out.",
+          "action": "Refresh distinct creative assets and run an audience-balanced creative test. Confirm the symptom before testing; preserve existing spend controls.",
+          "evidence": [
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "account": "A04",
+                "rule": "creative_fatigue",
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "flag_count",
+              "value": 8
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A04-C05",
+                "week": 13,
+                "device": "desktop",
+                "rule": "creative_fatigue"
+              },
+              "metric": "signals",
+              "value": {
+                "frequency": 4.95,
+                "asset_coverage": 0.49,
+                "ctr_ratio": 0.6889489640595685
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A04-C05",
+                "week": 13,
+                "device": "mobile",
+                "rule": "creative_fatigue"
+              },
+              "metric": "signals",
+              "value": {
+                "frequency": 4.96,
+                "asset_coverage": 0.49,
+                "ctr_ratio": 0.7667033437468276
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A04-C05",
+                "week": 12,
+                "device": "desktop",
+                "rule": "creative_fatigue"
+              },
+              "metric": "signals",
+              "value": {
+                "frequency": 5.12,
+                "asset_coverage": 0.49,
+                "ctr_ratio": 0.6583792605201721
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A04-C05",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 1947.3872727272728,
+                "recent_cvr": 0.005515609173962314,
+                "reference_cvr": 0.006948347212997497,
+                "trend_ratios": {
+                  "cpa": 1.2252289318569438,
+                  "net_roas": 0.8161740014451101,
+                  "cvr": 0.7938016056026791,
+                  "cpc": 0.9725886933388975,
+                  "outcomes": 0.8425245098039216,
+                  "new_customers": 0.8425245098039216
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "data/campaign_week_device.csv",
+              "selector": {
+                "campaign_ids": [
+                  "A04-C05"
+                ],
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "computed_repair_kpi",
+              "value": {
+                "metric": "ctr",
+                "current": 0.006551039831481058,
+                "target": 0.007533695806203216,
+                "direction": "at_least",
+                "unit": "fraction"
+              }
+            }
+          ],
+          "expected_outcome": {
+            "metric": "Creative fatigue",
+            "criterion": "CTR improves \u226515% relative; frequency falls or stabilises and downstream CAC is protected.",
+            "numeric_acceptance_target": {
+              "metric": "ctr",
+              "current": 0.006551039831481058,
+              "target": 0.007533695806203216,
+              "direction": "at_least",
+              "unit": "fraction"
+            },
+            "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+            "forecast": null,
+            "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+            "experiment_id": null,
+            "experiment_link_status": "Separate diagnostic or proposed test required"
+          },
+          "owner": "Product / trial activation lead",
+          "due_day": 30,
+          "dependencies": [],
+          "campaign_ids": [
+            "A04-C05"
+          ],
+          "affected_products": [
+            "YouTube"
+          ],
+          "product_fit": "Video campaigns for reach, views and awareness on YouTube and eligible video partners; use goal-appropriate formats.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/6340491",
+            "https://support.google.com/google-ads/answer/16104408"
+          ],
+          "product_risks": "Creative fatigue, view-through attribution, insufficient lift study eligibility; overlapping PMax/Demand Gen video exposure.",
+          "product_blockers": [
+            "creative repair required"
+          ],
+          "product_measurement": "Reach/frequency, video engagement, planned lift study if eligible; monitor downstream verified CAC without treating views as sales.",
+          "product_stage": "Awareness / consideration",
+          "ranking": {
+            "score": 22.3267,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 6.91172038798864,
+            "cvr_sensitivity_points": 1.4150214592274677,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 1071063.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 342888.0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 9,
+          "account_rank": 3
+        }
+      ],
+      "products": [
+        {
+          "recommendation_id": "A04-ADOPTION-M",
+          "account_id": "A04",
+          "title": "Improve adoption depth: Demand Gen",
+          "tier": 2,
+          "kind": "PRODUCT_DISCOVERY",
+          "product": "Demand Gen",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Trial-to-paid funnel deterioration affects this product.",
+          "root_cause_hypothesis": null,
+          "action": "Diagnose trial activation and payment friction before expanding acquisition. Discovery/implementation planning only; do not activate media.",
+          "evidence": [
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A04",
+                "product": "Demand Gen"
+              },
+              "metric": "decision_state",
+              "value": "FIX_FIRST"
+            },
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A04",
+                "product": "Demand Gen"
+              },
+              "metric": "product_evidence",
+              "value": {
+                "period": "weeks 10\u201313",
+                "campaign_ids": [
+                  "A04-C04"
+                ],
+                "campaigns_active": true,
+                "product_metrics": {
+                  "spend": 983083.0,
+                  "outcomes": 569.0,
+                  "new_customers": 569.0,
+                  "cpa": 1727.738137082601,
+                  "cac": 1727.738137082601,
+                  "net_roas": 1.3890993944560124,
+                  "contribution_after_ads": 54773.0,
+                  "lost_budget_share": null,
+                  "tracking_gap": 0.0
+                },
+                "product_issue_instances": {
+                  "trial_conversion": 8
+                },
+                "account_issue_instances": {
+                  "trial_conversion": 46,
+                  "creative_fatigue": 8
+                },
+                "account_cac": 1534.7966325519974,
+                "account_new_share": 1.0,
+                "account_net_roas": 1.563725088456428,
+                "target_cac": 2400.0,
+                "target_cpa": 2400.0,
+                "target_net_roas": 1.2
+              }
+            },
+            {
+              "file": "results/account_growth.json",
+              "selector": "A04-M",
+              "metric": "pipeline_stage",
+              "value": "BLOCKED"
+            }
+          ],
+          "expected_outcome": {
+            "metric": [
+              "new-customer CAC",
+              "verified qualified outcomes",
+              "incremental conversions if tested",
+              "creative engagement"
+            ],
+            "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+            "baseline": {
+              "spend": 983083.0,
+              "outcomes": 569.0,
+              "new_customers": 569.0,
+              "cpa": 1727.738137082601,
+              "cac": 1727.738137082601,
+              "net_roas": 1.3890993944560124,
+              "contribution_after_ads": 54773.0,
+              "lost_budget_share": null,
+              "tracking_gap": 0.0
+            },
+            "forecast": null
+          },
+          "owner": "CEO",
+          "due_day": 45,
+          "dependencies": [
+            "A04-BUDGET-DECISION",
+            "A04-CREATIVE-FATIGUE",
+            "A04-TRIAL-CONVERSION"
+          ],
+          "campaign_ids": [
+            "A04-C04"
+          ],
+          "affected_products": [
+            "Demand Gen"
+          ],
+          "product_fit": "Visual campaigns on eligible YouTube, Discover, Gmail and Google Display Network surfaces; Maps availability may vary.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/13695777",
+            "https://support.google.com/google-ads/answer/17051545"
+          ],
+          "product_risks": "Inventory overlap with PMax, video and legacy Display; audience eligibility and creative variation; no universal channel availability.",
+          "product_blockers": [
+            "trial funnel repair required"
+          ],
+          "product_measurement": "Channel controls where available, creative and audience tests, downstream verified customer economics, lift study when eligible.",
+          "product_stage": "Consideration / prospecting / action",
+          "ranking": {
+            "score": 20.344,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 6.343973056846362,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 983083.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 15,
+          "account_rank": 4
+        },
+        {
+          "recommendation_id": "A04-ADOPTION-X",
+          "account_id": "A04",
+          "title": "Evaluate GA4 / conversion measurement",
+          "tier": 2,
+          "kind": "PRODUCT_DISCOVERY",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "DISCOVERY",
+          "commercial_problem": "Ledger baseline exists; actual tag configuration, conversion definitions and consent are unverified.",
+          "root_cause_hypothesis": null,
+          "action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion. Discovery/implementation planning only; do not activate media.",
+          "evidence": [
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A04",
+                "product": "GA4 / conversion measurement"
+              },
+              "metric": "decision_state",
+              "value": "DISCOVERY"
+            },
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A04",
+                "product": "GA4 / conversion measurement"
+              },
+              "metric": "product_evidence",
+              "value": {
+                "period": "weeks 10\u201313",
+                "campaign_ids": [],
+                "campaigns_active": false,
+                "product_metrics": null,
+                "product_issue_instances": {},
+                "account_issue_instances": {
+                  "trial_conversion": 46,
+                  "creative_fatigue": 8
+                },
+                "account_cac": 1534.7966325519974,
+                "account_new_share": 1.0,
+                "account_net_roas": 1.563725088456428,
+                "target_cac": 2400.0,
+                "target_cpa": 2400.0,
+                "target_net_roas": 1.2
+              }
+            },
+            {
+              "file": "results/account_growth.json",
+              "selector": "A04-X",
+              "metric": "pipeline_stage",
+              "value": "DISCOVERY"
+            }
+          ],
+          "expected_outcome": {
+            "metric": [
+              "matched conversion gap",
+              "event completeness",
+              "value reconciliation",
+              "deduplicated business outcomes"
+            ],
+            "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+            "baseline": null,
+            "forecast": null
+          },
+          "owner": "YouTube, Demand Gen and measurement specialists",
+          "due_day": 60,
+          "dependencies": [
+            "A04-BUDGET-DECISION",
+            "A04-CREATIVE-FATIGUE",
+            "A04-TRIAL-CONVERSION"
+          ],
+          "campaign_ids": [],
+          "affected_products": [],
+          "product_fit": "Capture meaningful events and key events; create suitable Google Ads conversions, link accounts and reconcile against source-of-truth ledger.",
+          "product_sources": [
+            "https://support.google.com/analytics/answer/9267568",
+            "https://support.google.com/analytics/answer/10632359",
+            "https://support.google.com/google-ads/answer/15713840"
+          ],
+          "product_risks": "Double-counting primary conversions, different attribution models/window timing, incomplete imports; no causal inference from attribution.",
+          "product_blockers": [],
+          "product_measurement": "Event taxonomy, currency/value, deduplication, consent, attribution windows and CRM reconciliation. Enhanced conversions for leads where eligible; check current Data Manager path.",
+          "product_stage": "Measurement foundation",
+          "ranking": {
+            "score": 14.0,
+            "health_risk_points": 14.0,
+            "spend_exposure_points": 0.0,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 19,
+          "account_rank": 5
+        }
+      ],
+      "experiments": [
+        {
+          "experiment_id": "A04-R",
+          "account_id": "A04",
+          "type": "repair experiment",
+          "title": "Trial activation A/B test",
+          "hypothesis": "Treatment improves First paid subscription per assigned trial user by at least 15% relative without harming commercial guardrails.",
+          "randomization": "Eligible trial users randomized once, before onboarding treatment; retain all assigned users",
+          "control": "Current trial onboarding",
+          "treatment": "Revised course onboarding sequence and reminders",
+          "primary": "First paid subscription per assigned trial user",
+          "guardrails": "Guardrail refund/churn, consent and contribution after onboarding cost",
+          "control_rate_proxy": 0.09339829175788597,
+          "relative_mde": 0.15,
+          "absolute_mde": 0.014009743763682886,
+          "alpha": 0.0125,
+          "power": 0.8,
+          "independent_unit_n_per_arm": 10262,
+          "illustrative_independent_unit_reference_n_per_arm": 10262,
+          "required_eligible_units_per_week_if_4_weeks": 5131,
+          "sample_status": "Planning proxy, not confirmed eligible user volume",
+          "cluster_design_sensitivity": null,
+          "statistical_analysis": "ITT two-sided difference in proportions; Newcombe CI; SRM QA; adjusted alpha; Welch interval for unit-level profit",
+          "prelaunch": "Consent, assignment audit, outcome deduplication, approved scope, baseline eligible-user rate and volume, no overlapping test",
+          "planned_enrolment_weeks": 4,
+          "conversion_lag_days": 28,
+          "status": "PROPOSED_NOT_EXECUTED",
+          "source": "https://support.google.com/google-ads/answer/16856494"
+        },
+        {
+          "experiment_id": "A04-L",
+          "account_id": "A04",
+          "type": "incrementality / holdout",
+          "title": "Incremental new customer lift from candidate media",
+          "hypothesis": "Ad eligibility produces a positive incremental new-customer effect and contribution after incremental media cost; 20% relative MDE for planning.",
+          "randomization": "Eligible user-based randomized holdout if platform/account eligibility verified; otherwise prepowered matched geo cluster design, no user-level inference",
+          "control": "Not eligible for candidate media exposure; other media and promotions held constant",
+          "treatment": "Eligible for candidate media; exposure not guaranteed; analyse randomized assignment",
+          "primary": "Verified first-time completed business outcome per assigned eligible unit",
+          "guardrails": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+          "control_rate_proxy": 0.010877371906287257,
+          "relative_mde": 0.2,
+          "absolute_mde": 0.002175474381257451,
+          "alpha": 0.05,
+          "power": 0.8,
+          "independent_unit_n_per_arm": 39211,
+          "illustrative_independent_unit_reference_n_per_arm": 39211,
+          "required_eligible_units_per_week_if_4_weeks": 19606,
+          "sample_status": "Click-derived proxy only; holdout population may have very different rate. Separate prospective protocol; correct multiplicity if joint tests.",
+          "statistical_analysis": "ITT user-level lift if randomized users, otherwise cluster randomization or matched-geo analysis; no causal claim from attribution",
+          "prelaunch": "Verify Conversion Lift availability with Google account team; power with eligible unit count, approve study, no parallel overlap, verify assignment and conversion lag",
+          "planned_enrolment_weeks": 4,
+          "conversion_lag_days": 28,
+          "status": "PROPOSED_NOT_EXECUTED",
+          "source": "https://support.google.com/google-ads/answer/12005564"
+        }
+      ],
+      "stakeholders": {
+        "sponsor": "CEO",
+        "economic_buyer": "Finance lead",
+        "operator": "Product / trial activation lead",
+        "specialist": "YouTube, Demand Gen and measurement specialists",
+        "agency": "Creative production partner (role to confirm)",
+        "repair": "Trial-to-paid activation and creative fatigue review",
+        "measure": "Trial-to-paid +15% relative; refund/churn stable; CAC \u2264 target",
+        "discovery": "Where do trials fail to activate or renew? What is acceptable subscription payback?",
+        "objection": "More video reach should fix low paid subscriptions.",
+        "response": "Separate brand reach from paid conversion. Fix activation and rotate creative within current media before requesting experimental spend.",
+        "media": "Demand Gen",
+        "cross_sell": "GA4 / conversion measurement",
+        "cadence": [
+          {
+            "role": "Product / trial activation lead",
+            "meeting": "Weekly operational WBR",
+            "ask": "Trial-to-paid +15% relative; refund/churn stable; CAC \u2264 target"
+          },
+          {
+            "role": "CEO",
+            "meeting": "Monthly business review",
+            "ask": "agree growth hypotheses and cross-functional priorities"
+          },
+          {
+            "role": "Finance lead",
+            "meeting": "Quarterly executive review",
+            "ask": "approve economics and scope; no automatic expansion"
+          },
+          {
+            "role": "YouTube, Demand Gen and measurement specialists",
+            "meeting": "Biweekly specialist working session",
+            "ask": "evidence and implementation gates"
+          }
+        ]
+      },
+      "roadmap": [
+        {
+          "window": "Days 1\u201330",
+          "owner": "Product / trial activation lead",
+          "deliverable": "Trial-to-paid activation and creative fatigue review",
+          "success": "Trial-to-paid +15% relative; refund/churn stable; CAC \u2264 target",
+          "gate": "Baseline evidence agreed; no scale"
+        },
+        {
+          "window": "Days 31\u201360",
+          "owner": "CEO",
+          "deliverable": "Run proposed controlled repair pilot / product discovery if approved",
+          "success": "Validate primary outcome and guardrails after lag",
+          "gate": "Pilot design, consent, economics, client approval"
+        },
+        {
+          "window": "Days 61\u201390",
+          "owner": "Finance lead",
+          "deliverable": "Executive review: retain, reduce, reallocate or defer; qualify expansion only if evidence supports",
+          "success": "Positive conservative incremental contribution; CPA/CAC/ROAS within thresholds; target gaps reviewed",
+          "gate": "Experimental and finance approval; no actual spend authorization"
+        }
+      ],
+      "pipeline": [
+        {
+          "opportunity_id": "A04-R",
+          "account_id": "A04",
+          "title": "Trial-to-paid activation and creative fatigue review",
+          "type": "retention / repair",
+          "product": "Demand Gen",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Product / trial activation lead",
+          "next_action": "Trial-to-paid activation and creative fatigue review",
+          "required_gate": "Confirm baseline and agree test scope",
+          "expected_decision_day": 30,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "illustrative_same_spend_attributed_revenue_change_inr": 5141769.192055363,
+          "illustrative_same_spend_incremental_contribution_change_inr": 1495286.1254957942,
+          "assumed_remediation_cost_inr": 875000,
+          "conservative_post_repair_incremental_contribution_inr": -7162663.188525452,
+          "note": "Counterfactual full-repair bundle, not standalone impact of this action; avoid double count."
+        },
+        {
+          "opportunity_id": "A04-M",
+          "account_id": "A04",
+          "title": "Improve adoption depth: Demand Gen",
+          "type": "upsell / existing product",
+          "product": "Demand Gen",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CEO",
+          "next_action": "Diagnose trial activation and payment friction before expanding acquisition.",
+          "required_gate": "Repair and conservative marginal economics",
+          "expected_decision_day": 45,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A04-X",
+          "account_id": "A04",
+          "title": "Evaluate GA4 / conversion measurement",
+          "type": "cross-sell / adoption",
+          "product": "GA4 / conversion measurement",
+          "product_readiness": "DISCOVERY",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "YouTube, Demand Gen and measurement specialists",
+          "next_action": "Reconcile final events, value, event IDs, CRM import and conversion windows; validate test events and resolve duplicates. For offline leads confirm Data Manager ingestion.",
+          "required_gate": "Fit, measurement and eligibility; no media assumption",
+          "expected_decision_day": 60,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A04-E",
+          "account_id": "A04",
+          "title": "Conditional account expansion",
+          "type": "incremental media",
+          "product": "Demand Gen",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "Finance lead",
+          "next_action": "Revisit budget only after experiment and CFO review",
+          "required_gate": "Strict growth feasibility, downside margin, signed client approval",
+          "expected_decision_day": 90,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "strict_feasible_hypothetical_incremental_media_inr": 0,
+          "unqualified_target_gap_inr": 1903538.0,
+          "note": "Target gap is not opportunity value; excluded from weighted pipeline"
+        }
+      ],
+      "incremental_media_requested_inr": 0,
+      "spend_authorized": false,
+      "forecast_note": "Unverified allocation scenarios, not recommended or committed spend. Other revenue extrapolated from recent four weeks. Causal incrementality unknown."
+    },
+    {
+      "account_id": "A02",
+      "name": "ModeLane (fictional)",
+      "vertical": "Fashion marketplace",
+      "objective": "Grow new buyers and profitable category demand",
+      "historical_period": {
+        "start": "2026-09-28",
+        "end": "2026-12-27"
+      },
+      "forecast_period": "Illustrative next 13-week quarter (Q1 2027 planning)",
+      "priority": 4,
+      "health": {
+        "score": 80,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 641.608082391134,
+        "recent_cpa": 374.3132836990596,
+        "recent_net_roas": 2.2708251003012307,
+        "recent_new_weekly": 4466.5,
+        "reference_new_weekly": 4805.6
+      },
+      "objective_scorecard": {
+        "ads_spend_inr": {
+          "label": "Media spend",
+          "historical": 37394979.0,
+          "forecast": 37146967.0,
+          "target": 41882376.0,
+          "gap": -4735409.0,
+          "attainment": 0.8869355215186454
+        },
+        "total_business_net_revenue_inr": {
+          "label": "Business net revenue",
+          "historical": 143737879.0,
+          "forecast": 138564394.93130726,
+          "target": 160986424.0,
+          "gap": -22422029.068692744,
+          "attainment": 0.8607209942827679
+        },
+        "new_customers": {
+          "label": "New customers",
+          "historical": 60595.0,
+          "forecast": 58127.69258005626,
+          "target": 69684.0,
+          "gap": -11556.30741994374,
+          "attainment": 0.8341612505030748
+        }
+      },
+      "historical_metrics": {
+        "impressions": 75077782.0,
+        "clicks": 2165412.0,
+        "ctr": 0.028842247896987687,
+        "cpc": 17.26922128444841,
+        "outcomes": 105099.0,
+        "cvr": 0.04853533646252999,
+        "cpa": 355.80718180001713,
+        "cac": 617.1297796847924,
+        "net_roas": 2.3889343539944226,
+        "net_revenue": 89334150.0,
+        "new_customers": 60595.0,
+        "contribution_after_ads": 26925609.0
+      },
+      "recent_metrics": {
+        "score": 80,
+        "band": "WATCH",
+        "components": [
+          {
+            "indicator": "CAC within target",
+            "weight": 20,
+            "passed": true
+          },
+          {
+            "indicator": "CPA within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Net ROAS within target",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "New acquisition stable vs reference",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "No detected recent tracking discrepancy",
+            "weight": 15,
+            "passed": true
+          },
+          {
+            "indicator": "Downside hypothetical incremental contribution nonnegative",
+            "weight": 20,
+            "passed": false
+          }
+        ],
+        "relationship_health": "UNASSESSED",
+        "renewal_contract": "UNVERIFIED; Google Ads spend is not assumed contractual",
+        "retention_risk": "ELEVATED",
+        "recent_cac": 641.608082391134,
+        "recent_cpa": 374.3132836990596,
+        "recent_net_roas": 2.2708251003012307,
+        "recent_new_weekly": 4466.5,
+        "reference_new_weekly": 4805.6
+      },
+      "target_efficiency": {
+        "target_cpa": 550.0,
+        "target_cac": 850.0,
+        "target_net_roas": 1.45
+      },
+      "scenarios": {
+        "downside": {
+          "spend": 33560045.0,
+          "remediation_cost": 0,
+          "outcomes": 79569.29107254502,
+          "new_customers": 46265.15097320891,
+          "attributed_net_revenue": 67633897.41166326,
+          "attributed_gross_value": 270535589.64665306,
+          "attributed_contribution": 15136361.13639755,
+          "hypothetical_incremental_outcomes": 37157.93992551837,
+          "hypothetical_incremental_new_customers": 23743.741357333467,
+          "hypothetical_incremental_revenue": 31584248.93669061,
+          "hypothetical_incremental_contribution": -10819385.765582763,
+          "cpa": 421.77132091578636,
+          "cac": 725.3849667416811,
+          "net_roas": 2.015310093048542,
+          "gross_roas": 8.061240372194169,
+          "hypothetical_incremental_roas": 0.9411265371274267,
+          "attributed_contribution_margin": 0.22379844598142778,
+          "hypothetical_incremental_contribution_margin": -0.34255637318683113,
+          "other_net_revenue_assumption": 48702083.625,
+          "total_business_net_revenue": 116335981.03666326,
+          "allocation": {
+            "A02-C01": 4935586,
+            "A02-C02": 6879024,
+            "A02-C03": 8488687,
+            "A02-C04": 8601393,
+            "A02-C05": 3377608,
+            "A02-C06": 1277747.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": false
+        },
+        "base": {
+          "spend": 37146967.0,
+          "remediation_cost": 0,
+          "outcomes": 99354.08080153794,
+          "new_customers": 58127.69258005626,
+          "attributed_net_revenue": 84450968.68130726,
+          "attributed_gross_value": 337803874.725229,
+          "attributed_contribution": 23657730.45054122,
+          "hypothetical_incremental_outcomes": 58216.16425236023,
+          "hypothetical_incremental_new_customers": 37358.908210392816,
+          "hypothetical_incremental_revenue": 49483739.61450619,
+          "hypothetical_incremental_contribution": -1518674.4775555423,
+          "cpa": 373.8846628172417,
+          "cac": 639.0580006051231,
+          "net_roas": 2.273428371185924,
+          "gross_roas": 9.093713484743695,
+          "hypothetical_incremental_roas": 1.3321071304288772,
+          "attributed_contribution_margin": 0.2801356908032451,
+          "hypothetical_incremental_contribution_margin": -0.030690374037744345,
+          "other_net_revenue_assumption": 54113426.25,
+          "total_business_net_revenue": 138564394.93130726,
+          "allocation": {
+            "A02-C01": 5483985.0,
+            "A02-C02": 7643360.0,
+            "A02-C03": 9431874,
+            "A02-C04": 9557103,
+            "A02-C05": 3752898,
+            "A02-C06": 1277747.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": false
+        },
+        "upside": {
+          "spend": 37394979.0,
+          "remediation_cost": 0,
+          "outcomes": 114691.06379946086,
+          "new_customers": 67172.29519162711,
+          "attributed_net_revenue": 97487404.22954172,
+          "attributed_gross_value": 389949616.9181669,
+          "attributed_contribution": 32795952.045270033,
+          "hypothetical_incremental_outcomes": 77318.18407541247,
+          "hypothetical_incremental_new_customers": 49652.539005218794,
+          "hypothetical_incremental_revenue": 65720456.4641006,
+          "hypothetical_incremental_contribution": 9923749.65415243,
+          "cpa": 326.04963073135076,
+          "cac": 556.7024156807613,
+          "net_roas": 2.606965074897935,
+          "gross_roas": 10.42786029959174,
+          "hypothetical_incremental_roas": 1.7574673986071927,
+          "attributed_contribution_margin": 0.3364121991395873,
+          "hypothetical_incremental_contribution_margin": 0.15099940243983573,
+          "other_net_revenue_assumption": 59524768.87500001,
+          "total_business_net_revenue": 157012173.10454172,
+          "allocation": {
+            "A02-C01": 5483985.0,
+            "A02-C02": 7643360.0,
+            "A02-C03": 9462074.0,
+            "A02-C04": 9711404.0,
+            "A02-C05": 3816409.0,
+            "A02-C06": 1277747.0
+          },
+          "spend_authorized": false,
+          "guardrail_pass": true
+        }
+      },
+      "budget_ceiling": 44873975.0,
+      "strict_growth_status": "INFEASIBLE",
+      "decision": "HOLD_INCREMENTAL_MEDIA",
+      "break_even_incremental_share": 0.5813842839869561,
+      "repairs": [
+        {
+          "recommendation_id": "A02-FEED-QUALITY",
+          "account_id": "A02",
+          "title": "Poor product-feed quality",
+          "tier": 1,
+          "kind": "REPAIR",
+          "product": "Shopping",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Reduced product eligibility may lower coverage and purchase volume.",
+          "root_cause_hypothesis": "Reduced product eligibility may lower coverage and purchase volume.",
+          "action": "Fix rejected items and refresh feed; confirm eligible products before raising Shopping budget. Confirm the symptom before testing; preserve existing spend controls.",
+          "evidence": [
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "account": "A02",
+                "rule": "feed_quality",
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "flag_count",
+              "value": 8
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A02-C03",
+                "week": 13,
+                "device": "desktop",
+                "rule": "feed_quality"
+              },
+              "metric": "signals",
+              "value": {
+                "approval": 0.808
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A02-C03",
+                "week": 13,
+                "device": "mobile",
+                "rule": "feed_quality"
+              },
+              "metric": "signals",
+              "value": {
+                "approval": 0.709
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A02-C03",
+                "week": 12,
+                "device": "desktop",
+                "rule": "feed_quality"
+              },
+              "metric": "signals",
+              "value": {
+                "approval": 0.728
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A02-C03",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 492.8026829682459,
+                "recent_cvr": 0.03543790393433547,
+                "reference_cvr": 0.047143957989926155,
+                "trend_ratios": {
+                  "cpa": 1.2652834006233589,
+                  "net_roas": 0.7903367731745604,
+                  "cvr": 0.7516955606889845,
+                  "cpc": 0.9511079152620406,
+                  "outcomes": 0.7968445550985062,
+                  "new_customers": 0.798264475502995
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "data/campaign_week_device.csv",
+              "selector": {
+                "campaign_ids": [
+                  "A02-C03"
+                ],
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "computed_repair_kpi",
+              "value": {
+                "metric": "Mean row feed approval (unweighted; item counts unavailable)",
+                "current": 0.744,
+                "target": 0.95,
+                "direction": "at_least",
+                "unit": "fraction"
+              }
+            }
+          ],
+          "expected_outcome": {
+            "metric": "Poor product-feed quality",
+            "criterion": "Approval rate \u226595% and conversion rate recovers without breaching CPA target.",
+            "numeric_acceptance_target": {
+              "metric": "Mean row feed approval (unweighted; item counts unavailable)",
+              "current": 0.744,
+              "target": 0.95,
+              "direction": "at_least",
+              "unit": "fraction"
+            },
+            "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+            "forecast": null,
+            "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+            "experiment_id": "A02-R",
+            "experiment_link_status": "Linked proposal only; not executed"
+          },
+          "owner": "Growth lead / catalog lead",
+          "due_day": 30,
+          "dependencies": [],
+          "campaign_ids": [
+            "A02-C03"
+          ],
+          "affected_products": [
+            "Shopping"
+          ],
+          "product_fit": "Product-led ads from Merchant Center catalog; compare Standard Shopping versus feed-backed PMax.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/2454022"
+          ],
+          "product_risks": "Disapprovals, inaccurate price/availability, overlapping PMax inventory, GMV mistaken for net revenue.",
+          "product_blockers": [
+            "feed repair required"
+          ],
+          "product_measurement": "Item-level eligibility and purchase value; reconcile retailer net revenue, returns and marketplace commission.",
+          "product_stage": "Product discovery / conversion",
+          "ranking": {
+            "score": 17.5008,
+            "health_risk_points": 8.0,
+            "spend_exposure_points": 7.595191298590157,
+            "cvr_sensitivity_points": 1.9056524294670847,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 2902115.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 1653496.5,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 10,
+          "account_rank": 2
+        },
+        {
+          "recommendation_id": "A02-BRAND-COST",
+          "account_id": "A02",
+          "title": "Rising CPA / keyword cost pressure",
+          "tier": 1,
+          "kind": "REPAIR",
+          "product": "Search",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+          "root_cause_hypothesis": "Branded auction cost pressure or saturation; CPC alone cannot establish competitive cause.",
+          "action": "Review search terms and brand/nonbrand segmentation; test bid limits or reallocation. Confirm the symptom before testing; preserve existing spend controls.",
+          "evidence": [
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "account": "A02",
+                "rule": "brand_cost",
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "flag_count",
+              "value": 7
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A02-C01",
+                "week": 13,
+                "device": "desktop",
+                "rule": "brand_cost"
+              },
+              "metric": "signals",
+              "value": {
+                "cpc_ratio": 1.2308216509997585
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A02-C01",
+                "week": 13,
+                "device": "mobile",
+                "rule": "brand_cost"
+              },
+              "metric": "signals",
+              "value": {
+                "cpc_ratio": 1.2400682280150557
+              }
+            },
+            {
+              "file": "results/row_findings.json",
+              "selector": {
+                "campaign": "A02-C01",
+                "week": 12,
+                "device": "desktop",
+                "rule": "brand_cost"
+              },
+              "metric": "signals",
+              "value": {
+                "cpc_ratio": 1.152159233192641
+              }
+            },
+            {
+              "file": "results/campaign_review.json",
+              "selector": "A02-C01",
+              "metric": "recent_and_reference_metrics",
+              "value": {
+                "recent_cpa": 218.56769290222852,
+                "recent_cvr": 0.08536960872720875,
+                "reference_cvr": 0.08565476444406524,
+                "trend_ratios": {
+                  "cpa": 1.2278534179636418,
+                  "net_roas": 0.8144294631345084,
+                  "cvr": 0.9966708715071805,
+                  "cpc": 1.2237657361648928,
+                  "outcomes": 0.8054909936083672,
+                  "new_customers": 0.8275889708239821
+                },
+                "trend_alerts": [
+                  "rising_cpa",
+                  "declining_roas",
+                  "falling_volume",
+                  "declining_acquisition"
+                ]
+              }
+            },
+            {
+              "file": "data/campaign_week_device.csv",
+              "selector": {
+                "campaign_ids": [
+                  "A02-C01"
+                ],
+                "weeks": [
+                  10,
+                  13
+                ]
+              },
+              "metric": "computed_repair_kpi",
+              "value": {
+                "metric": "CPC",
+                "current": 18.65903842347197,
+                "target": 16.79313458112477,
+                "direction": "at_most",
+                "unit": "INR"
+              }
+            }
+          ],
+          "expected_outcome": {
+            "metric": "Rising CPA / keyword cost pressure",
+            "criterion": "CPC \u226510% lower with net revenue and new-customer volume protected.",
+            "numeric_acceptance_target": {
+              "metric": "CPC",
+              "current": 18.65903842347197,
+              "target": 16.79313458112477,
+              "direction": "at_most",
+              "unit": "INR"
+            },
+            "baseline": "See evidence: recent scoped KPI, weeks 10\u201313 vs reference 1\u20135",
+            "forecast": null,
+            "approval": "Client operational owner + measurement specialist; no scale until profit and test evidence",
+            "experiment_id": null,
+            "experiment_link_status": "Separate diagnostic or proposed test required"
+          },
+          "owner": "Growth lead / catalog lead",
+          "due_day": 30,
+          "dependencies": [],
+          "campaign_ids": [
+            "A02-C01"
+          ],
+          "affected_products": [
+            "Search"
+          ],
+          "product_fit": "Reach users actively looking for a product or service; separate brand and nonbrand intent.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/9510373",
+            "https://support.google.com/google-ads/answer/2497703"
+          ],
+          "product_risks": "Branded attribution may capture existing demand; broad targeting needs query review and reliable bidding signals.",
+          "product_blockers": [
+            "brand efficiency review required"
+          ],
+          "product_measurement": "Google Ads final conversion with value; match CRM and GA4; segment brand/nonbrand and search terms.",
+          "product_stage": "Demand capture / conversion",
+          "ranking": {
+            "score": 12.466,
+            "health_risk_points": 8.0,
+            "spend_exposure_points": 4.440579535670075,
+            "cvr_sensitivity_points": 0.025401645768025078,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 1696741.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 22040.5,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 11,
+          "account_rank": 3
+        }
+      ],
+      "products": [
+        {
+          "recommendation_id": "A02-ADOPTION-M",
+          "account_id": "A02",
+          "title": "Improve adoption depth: Shopping",
+          "tier": 2,
+          "kind": "PRODUCT_DISCOVERY",
+          "product": "Shopping",
+          "product_readiness": "FIX_FIRST",
+          "commercial_problem": "Feed degradation is detected in recent Shopping observations.",
+          "root_cause_hypothesis": null,
+          "action": "Resolve item disapprovals and verify catalog/feed eligibility; recheck CPA and net ROAS before expansion. Discovery/implementation planning only; do not activate media.",
+          "evidence": [
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A02",
+                "product": "Shopping"
+              },
+              "metric": "decision_state",
+              "value": "FIX_FIRST"
+            },
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A02",
+                "product": "Shopping"
+              },
+              "metric": "product_evidence",
+              "value": {
+                "period": "weeks 10\u201313",
+                "campaign_ids": [
+                  "A02-C03"
+                ],
+                "campaigns_active": true,
+                "product_metrics": {
+                  "spend": 2902115.0,
+                  "outcomes": 5889.0,
+                  "new_customers": 4158.0,
+                  "cpa": 492.8026829682459,
+                  "cac": 697.9593554593555,
+                  "net_roas": 1.7248282717948806,
+                  "contribution_after_ads": 701953.0,
+                  "lost_budget_share": 0.1444788449901863,
+                  "tracking_gap": 0.0
+                },
+                "product_issue_instances": {
+                  "feed_quality": 8
+                },
+                "account_issue_instances": {
+                  "brand_cost": 7,
+                  "feed_quality": 8
+                },
+                "account_cac": 641.608082391134,
+                "account_new_share": 0.5833986415882968,
+                "account_net_roas": 2.2708251003012307,
+                "target_cac": 850.0,
+                "target_cpa": 550.0,
+                "target_net_roas": 1.45
+              }
+            },
+            {
+              "file": "results/account_growth.json",
+              "selector": "A02-M",
+              "metric": "pipeline_stage",
+              "value": "BLOCKED"
+            }
+          ],
+          "expected_outcome": {
+            "metric": [
+              "feed approval",
+              "net ROAS",
+              "verified CPA",
+              "new customer share"
+            ],
+            "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+            "baseline": {
+              "spend": 2902115.0,
+              "outcomes": 5889.0,
+              "new_customers": 4158.0,
+              "cpa": 492.8026829682459,
+              "cac": 697.9593554593555,
+              "net_roas": 1.7248282717948806,
+              "contribution_after_ads": 701953.0,
+              "lost_budget_share": 0.1444788449901863,
+              "tracking_gap": 0.0
+            },
+            "forecast": null
+          },
+          "owner": "CEO",
+          "due_day": 45,
+          "dependencies": [
+            "A02-BUDGET-DECISION",
+            "A02-FEED-QUALITY",
+            "A02-BRAND-COST"
+          ],
+          "campaign_ids": [
+            "A02-C03"
+          ],
+          "affected_products": [
+            "Shopping"
+          ],
+          "product_fit": "Product-led ads from Merchant Center catalog; compare Standard Shopping versus feed-backed PMax.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/2454022"
+          ],
+          "product_risks": "Disapprovals, inaccurate price/availability, overlapping PMax inventory, GMV mistaken for net revenue.",
+          "product_blockers": [
+            "feed repair required"
+          ],
+          "product_measurement": "Item-level eligibility and purchase value; reconcile retailer net revenue, returns and marketplace commission.",
+          "product_stage": "Product discovery / conversion",
+          "ranking": {
+            "score": 15.5952,
+            "health_risk_points": 8.0,
+            "spend_exposure_points": 7.595191298590157,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 2902115.0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 16,
+          "account_rank": 4
+        },
+        {
+          "recommendation_id": "A02-ADOPTION-X",
+          "account_id": "A02",
+          "title": "Evaluate YouTube",
+          "tier": 2,
+          "kind": "PRODUCT_DISCOVERY",
+          "product": "YouTube",
+          "product_readiness": "DISCOVERY",
+          "commercial_problem": "Potential demand-creation use case, but no observed baseline for this product.",
+          "root_cause_hypothesis": null,
+          "action": "Establish creative inventory and an objective-specific measurement/holdout plan before considering a test. Discovery/implementation planning only; do not activate media.",
+          "evidence": [
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A02",
+                "product": "YouTube"
+              },
+              "metric": "decision_state",
+              "value": "DISCOVERY"
+            },
+            {
+              "file": "results/product_decisions.json",
+              "selector": {
+                "account": "A02",
+                "product": "YouTube"
+              },
+              "metric": "product_evidence",
+              "value": {
+                "period": "weeks 10\u201313",
+                "campaign_ids": [],
+                "campaigns_active": false,
+                "product_metrics": null,
+                "product_issue_instances": {},
+                "account_issue_instances": {
+                  "brand_cost": 7,
+                  "feed_quality": 8
+                },
+                "account_cac": 641.608082391134,
+                "account_new_share": 0.5833986415882968,
+                "account_net_roas": 2.2708251003012307,
+                "target_cac": 850.0,
+                "target_cpa": 550.0,
+                "target_net_roas": 1.45
+              }
+            },
+            {
+              "file": "results/account_growth.json",
+              "selector": "A02-X",
+              "metric": "pipeline_stage",
+              "value": "DISCOVERY"
+            }
+          ],
+          "expected_outcome": {
+            "metric": [
+              "qualified reach",
+              "frequency",
+              "view rate",
+              "brand/search lift if eligible",
+              "incremental conversions if tested"
+            ],
+            "criterion": "Verify product fit, eligibility, conversion setup, proposed test design and approval; improvement not promised",
+            "baseline": null,
+            "forecast": null
+          },
+          "owner": "Merchant Center and Search specialists",
+          "due_day": 60,
+          "dependencies": [
+            "A02-BUDGET-DECISION",
+            "A02-FEED-QUALITY",
+            "A02-BRAND-COST"
+          ],
+          "campaign_ids": [],
+          "affected_products": [],
+          "product_fit": "Video campaigns for reach, views and awareness on YouTube and eligible video partners; use goal-appropriate formats.",
+          "product_sources": [
+            "https://support.google.com/google-ads/answer/6340491",
+            "https://support.google.com/google-ads/answer/16104408"
+          ],
+          "product_risks": "Creative fatigue, view-through attribution, insufficient lift study eligibility; overlapping PMax/Demand Gen video exposure.",
+          "product_blockers": [],
+          "product_measurement": "Reach/frequency, video engagement, planned lift study if eligible; monitor downstream verified CAC without treating views as sales.",
+          "product_stage": "Awareness / consideration",
+          "ranking": {
+            "score": 8.0,
+            "health_risk_points": 8.0,
+            "spend_exposure_points": 0.0,
+            "cvr_sensitivity_points": 0.0,
+            "method": "40% account-health risk + 30% recent exposed spend share + 30% recent noncausal CVR-recovery sensitivity share; tier dominates score"
+          },
+          "commercial_exposure": {
+            "recent_4week_media_spend_inr": 0,
+            "reference_cvr_recovery_net_value_sensitivity_inr": 0,
+            "scope": "Whole affected campaigns, not isolated action impact; not incremental revenue, overlapping across recommendations; never sum.",
+            "is_additive": false
+          },
+          "status": "PROPOSED",
+          "spend_authorized": false,
+          "incremental_media_requested_inr": 0,
+          "scenario_only": true,
+          "evidence_status": "Synthetic observed signals / illustrative scenario; root cause and efficacy unconfirmed",
+          "experiment_status": "PROPOSED_NOT_EXECUTED",
+          "portfolio_rank": 20,
+          "account_rank": 5
+        }
+      ],
+      "experiments": [
+        {
+          "experiment_id": "A02-R",
+          "account_id": "A02",
+          "type": "repair experiment",
+          "title": "Product feed remediation pilot",
+          "hypothesis": "Treatment improves Completed new-buyer outcome per eligible cluster by at least 15% relative without harming commercial guardrails.",
+          "randomization": "Randomize mutually exclusive product-category clusters matched by history; avoid SKU overlap; no user-level z-test on clusters",
+          "control": "Existing compliant feed fields; no withholding mandatory fixes",
+          "treatment": "Improved titles, images and attributes on already compliant items",
+          "primary": "Completed new-buyer outcome per eligible cluster",
+          "guardrails": "Feed approval \u226595%; commission margin and stock/service levels protected; cluster inference",
+          "control_rate_proxy": 0.046773407704843666,
+          "relative_mde": 0.15,
+          "absolute_mde": 0.007016011155726545,
+          "alpha": 0.0125,
+          "power": 0.8,
+          "independent_unit_n_per_arm": null,
+          "illustrative_independent_unit_reference_n_per_arm": 21635,
+          "required_eligible_units_per_week_if_4_weeks": null,
+          "sample_status": "Planning proxy, not confirmed eligible user volume; cluster ICC/size and power required before launch",
+          "cluster_design_sensitivity": [
+            {
+              "icc": 0.01,
+              "assumed_cluster_size": 100,
+              "design_effect": 1.99,
+              "approx_clusters_per_arm": 431
+            },
+            {
+              "icc": 0.05,
+              "assumed_cluster_size": 100,
+              "design_effect": 5.95,
+              "approx_clusters_per_arm": 1288
+            },
+            {
+              "icc": 0.1,
+              "assumed_cluster_size": 100,
+              "design_effect": 10.9,
+              "approx_clusters_per_arm": 2359
+            }
+          ],
+          "statistical_analysis": "Cluster-level randomization inference / matched-pair analysis and cluster-based power; not standard individual-level z-test",
+          "prelaunch": "Consent, assignment audit, outcome deduplication, approved scope, baseline eligible-user rate and volume, no overlapping test",
+          "planned_enrolment_weeks": 4,
+          "conversion_lag_days": 21,
+          "status": "PROPOSED_NOT_EXECUTED",
+          "source": "https://support.google.com/google-ads/answer/16856494"
+        },
+        {
+          "experiment_id": "A02-L",
+          "account_id": "A02",
+          "type": "incrementality / holdout",
+          "title": "Incremental new customer lift from candidate media",
+          "hypothesis": "Ad eligibility produces a positive incremental new-customer effect and contribution after incremental media cost; 20% relative MDE for planning.",
+          "randomization": "Eligible user-based randomized holdout if platform/account eligibility verified; otherwise prepowered matched geo cluster design, no user-level inference",
+          "control": "Not eligible for candidate media exposure; other media and promotions held constant",
+          "treatment": "Eligible for candidate media; exposure not guaranteed; analyse randomized assignment",
+          "primary": "Verified first-time completed business outcome per assigned eligible unit",
+          "guardrails": "Incremental net revenue \u00d7 variable margin \u2212 incremental media/repair cost; service capacity, consent, refund/churn, contamination; no expansion if conservative bound negative",
+          "control_rate_proxy": 0.02728754251746137,
+          "relative_mde": 0.2,
+          "absolute_mde": 0.0054575085034922755,
+          "alpha": 0.05,
+          "power": 0.8,
+          "independent_unit_n_per_arm": 15344,
+          "illustrative_independent_unit_reference_n_per_arm": 15344,
+          "required_eligible_units_per_week_if_4_weeks": 7672,
+          "sample_status": "Click-derived proxy only; holdout population may have very different rate. Separate prospective protocol; correct multiplicity if joint tests.",
+          "statistical_analysis": "ITT user-level lift if randomized users, otherwise cluster randomization or matched-geo analysis; no causal claim from attribution",
+          "prelaunch": "Verify Conversion Lift availability with Google account team; power with eligible unit count, approve study, no parallel overlap, verify assignment and conversion lag",
+          "planned_enrolment_weeks": 4,
+          "conversion_lag_days": 21,
+          "status": "PROPOSED_NOT_EXECUTED",
+          "source": "https://support.google.com/google-ads/answer/12005564"
+        }
+      ],
+      "stakeholders": {
+        "sponsor": "CEO",
+        "economic_buyer": "CEO / finance lead (validate)",
+        "operator": "Growth lead / catalog lead",
+        "specialist": "Merchant Center and Search specialists",
+        "agency": "Seller-feed operations partner (role to confirm)",
+        "repair": "Feed eligibility and brand-cost review",
+        "measure": "Feed approved \u226595%; brand CPC \u221210% with buyer volume protected",
+        "discovery": "Which categories have reliable stock, seller service levels, take rates and commission margin?",
+        "objection": "Our gross marketplace ROAS already looks excellent.",
+        "response": "Optimise against commission revenue, not GMV. Demonstrate profitable new-buyer acquisition after seller costs.",
+        "media": "Shopping",
+        "cross_sell": "YouTube",
+        "cadence": [
+          {
+            "role": "Growth lead / catalog lead",
+            "meeting": "Weekly operational WBR",
+            "ask": "Feed approved \u226595%; brand CPC \u221210% with buyer volume protected"
+          },
+          {
+            "role": "CEO",
+            "meeting": "Monthly business review",
+            "ask": "agree growth hypotheses and cross-functional priorities"
+          },
+          {
+            "role": "CEO / finance lead (validate)",
+            "meeting": "Quarterly executive review",
+            "ask": "approve economics and scope; no automatic expansion"
+          },
+          {
+            "role": "Merchant Center and Search specialists",
+            "meeting": "Biweekly specialist working session",
+            "ask": "evidence and implementation gates"
+          }
+        ]
+      },
+      "roadmap": [
+        {
+          "window": "Days 1\u201330",
+          "owner": "Growth lead / catalog lead",
+          "deliverable": "Feed eligibility and brand-cost review",
+          "success": "Feed approved \u226595%; brand CPC \u221210% with buyer volume protected",
+          "gate": "Baseline evidence agreed; no scale"
+        },
+        {
+          "window": "Days 31\u201360",
+          "owner": "CEO",
+          "deliverable": "Run proposed controlled repair pilot / product discovery if approved",
+          "success": "Validate primary outcome and guardrails after lag",
+          "gate": "Pilot design, consent, economics, client approval"
+        },
+        {
+          "window": "Days 61\u201390",
+          "owner": "CEO / finance lead (validate)",
+          "deliverable": "Executive review: retain, reduce, reallocate or defer; qualify expansion only if evidence supports",
+          "success": "Positive conservative incremental contribution; CPA/CAC/ROAS within thresholds; target gaps reviewed",
+          "gate": "Experimental and finance approval; no actual spend authorization"
+        }
+      ],
+      "pipeline": [
+        {
+          "opportunity_id": "A02-R",
+          "account_id": "A02",
+          "title": "Feed eligibility and brand-cost review",
+          "type": "retention / repair",
+          "product": "Shopping",
+          "product_readiness": "FIX_FIRST",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Growth lead / catalog lead",
+          "next_action": "Feed eligibility and brand-cost review",
+          "required_gate": "Confirm baseline and agree test scope",
+          "expected_decision_day": 30,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "illustrative_same_spend_attributed_revenue_change_inr": 8939536.842428625,
+          "illustrative_same_spend_incremental_contribution_change_inr": 3140951.8072279794,
+          "assumed_remediation_cost_inr": 140000,
+          "conservative_post_repair_incremental_contribution_inr": -10973696.999951774,
+          "note": "Counterfactual full-repair bundle, not standalone impact of this action; avoid double count."
+        },
+        {
+          "opportunity_id": "A02-M",
+          "account_id": "A02",
+          "title": "Improve adoption depth: Shopping",
+          "type": "upsell / existing product",
+          "product": "Shopping",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CEO",
+          "next_action": "Resolve item disapprovals and verify catalog/feed eligibility; recheck CPA and net ROAS before expansion.",
+          "required_gate": "Repair and conservative marginal economics",
+          "expected_decision_day": 45,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A02-X",
+          "account_id": "A02",
+          "title": "Evaluate YouTube",
+          "type": "cross-sell / adoption",
+          "product": "YouTube",
+          "product_readiness": "DISCOVERY",
+          "stage": "DISCOVERY",
+          "stage_probability": 0.1,
+          "owner": "Merchant Center and Search specialists",
+          "next_action": "Establish creative inventory and an objective-specific measurement/holdout plan before considering a test.",
+          "required_gate": "Fit, measurement and eligibility; no media assumption",
+          "expected_decision_day": 60,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true
+        },
+        {
+          "opportunity_id": "A02-E",
+          "account_id": "A02",
+          "title": "Conditional account expansion",
+          "type": "incremental media",
+          "product": "Shopping",
+          "product_readiness": "FIX_FIRST",
+          "stage": "BLOCKED",
+          "stage_probability": 0.0,
+          "owner": "CEO / finance lead (validate)",
+          "next_action": "Revisit budget only after experiment and CFO review",
+          "required_gate": "Strict growth feasibility, downside margin, signed client approval",
+          "expected_decision_day": 90,
+          "gross_incremental_media_inr": 0,
+          "weighted_incremental_media_inr": 0,
+          "booked_revenue_inr": 0,
+          "spend_authorized": false,
+          "scenario_only": true,
+          "strict_feasible_hypothetical_incremental_media_inr": 0,
+          "unqualified_target_gap_inr": 4735409.0,
+          "note": "Target gap is not opportunity value; excluded from weighted pipeline"
+        }
+      ],
+      "incremental_media_requested_inr": 0,
+      "spend_authorized": false,
+      "forecast_note": "Unverified allocation scenarios, not recommended or committed spend. Other revenue extrapolated from recent four weeks. Causal incrementality unknown."
+    }
+  ],
+  "portfolio": {
+    "ads_spend_inr": {
+      "target": 97482148.0,
+      "historical": 87037633.0,
+      "base": 86680398.0,
+      "downside": 79709459.0,
+      "upside": 87037633.0
+    },
+    "total_business_net_revenue_inr": {
+      "target": 403068165.0,
+      "historical": 359882290.0,
+      "base": 340423236.00803775,
+      "downside": 287631622.56069356,
+      "upside": 385044262.2684653
+    },
+    "new_customers": {
+      "target": 115424.0,
+      "historical": 100370.0,
+      "base": 93356.05166582491,
+      "downside": 74796.23914610757,
+      "upside": 107763.56254697038
+    }
+  },
+  "proposed_spend_authorized": false,
+  "actual_experiments_executed": 0,
+  "notes": "Historical synthetic observations, future scenario forecasts, and proposed acceptance thresholds are distinct. No real advertiser relationship or recognized Google revenue."
+}
