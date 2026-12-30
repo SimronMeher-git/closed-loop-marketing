@@ -1,6 +1,6 @@
 # Closed-loop marketing for Jal & Grove
 
-**Simron Meher · Self-directed, AI-assisted portfolio project**
+**Simron Meher · Self-directed portfolio project**
 
 **Case decision.** Pilot one shared digital launch workflow before extending it to brands, markets or production platforms.
 

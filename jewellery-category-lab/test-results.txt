@@ -1,0 +1,37 @@
+201 201
+earring Mia 69 16 17346.0 5
+earring BlueStone 10 0 - 0
+pendant Mia 51 20 17284.5 8
+pendant BlueStone 11 3 14341 2
+ring Mia 50 2 19326.0 0
+ring BlueStone 10 1 21595 0
+47
+PASS • 201 records, 44 original invalid inputs, 4 scores, 24 plans, ₹100k exhaustive check
+₹554k ceiling {
+  want: 111,
+  stock: 63,
+  sold: 63,
+  left: 0,
+  spend: 551499.6251571429,
+  revenue: 766797.5728155338,
+  gross: 215297.9476583911,
+  contribution: 164304.0811535367,
+  value: 150444.0811535367,
+  rate: 0.21427308455117247,
+  margin: 0.2807754683779948,
+  fill: 0.5675675675675675,
+  turn: 1.9999999999999996,
+  roi: 0.7807727796625235,
+  st: 1,
+  be: 38
+}
+112 invalid inputs rejected
+PASS • decision, timing, frozen lot, alternative policies, cost bridge, original hashes, provenance
+PASS 17 MILP comparisons including empty feasible buys
+[]
+375 PASS
+[]
+1440 PASS
+1440 PASS
+1280 PASS
+390 PASS

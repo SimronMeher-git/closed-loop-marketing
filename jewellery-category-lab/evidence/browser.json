@@ -1,0 +1,26 @@
+{
+  "Chromium": "133.0.6943.0",
+  "runs": [
+    {
+      "width": 1440,
+      "height": 900,
+      "modules": 7,
+      "errors": [],
+      "result": "PASS"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "modules": 7,
+      "errors": [],
+      "result": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "modules": 7,
+      "errors": [],
+      "result": "PASS"
+    }
+  ]
+}

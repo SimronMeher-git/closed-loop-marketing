@@ -1,6 +1,6 @@
 # Interview guide · Simron Meher
 
-Self-directed, AI-assisted portfolio project for Deloitte USI Marketing Strategy, requisition 352663. Use the supplied competency scope when discussing role fit. The official job page could not be retrieved.
+Self-directed portfolio project for Deloitte USI Marketing Strategy, requisition 352663. Use the supplied competency scope when discussing role fit. The official job page could not be retrieved.
 
 ## Five-minute walkthrough
 
@@ -11,7 +11,7 @@ Self-directed, AI-assisted portfolio project for Deloitte USI Marketing Strategy
 | 1:40–2:20 | Open Campaigns & resources. Show Search’s ₹27 lakh funding, the keyword refresh due 10 March, and Meera’s 18 of 64 March hours. | “Ops can commit work in a funded month and track capacity and predecessors. The Finance decision becomes an executable plan.” |
 | 2:20–3:20 | Use the Discovery creative card. Enter “Pack crop approved” and approve. In Landing page choose Discovery creative, save draft, submit, approve and publish. Switch to Asset library to see published usage. | “Both page and asset version must be approved. The published snapshot pins that version. A later draft leaves the live preview intact.” |
 | 3:20–4:35 | Return to Performance. Propose the preselected March transfer of **200000**, with rationale “Discovery CPA above target, test marginal Search returns.” Approve and check Campaigns & resources. | “The request can be rejected. Once approved, Search gains ₹2 lakh and Social loses ₹2 lakh. The original commitments remain visible. The base forecast increases ₹2,20,550 under fixed efficiency assumptions.” |
-| 4:35–5:00 | Point to register, then use the one-pager to close. | “I’d pilot the process with Brand, Finance and Growth, reconcile costs and outcomes, and measure adoption before adding integrations. This is a synthetic, AI-assisted prototype inspired by vendor capabilities.” |
+| 4:35–5:00 | Point to register, then use the one-pager to close. | “I’d pilot the process with Brand, Finance and Growth, reconcile costs and outcomes, and measure adoption before adding integrations. This is a synthetic prototype inspired by vendor capabilities.” |
 
 For a longer walkthrough, create “Search Retargeting” in Paid Search with CPA ₹350 and order value ₹900. Request ₹3 lakh for March, approve and start. Assign Meera two dependent March tasks of eight and five hours. From Performance, record ₹1 lakh spend, 150,000 impressions, 5,000 clicks, 400 conversions and ₹3.6 lakh attributed revenue. Show 400/857 target conversions and 3.60× ROAS. Use the exact run in the browser evidence as a rehearsal reference.
 
@@ -51,6 +51,6 @@ For a longer walkthrough, create “Search Retargeting” in Paid Search with CP
 
 ## CV bullets
 
-- Built a self-directed, AI-assisted marketing transformation app modeling a fictional ₹75 lakh FMCG launch across three digital channels.
+- Built a self-directed marketing transformation app modeling a fictional ₹75 lakh FMCG launch across three digital channels.
 - Connected campaign planning, resource capacity, creative approvals, DAM versioning and landing-page publishing in one browser workflow.
 - Modeled performance-led budget transfers with scenario forecasts and documented the operating model, RACI, rollout and UAT evidence.

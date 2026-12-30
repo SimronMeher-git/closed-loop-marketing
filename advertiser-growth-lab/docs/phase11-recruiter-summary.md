@@ -1,5 +1,5 @@
 # Advertiser Growth & Account Strategy Lab
-**Simron Meher — independent AI-assisted portfolio simulation.** Not affiliated with Google; no real customer or account revenue implied.
+**Simron Meher — independent portfolio simulation.** Not affiliated with Google; no real customer or account revenue implied.
 
 ## Business problem
 Four fictional advertisers face different growth blockers: D2C mobile checkout, marketplace product feed, services conversion reconciliation, subscription trial activation. This case asks how an account manager could diagnose performance, prioritize product adoption and plan sustainable growth alongside advertising revenue targets.

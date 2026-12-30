@@ -1,6 +1,6 @@
 # Phases 1–5 revised checkpoint — audit and remediation
 
-Independent AI-assisted portfolio simulation. All advertiser records, spend, targets, cohort forecasts and budget response curves are illustrative. This checkpoint is private and has not modified the existing portfolio.
+Independent portfolio simulation. All advertiser records, spend, targets, cohort forecasts and budget response curves are illustrative. This checkpoint is private and has not modified the existing portfolio.
 
 | Phase | Remediation | Evidence |
 |---|---|---|

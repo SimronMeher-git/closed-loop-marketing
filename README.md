@@ -1,18 +1,18 @@
 # Closed-Loop Marketing & Connected Planning
 
-**[Advertiser Growth & Account Strategy Lab — interactive case study](https://simronmeher-git.github.io/closed-loop-marketing/advertiser-growth-lab/app/)** · [Source and methodology](advertiser-growth-lab/README.md) — independent AI-assisted simulation with synthetic advertiser data.
+**[Advertiser Growth & Account Strategy Lab — interactive case study](https://simronmeher-git.github.io/closed-loop-marketing/advertiser-growth-lab/app/)** · [Source and methodology](advertiser-growth-lab/README.md) — independent simulation with synthetic advertiser data.
 
 **[Open the GitHub Pages demo](https://simronmeher-git.github.io/closed-loop-marketing/#performance)** · [Run locally](#run-the-demo)
 
 **[Five-minute walkthrough](docs/interview-guide.md#five-minute-walkthrough)** · [Screenshots](docs/test-evidence.md#screenshot-index) · [Consulting case](docs/consulting-case.md)
 
-Self-directed, AI-assisted portfolio project by **Simron Meher**. Inspired by Deloitte’s documented Closed-Loop Marketing solution and publicly documented Adobe and Anaplan capabilities. The app simulates selected planning and workflow concepts in independent code. Jal & Grove, the product launch, campaign results and creatives are synthetic.
+Self-directed portfolio project by **Simron Meher**. Inspired by Deloitte’s documented Closed-Loop Marketing solution and publicly documented Adobe and Anaplan capabilities. The app simulates selected planning and workflow concepts in independent code. Jal & Grove, the product launch, campaign results and creatives are synthetic.
 
 ## Credit Risk Analytics Lab
 
 [Explore default risk and review costs](https://simronmeher-git.github.io/closed-loop-marketing/credit-risk-lab/) · [Methods, source and validation](credit-risk-lab/README.md)
 
-This separate AI-assisted study compares logistic regression and gradient boosting on 30,000 historical UCI credit card records. Review costs and intervention effects are illustrative.
+This separate study compares logistic regression and gradient boosting on 30,000 historical UCI credit card records. Review costs and intervention effects are illustrative.
 
 ## AI Strategy Advisor · V3 extension
 

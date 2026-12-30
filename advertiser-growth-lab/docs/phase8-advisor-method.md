@@ -1,5 +1,5 @@
 # Phase 8 — Intelligent Account Strategy Advisor
-Independent AI-assisted portfolio development. The built advisor is **deterministic and rule-based**, not a live generative-AI/LLM integration. All advertisers and source campaign data are synthetic. No actual Google Ads API, execution, user data, customer relationship or spend approval.
+Independent portfolio development. The built advisor is **deterministic and rule-based**, not a live generative-AI/LLM integration. All advertisers and source campaign data are synthetic. No actual Google Ads API, execution, user data, customer relationship or spend approval.
 
 ## Recommendation architecture
 1. Load validated campaign observations and campaign/account registry, re-evaluate Phase 3 findings and trend reviews, Phase 4 product readiness decisions, Phase 5.1 cost-adjusted budget scenarios, Phase 6 account forecast/health/opportunity stages and Phase 7 measurement/experiment proposals.

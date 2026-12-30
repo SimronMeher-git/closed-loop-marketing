@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Foldlight V2</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>body{max-width:920px;margin:4% auto;padding:3%;font:17px/1.6 system-ui;color:#183f38;background:#fbfaf6}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.2}h1{font-size:44px}h2{border-top:1px solid #cab794;padding-top:24px}table{display:block;overflow:auto;background:white;border-collapse:collapse;font-size:15px}th,td{padding:12px;border-bottom:1px solid #eee}th{background:#18483e;color:white}img{width:100%}p,li{max-width:80ch}figure{margin:0}figcaption{font-size:14px}</style>
+</head>
+<body><p><a href="./">← Foldlight</a> · <a href="../">Portfolio</a> · Independent study. No affiliation with Titan, Mia or BlueStone.</p>
+<header id="title-block-header">
+<h1 class="title">Foldlight V2</h1>
+</header>
+<h1 id="foldlight-v2--investment-decision">Foldlight V2 | Investment
+decision</h1>
+<p><strong>Simron Meher · SPJIMR · 30 December 2026</strong><br />
+Independent category case for P-108419 · Proposed 14K yellow gold ·
+India</p>
+<h2 id="approve-prototypes-defer-the-production-order">Approve
+prototypes, defer the production order</h2>
+<p>Test a pair of low-profile studs and a chain-free pendant as the
+first purchase. A thin folded plane creates contrast without needing a
+large stone. Hold the ring range until stores can quantify size-level
+demand. Set a ₹6 lakh opening inventory ceiling and a separate ₹90,000
+launch allowance. Require evidence on comfort, customer response and
+accepted cost before committing cash.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Simulated month</th>
+<th style="text-align: right;">Equal lots</th>
+<th style="text-align: right;">Optimized</th>
+<th style="text-align: right;">Tight ceiling</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Inventory cost</td>
+<td style="text-align: right;">₹5,54,018</td>
+<td style="text-align: right;">₹5,98,097</td>
+<td style="text-align: right;">₹5,51,500</td>
+</tr>
+<tr class="even">
+<td>Sold / potential 111</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">63</td>
+</tr>
+<tr class="odd">
+<td>Net revenue</td>
+<td style="text-align: right;">₹6,89,433</td>
+<td style="text-align: right;">₹8,29,461</td>
+<td style="text-align: right;">₹7,66,798</td>
+</tr>
+<tr class="even">
+<td>Modelled contribution</td>
+<td style="text-align: right;">₹1,33,823</td>
+<td style="text-align: right;">₹1,76,084</td>
+<td style="text-align: right;">₹1,64,304</td>
+</tr>
+<tr class="odd">
+<td>After displacement, reserve and launch</td>
+<td style="text-align: right;">₹31,734</td>
+<td style="text-align: right;">₹70,904</td>
+<td style="text-align: right;">₹60,444</td>
+</tr>
+</tbody>
+</table>
+<p>The optimized buy raises contribution by 31.6% on 8.0% more capital.
+With a ₹5.54 lakh ceiling it still beats equal lots by 22.8% while
+spending slightly less. Equal lots is a simple range-order rule,
+sensitive to ordering. The gain is conditional on the assumed sales
+curve. It does not measure performance against a professional buyer.</p>
+<p><strong>What we sacrifice.</strong> Nine stocked designs become six.
+The proposed buy comprises Fold 6, Step 14, Tide 11, Line 16, Trace 14
+and Arc 8. The three studs cover 31 of 49 potential pair sales. Pendants
+cover 38 of 43. All 19 forecast ring sales go unserved. Sell-through of
+100% masks 42 missed units. Capture waitlists by style, then use refill
+evidence before widening the range. The base mix breaks even at 39
+units. Under the combined stress preset no SKU clears the hurdle. Freeze
+new orders and re-cost. Stress reoptimizes before purchase and cannot
+estimate losses on already committed inventory.</p>
+<h2 id="what-the-additional-buying-rule-changes">What the additional
+buying rule changes</h2>
+<table>
+<thead>
+<tr class="header">
+<th>₹6 lakh ceiling</th>
+<th style="text-align: right;">Equal lots</th>
+<th style="text-align: right;">Greedy</th>
+<th style="text-align: right;">Optimized</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Styles</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr class="even">
+<td>Investment</td>
+<td style="text-align: right;">₹5,54,018</td>
+<td style="text-align: right;">₹5,73,418</td>
+<td style="text-align: right;">₹5,98,097</td>
+</tr>
+<tr class="odd">
+<td>GC per ₹100 invested</td>
+<td style="text-align: right;">₹24.16</td>
+<td style="text-align: right;">₹29.64</td>
+<td style="text-align: right;">₹29.44</td>
+</tr>
+<tr class="even">
+<td>GC</td>
+<td style="text-align: right;">₹1,33,823</td>
+<td style="text-align: right;">₹1,69,980</td>
+<td style="text-align: right;">₹1,76,084</td>
+</tr>
+<tr class="odd">
+<td>Demand filled</td>
+<td style="text-align: right;">45.9%</td>
+<td style="text-align: right;">58.6%</td>
+<td style="text-align: right;">62.2%</td>
+</tr>
+<tr class="even">
+<td>After fee</td>
+<td style="text-align: right;">₹31,734</td>
+<td style="text-align: right;">₹65,680</td>
+<td style="text-align: right;">₹70,904</td>
+</tr>
+</tbody>
+</table>
+<p>Greedy earns more per rupee. Optimization buys six Fold pairs while
+trimming Step and Arc by one each versus greedy. The extra ₹24,679 earns
+₹5,224 more after launch costs and serves four more requests. Prefer the
+six-design pilot if the cash is available and comfort tests pass. At a
+matched ₹5.54 lakh cap both methods choose the same five styles and earn
+₹60,444 after fees. Equal lots under that tighter cap falls to eight
+styles and ₹22,995. Keep the simpler rule as a fallback.</p>
+<h2 id="release-versus-commitment">Release versus commitment</h2>
+<p>With assumed approvals at day 55, standard Aster arrives on day 81
+and clears inspection on day 86. The ₹6 lakh base proposal passes the
+simulated gate. Authorize prototypes only until actual approvals exist.
+Aster counter improves economics but requires a signed quality
+agreement. Beryl needs launch day 95 or later. Its latest day-55 order
+for launch day 90 precedes the allowed order window. Never bypass
+sign-off.</p>
+<p>At ₹1 lakh and ₹3 lakh the model defers. Committing would produce
+losses of ₹62,206 and ₹5,467 respectively. Deferral leaves the ₹90,000
+fee unspent and records zero pilot result. The combined stress preset
+also defers.</p>
+<h3 id="once-69-units-have-been-purchased">Once 69 units have been
+purchased</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Demand shock</th>
+<th style="text-align: right;">Sold</th>
+<th style="text-align: right;">Left</th>
+<th style="text-align: right;">At cost</th>
+<th style="text-align: right;">Sell-through</th>
+<th style="text-align: right;">After fee</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Base</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">₹0</td>
+<td style="text-align: right;">100%</td>
+<td style="text-align: right;">₹70,904</td>
+</tr>
+<tr class="even">
+<td>−20%</td>
+<td style="text-align: right;">58</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">₹94,620</td>
+<td style="text-align: right;">84.1%</td>
+<td style="text-align: right;">₹43,048</td>
+</tr>
+<tr class="odd">
+<td>−30%</td>
+<td style="text-align: right;">52</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">₹1,46,339</td>
+<td style="text-align: right;">75.4%</td>
+<td style="text-align: right;">₹27,960</td>
+</tr>
+<tr class="even">
+<td>−40%</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">₹2,09,538</td>
+<td style="text-align: right;">65.2%</td>
+<td style="text-align: right;">₹9,674</td>
+</tr>
+<tr class="odd">
+<td>−50%</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">29</td>
+<td style="text-align: right;">₹2,50,298</td>
+<td style="text-align: right;">58.0%</td>
+<td style="text-align: right;">−₹2,577</td>
+</tr>
+</tbody>
+</table>
+<p>The first loss appears at −47% in one-point steps. The base 39-unit
+break-even assumes unchanged mix and reserve. Forty units can lose money
+when the basket changes and 29 units carry a reserve. At −20% redirect
+leftovers to waitlists. At −30% pause weak repeats and test targeted
+gift messaging. At −40% stop discretionary buys and compare selective
+markdowns with holding cost. At −50% protect cash, measure incremental
+marketing returns and require finance review before clearance. Inventory
+remains an asset here. A write-down would worsen results.</p>
+<h2 id="what-the-market-can-tell-us">What the market can tell us</h2>
+<p>The World Gold Council's January 2023 study documents the place of
+lighter, lower-purity pieces in daily wear. Its Q2 2026 India report
+describes price pressure and greater attention to value in urban
+markets. These are directional signals. No surveyed purchase rate enters
+this model.</p>
+<p>The original benchmark contains 170 Mia and 31 BlueStone listings.
+Mia contributes 69 earrings, 51 pendants and 50 rings. BlueStone
+contributes 10, 11 and 10. The sample deliberately favours searchable
+14K designs. Its depth reflects retrieval and cannot establish
+assortment share. In the 1–&lt;1.5 g diamond-tagged group the pendant
+medians are ₹27,862 for Mia (4) and ₹22,983 for BlueStone (7). Stone
+grades, inclusion of chains and observation times prevent a premium
+claim. The original snapshot lacked sub-gram BlueStone earrings. The
+extension adds five sub-gram studs with median ₹18,458. This purposive
+sample includes filtered price shelves. It should guide field checks
+only.</p>
+<p>Mia titles include geometric drops and floral studs. Several
+BlueStone names recur across forms, including Cygnus in pendants and
+rings and Avnita in studs and pendants. These suggest a way to
+merchandise related looks. Formal collection membership is unverified.
+Build a recognizable crease across forms and sell coordinated pieces
+separately. Use a photograph showing scale, the metal weight, the stone
+count and the fastening beside each price.</p>
+<p>Within Mia's sub-gram diamond-tagged sample, 5 of 16 earrings and 8
+of 20 pendants sit below ₹15,000. The opportunity is to test a clear
+entry ladder in an existing space. Offer plain Line at ₹8,990 and Fold
+at ₹10,990 for first-time buyers, Trace at ₹11,990 for gifting and Step
+at ₹13,990 for repeat self-purchase. Arc and Tide anchor ₹15,990–17,990.
+Do not promise a chain at the pendant price. Avoid using a simulated
+stone cost as evidence of sourcing feasibility.</p>
+<h2 id="why-these-priorities">Why these priorities</h2>
+<p>The Consumer screen uses equal ordinal weights. Scores are
+judgements. Workwear mentions (47) support investigating comfort, while
+existing stud competition limits differentiation. Pendant access is
+strongest because there is no chain or size curve. Rings rank third
+because fit adds inventory complexity. High-ticket drops are less
+suitable for routine use. Cuffs sit outside the sample and their scores
+are speculative. A gifting-led reassessment can reorder the first two
+without changing the financial model.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Segment</th>
+<th>Test</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Professionals</td>
+<td>Wear under a headset for a full day</td>
+<td>Drop protruding settings</td>
+</tr>
+<tr class="even">
+<td>First fine purchase</td>
+<td>Compare plain and accent designs with total prices visible</td>
+<td>Retain a plain option if price blocks trade-up</td>
+</tr>
+<tr class="odd">
+<td>Everyday self-buy</td>
+<td>Compare satin contrast with all-polished finish</td>
+<td>Choose on wear preference after handling</td>
+</tr>
+<tr class="even">
+<td>Gift buyer</td>
+<td>Ask what is included before checkout</td>
+<td>Rewrite if any participant expects a chain</td>
+</tr>
+<tr class="odd">
+<td>Occasion buyer</td>
+<td>Collect reservations for a heavier drop</td>
+<td>Delay tooling until a viable MOQ is covered</td>
+</tr>
+</tbody>
+</table>
+<h2 id="twelve-month-operating-plan">Twelve-month operating plan</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Period</th>
+<th>Owner and action</th>
+<th>Release condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M1–3</td>
+<td>Category runs discovery, design and prototype gates. Finance caps
+the buy. Test two stores plus online with one pooled stock record.</td>
+<td>Pass eight-gate process through launch readiness. Reserve the last
+gate for M4.</td>
+</tr>
+<tr class="even">
+<td>M4–6</td>
+<td>Retail logs unserved requests. Supply replenishes winning studs and
+pendants. Marketing tests individual versus paired display with matched
+store weeks.</td>
+<td>Require ≥70% sell-through, ≥12% GC and zero critical defects. Target
+≥75% demand fill on second cycle subject to budget.</td>
+</tr>
+<tr class="odd">
+<td>M7–9</td>
+<td>E-commerce tests gift copy. Design trials one ring with a sizing
+kit. Finance re-costs each size.</td>
+<td>Release a size only with MOQ-backed reservations and positive
+displaced economics.</td>
+</tr>
+<tr class="even">
+<td>M10–12</td>
+<td>Category tests occasion accents on preorder, reviews aged stock, and
+resets next year's ladder.</td>
+<td>Stop additions if 60-day units exceed 10% of initial buys.
+Reallocate before discounting.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="collection-board">Collection board</h3>
+<p>Twelve proposed designs · Initial weights, dimensions, accent counts
+and economics are shown per sellable unit. Step and Span use
+intentionally asymmetric pairs. Test whether customers read this as
+deliberate before tooling.</p>
+<p><img src="evidence/1440-board.png"
+alt="Proposed Foldlight concepts" /></p>
+<h3 id="manufacturing-brief-and-release-controls">Manufacturing brief
+and release controls</h3>
+<p>Propose 5–7 mm rounded stud faces with secure push backs, 9–12 mm
+pendants with a concealed bail and a 2 mm ring band. Target ±5% gold
+weight around the unit schedule in Collection. Engineering must confirm
+wall thickness, post strength, clearance and flush-setting feasibility.
+Accents are a concept costing proxy. Obtain grade-matched quotes,
+document metal fineness, check legal marking requirements with
+compliance, and reconcile accepted weight before payment. No sample has
+been made.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Days</th>
+<th>Accountable</th>
+<th>Responsible</th>
+<th>Evidence and dependency</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1–15</td>
+<td>Category</td>
+<td>Insights and marketing</td>
+<td>Interview notes and problem threshold</td>
+</tr>
+<tr class="even">
+<td>16–30</td>
+<td>Design lead</td>
+<td>CAD and sourcing</td>
+<td>Preferred silhouette, tolerances, two written quotes</td>
+</tr>
+<tr class="odd">
+<td>31–40</td>
+<td>Finance</td>
+<td>Category analyst</td>
+<td>Signed unit bridge from quote and CAD</td>
+</tr>
+<tr class="even">
+<td>41–55</td>
+<td>Manufacturing</td>
+<td>QA and wear panel</td>
+<td>Three samples per design, no snag, loose stone or closure
+failure</td>
+</tr>
+<tr class="odd">
+<td>56–60</td>
+<td>Category</td>
+<td>Supply chain</td>
+<td>Approved range, capacity slot and dated order</td>
+</tr>
+<tr class="even">
+<td>61–80</td>
+<td>Commercial lead</td>
+<td>Retail, merchandising, marketing and e-commerce</td>
+<td>Trained associates, display mock-up, reviewed product pages</td>
+</tr>
+<tr class="odd">
+<td>81–90</td>
+<td>Category</td>
+<td>QA and logistics</td>
+<td>Receiving inspection, reconciled stock, launch sign-off</td>
+</tr>
+<tr class="even">
+<td>Launch +30</td>
+<td>Category</td>
+<td>Finance and store leads</td>
+<td>Review sell-through, defects, waitlists and returns before
+repeat</td>
+</tr>
+</tbody>
+</table>
+<h3 id="supplier-negotiation-case">Supplier negotiation case</h3>
+<p>Open with Cove as the quality fallback. Its 99% acceptance, 16-day
+lead and small lots score 90.71. Seek the Aster counter at ₹1,320
+making, MOQ 3, 18 days and 45-day credit for a rolling, non-binding
+forecast. Against standard Aster, acceptance falls from 98% to 97%.
+Expected rework absorbs ₹31.56 of ₹130 savings. Fold cost falls from
+₹7,496 to ₹7,398 and minimum exposure from ₹29,985 to ₹22,193.
+Reoptimized GC rises ₹8,961, which includes a mix change. Demand an
+inspection lot, replacement commitment and credit for rejects. Revert if
+acceptance falls below 97%. Credit changes cash timing only.</p>
+<p>Beryl has the highest base incremental return at ₹1,75,214 but an
+eight-unit minimum and day-90 arrival leave no inspection window.
+Advance the order only after gate approval or move launch. The optimizer
+computes an economic proposal first. The release gate then checks dates,
+approvals and profitability across Finance, Buy plan and Supply.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Risk</th>
+<th>Trigger and response</th>
+<th>Owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Gold moves</td>
+<td>Re-cost on any quote change and stop below hurdle</td>
+<td>Finance</td>
+</tr>
+<tr class="even">
+<td>Demand overfit</td>
+<td>Compare sales plus waitlists with forecast weekly. Pause repeats
+below 70% sell-through at day 30</td>
+<td>Category</td>
+</tr>
+<tr class="odd">
+<td>Defects</td>
+<td>Quarantine lot on one critical fault and request replacement</td>
+<td>QA</td>
+</tr>
+<tr class="even">
+<td>Delivery slip</td>
+<td>Escalate if receipt passes day 85. Delay campaign</td>
+<td>Sourcing</td>
+</tr>
+<tr class="odd">
+<td>Cannibalization</td>
+<td>Compare matched-store legacy sales versus holdout before
+scaling</td>
+<td>Analytics</td>
+</tr>
+<tr class="even">
+<td>Returns or ageing</td>
+<td>Track day-30 cohort through days 60 and 90. Transfer slow units
+before markdown</td>
+<td>Retail</td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # Credit Risk Analytics Lab
 
-AI-assisted educational case study • Historical next-month default • No lending decisions
+Independent educational case study • Historical next-month default • No lending decisions
 
 [Open interactive results](https://simronmeher-git.github.io/closed-loop-marketing/credit-risk-lab/) · [Execution log](results/log.txt) · [Checks](checks.txt)
 

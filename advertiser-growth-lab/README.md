@@ -1,5 +1,5 @@
 # Advertiser Growth & Account Strategy Lab
-**Simron Meher | Independent AI-assisted portfolio simulation | December 2026**
+**Simron Meher | Independent portfolio simulation | December 2026**
 
 [Interactive dashboard](https://simronmeher-git.github.io/closed-loop-marketing/advertiser-growth-lab/app/) · [Case study](docs/phase11-recruiter-summary.md) · [Executive QBR briefs](docs/phase9-executive-qbr.md) · [Validation](docs/phase11-final-review.md)
 

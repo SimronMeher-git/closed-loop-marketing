@@ -1,5 +1,5 @@
 # Phase 6 — Quarterly account growth and revenue planning
-Simron Meher | Independent AI-assisted simulation | Not real advertiser relationships, spend or revenue.
+Simron Meher | Independent simulation | Not real advertiser relationships, spend or revenue.
 
 ## Decision process
 1. Reconcile 52 weekly client ledgers to 598 campaign-week-device rows and four quarterly baselines. Net business revenue = verified attributed net revenue + synthetic other net revenue; marketplace GMV is excluded from commission revenue. This is a reporting identity, not causal attribution.

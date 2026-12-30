@@ -1,5 +1,5 @@
 # Phase 7 — Measurement and experimentation centre
-Independent AI-assisted portfolio simulation. No live GA4/Google Ads access, campaign execution, real user assignment, client data or causal advertiser result.
+Independent portfolio simulation. No live GA4/Google Ads access, campaign execution, real user assignment, client data or causal advertiser result.
 
 ## Business measurement and Google implementation plan
 Map each primary outcome to verified business records, then align the GA4 event and Google Ads bidding conversion. GA4 recommended events and required parameters should be reviewed with implementation owners. Primary/secondary designation in Ads must avoid counting two actions representing the same business outcome; no changes are executed here.
